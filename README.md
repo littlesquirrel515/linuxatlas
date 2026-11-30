@@ -106,32 +106,33 @@ dotnet run --project src/LinuxAtlas.Web -- --urls http://127.0.0.1:5080
 
 ## Linux HTTPS 部署
 
-在本地提交代码并推送 GitHub，然后 SSH 登录 `sg-gcp`，在 `/data/linuxatlas` 拉取并发布。首次部署时把 GitHub 仓库克隆到该目录。生产 Compose 管理 Linux Atlas 和 Caddy，PostgreSQL 由服务器独立管理。
+在本地提交代码并推送 GitHub，然后 SSH 登录 `sg-gcp`，在 `/data/linuxatlas` 拉取并发布。首次部署时把 GitHub 仓库克隆到该目录。`compose.sg-gcp.yaml` 只管理 Linux Atlas。Nginx 与 PostgreSQL 分别由 `/data/nginx` 和 `/data/postgresql` 独立管理。
 
 1. 复用服务器已有的 PostgreSQL。需要新建或启动独立实例时，在 `/data/postgresql` 管理。为 Linux Atlas 确认数据库、迁移角色和运行角色，把数据库接入应用可达的私有网络。
 2. 在服务器的应用目录按 `.env.example` 创建权限为 `0600` 的生产 `.env`。设置 `SITE_DOMAIN`、运行账号的 `ATLAS_CONNECTION_STRING`，并将 `ATLAS_DB_NETWORK` 指向实际存在的外部 Docker 网络。证书与连接主机名匹配时使用 `SSL Mode=VerifyFull`。数据库端口留在私网。
-3. 确认域名、TLS 和现有反向代理。如果由本项目 Caddy 提供 HTTPS，确认 80/443 可用。如网段 `172.30.12.0/24` 冲突，同时调整 Compose 网段、Caddy 地址和 `TrustedProxy`。
+3. 确认域名和 TLS。将 `ATLAS_TRUSTED_PROXY` 指向 Nginx 容器的私网 IP，并让 Nginx 在共享网络上代理到 `linuxatlas-web:8080`。主机侧调试端口默认只绑定 `127.0.0.1:18081`。
 
 首次发布和日常更新从同一目录执行。构建期间旧应用继续服务，应用容器替换时可能短暂中断。
 
 ```sh
 cd /data/linuxatlas
 git pull --ff-only
-docker compose build app
+compose=(docker compose -f compose.sg-gcp.yaml)
+"${compose[@]}" build app
 # 有待应用的迁移时，在 Bash 中输入迁移账号的连接字符串
 (
   read -rs -p 'Migration connection string: ' ConnectionStrings__Atlas
   printf '\n'
   export ConnectionStrings__Atlas
-  docker compose run --rm -e ConnectionStrings__Atlas app --migrate
+  "${compose[@]}" run --rm --no-deps -e ConnectionStrings__Atlas app --migrate
 )
 # 首次部署时先完成运行角色授权、创建管理员和初始化内容，再启动站点
-# 首次启动
-docker compose up -d app proxy
-# 此后的应用更新用 docker compose up -d --no-deps app
+"${compose[@]}" up -d --no-deps app
 ```
 
-首次初始化时，在完成迁移和运行账号授权后，先通过一次性容器环境传入 `Bootstrap__Username` 和 `Bootstrap__Password` 执行 `--create-admin`，再运行 `docker compose run --rm app --seed-content`。应用密钥与 Caddy 状态由各自的命名卷持久化。发布后通过站点 HTTPS 检查 `/health/ready` 和 `/api/v1/applications`。
+首次初始化时，在完成迁移和运行账号授权后，先通过一次性容器环境传入 `Bootstrap__Username` 和 `Bootstrap__Password` 执行 `--create-admin`，再以同一 Compose 配置执行 `--seed-content`。应用密钥由命名卷持久化。发布后通过站点 HTTPS 检查 `/health/ready` 和 `/api/v1/applications`。
+
+没有共享反向代理的服务器可以用 `compose.yaml` 启动应用和 Caddy，由 Caddy 提供 HTTPS。此方式需要 80/443 可用，以及独立的数据库网络。
 
 ## 备份与升级
 

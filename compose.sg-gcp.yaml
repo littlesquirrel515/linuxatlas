@@ -1,0 +1,27 @@
+name: linuxatlas
+
+services:
+  app:
+    extends:
+      file: compose.yaml
+      service: app
+    environment:
+      TrustedProxy: ${ATLAS_TRUSTED_PROXY:?Set ATLAS_TRUSTED_PROXY to the Nginx container address}
+    ports:
+      - "127.0.0.1:${ATLAS_HTTP_PORT:-18081}:8080"
+    networks:
+      default:
+        aliases:
+          - linuxatlas-web
+      database: {}
+
+networks:
+  default:
+    external: true
+    name: ${ATLAS_PROXY_NETWORK:-my-network}
+  database:
+    external: true
+    name: ${ATLAS_DB_NETWORK:?Set ATLAS_DB_NETWORK}
+
+volumes:
+  keys:
