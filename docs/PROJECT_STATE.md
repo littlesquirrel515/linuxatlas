@@ -1,5 +1,11 @@
 # Project state
 
+## HTTPS rollout on sg-gcp
+
+- The five Linux Atlas domains and their `www` names serve the app through Cloudflare and the shared Nginx. The app upstream remains on the private Docker network.
+- The Cloudflare Origin CA certificate covers all ten names and expires November 26, 2041 UTC. Public HTTPS, HTTP redirects, and the origin certificate were checked on all ten names.
+- Cloudflare currently uses Full encryption. Switching the five zones to Full (strict) is pending a token with Zone Settings Edit. Nginx redirects HTTP to HTTPS.
+
 ## December 2026 catalogue update
 
 - Public navigation uses an accessible globe link to switch languages. English public pages localize the surrounding UI, installation labels and fallback messages. User-authored community posts retain their original language.
