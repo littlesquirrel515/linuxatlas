@@ -1,5 +1,7 @@
 # 集成测试
 
+`node tests/locale-catalog.mjs` 从仓库根目录运行，为只读回归检查。通过 `BASE_URL` 指定服务地址，通过 `CHROME_PATH` 指定本机 Chromium。覆盖 15 条英文公共页面、球形语言切换、英中目录排序和本批次上游版本。
+
 0.9执行 `node v09-live.mjs`，为只读运营预览验收。覆盖8套桌面环境各20张图片、列表封面与计数、GNOME轮播加载/切换、“加入我们”页面及浏览器脚本错误；另用 `work/check_gallery_urls.py` 核验160个官方图片URL均返回图片内容。
 
 0.7执行 `node v07-live.mjs`，为只读运营预览验收，共24项。核对317款软件、15个分类的实时计数、桌面四组分类侧栏、当前选中状态、移动端热门入口与完整分类弹层、Tauon 官网截图实际加载，以及 BleachBit、向日葵、NoMachine、GNOME Connections、Czkawka/Krokiet、Tauon、Bforartists、OpenSCAD、既有 Blender 和 BleachBit 6.0.4 双语资讯。

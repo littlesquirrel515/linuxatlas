@@ -1,5 +1,11 @@
 # Project state
 
+## December 2026 catalogue update
+
+- Public navigation uses an accessible globe link to switch languages. English public pages localize the surrounding UI, installation labels and fallback messages. User-authored community posts retain their original language.
+- The public catalogue uses separate editorial starting lists for English and Simplified Chinese. Searches prioritize exact names. The rankings are editorial choices, with no traffic data behind them.
+- Five manually checked upstream Linux releases and two projects whose maintainers disclose AI-assisted development are recorded in the catalogue seed. For updates on an initialized database, run `--seed-applications` in a one-off app container. It adds catalogue records and reviewed release channels without reimporting articles or overwriting existing translations.
+
 Verified snapshot: 2026-10-09. Current milestone: **v0.13 — user toolbox, sharing and moderated community**, with incremental catalogue additions.
 
 ## Completed
@@ -11,7 +17,7 @@ Verified snapshot: 2026-10-09. Current milestone: **v0.13 — user toolbox, shar
 - **New:** browser-local favourites for software/news/guides/distros/desktops, shareable lists and recipient import; public `/saved` and `/community` navigation.
 - **New:** anonymous topics/replies with pending/published/rejected review workflow, paginated localized lists, private pending content, admin review UI, audit/version checks and parent-topic visibility enforcement.
 - Migration 17 applied to the configured remote database. Temporary API-test accounts/posts were removed after verification.
-- Source tree moved into the current workspace `C:\Users\Administrator\Documents\ChatGPT\Linux Atlas`. Git exists on `master` but has no commits yet. `.env`, keys and generated artifacts are ignored.
+- The repository uses GitHub and deploys from `master` in `/data/linuxatlas` on `sg-gcp`. `.env`, keys and generated artifacts are ignored.
 
 ## Verified operational data
 

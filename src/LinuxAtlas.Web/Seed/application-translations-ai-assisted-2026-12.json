@@ -1,0 +1,14 @@
+[
+  {
+    "slug": "hyper-linux",
+    "name": "Hyper Linux",
+    "summary": "An experimental Linux control panel for the HyperX Cloud III Wireless headset. The maintainer discloses AI-assisted development.",
+    "description": "Hyper Linux uses Qt, Python and PipeWire to show battery, mute and microphone status and provide a software equalizer. The maintainer discloses the use of AI in the repository and release notes.\n\nThis is an independent community project. The maintainer verified the 03f0:05b7 receiver on CachyOS and KDE Plasma. Other hardware variants and equalizer output still need broader testing."
+  },
+  {
+    "slug": "ai-control-center",
+    "name": "AI Control Center",
+    "summary": "An independent desktop client for the Muse, Claude and ChatGPT websites. The maintainer discloses using Claude Code to build it.",
+    "description": "AI Control Center puts the three services in one desktop window and keeps their browser sessions separate. The maintainer describes building most of the project through conversations with Claude Code, with a human directing and testing it.\n\nLinux builds are available as an x86-64 AppImage. Each provider sets its own account, subscription and usage terms."
+  }
+]

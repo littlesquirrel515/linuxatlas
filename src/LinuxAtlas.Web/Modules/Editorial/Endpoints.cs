@@ -13,10 +13,10 @@ public static class EditorialEndpoints
         app.MapGet("/feed.xml",async(EditorialStore store,HttpRequest request)=>{
             var lang=Validation.Locale(request.Query["lang"]);var data=await store.List("news",1,false,null,lang);
             var origin=$"{request.Scheme}://{request.Host}";
-            var channel=new XElement("channel",new XElement("title",lang=="en"?"Linux Atlas Daily":"Linux Atlas 日报"),new XElement("link",origin+"/news"),new XElement("description",lang=="en"?"Linux news digests with original sources":"Linux 资讯导读与来源链接"),new XElement("language",lang));
+            var channel=new XElement("channel",new XElement("title",lang=="en"?"Linux Atlas Daily":"Linux Atlas 日报"),new XElement("link",origin+"/news?lang="+lang),new XElement("description",lang=="en"?"Linux news digests with original sources":"Linux 资讯导读与来源链接"),new XElement("language",lang));
             foreach(var c in data.GetProperty("items").EnumerateArray()){
-                var url=origin+"/news/"+Uri.EscapeDataString(c.GetProperty("slug").GetString()!);
-                channel.Add(new XElement("item",new XElement("title",c.GetProperty("title").GetString()),new XElement("link",url),new XElement("guid",new XAttribute("isPermaLink","true"),url),new XElement("description",c.GetProperty("summary").GetString()+" 原文来源："+c.GetProperty("sourceUrl").GetString()),new XElement("pubDate",c.GetProperty("publishedAt").GetDateTimeOffset().UtcDateTime.ToString("R",CultureInfo.InvariantCulture))));
+                var permalink=origin+"/news/"+Uri.EscapeDataString(c.GetProperty("slug").GetString()!);
+                channel.Add(new XElement("item",new XElement("title",c.GetProperty("title").GetString()),new XElement("link",permalink+"?lang="+lang),new XElement("guid",new XAttribute("isPermaLink","true"),permalink),new XElement("description",c.GetProperty("summary").GetString()+(lang=="en"?" Original source: ":" 原文来源：")+c.GetProperty("sourceUrl").GetString()),new XElement("pubDate",c.GetProperty("publishedAt").GetDateTimeOffset().UtcDateTime.ToString("R",CultureInfo.InvariantCulture))));
             }
             return Results.Text(new XDocument(new XElement("rss",new XAttribute("version","2.0"),channel)).ToString(),"application/rss+xml; charset=utf-8");
         });

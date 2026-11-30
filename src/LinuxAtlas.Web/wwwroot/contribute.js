@@ -4,6 +4,9 @@ import'/navigation.js';
 import{attachMarkdownEditor}from'/markdown.js';
 
 const root=document.querySelector('#contribute'),params=new URLSearchParams(location.search),en=locale==='en';
+document.title=(en?'Contribute':'投稿与软件发布')+' · Linux Atlas';
+document.querySelector('meta[name="description"]').content=en?'Apply to contribute news or software to Linux Atlas.':'申请成为 Linux Atlas 资讯投稿者或软件发布者。';
+
 const L=(zh,english)=>en?english:zh;
 const result=(message,error=false)=>`<div class="${error?'error':'notice'}">${esc(message)}</div>`;
 let me=null;

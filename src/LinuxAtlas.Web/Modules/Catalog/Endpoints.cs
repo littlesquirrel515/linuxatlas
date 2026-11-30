@@ -5,13 +5,32 @@ namespace LinuxAtlas.Modules.Catalog;
 
 public static class Endpoints
 {
+    static readonly string[] EnglishFeatured =
+    [
+        "firefox", "libreoffice", "vscode", "vlc", "steam", "thunderbird", "gimp", "obs-studio",
+        "blender", "discord", "signal", "obsidian", "keepassxc", "bitwarden", "krita", "inkscape",
+        "audacity", "kdenlive", "telegram", "chromium"
+    ];
+
+    static readonly string[] ChineseFeatured =
+    [
+        "wechat", "qq", "wps-office", "firefox", "vscode", "vlc", "steam", "libreoffice",
+        "obsidian", "obs-studio", "gimp", "blender", "krita", "inkscape", "thunderbird"
+    ];
+
     const string Shape="jsonb_build_object('id',a.id,'name',COALESCE(at.name,a.name),'slug',a.slug,'summary',COALESCE(at.summary,a.summary),'description',COALESCE(at.description,a.description),'websiteUrl',a.website_url,'iconUrl',a.icon_url,'license',a.license,'status',a.status,'revision',a.revision,'updatedAt',a.updated_at,'screenshots',COALESCE((SELECT m.screenshots FROM linuxatlas.application_metadata m WHERE m.application_id=a.id),'[]'::jsonb),'categories',COALESCE((SELECT jsonb_agg(jsonb_build_object('id',c.id,'name',COALESCE(ct.name,c.name),'slug',c.slug) ORDER BY COALESCE(ct.name,c.name)) FROM linuxatlas.categories c JOIN linuxatlas.application_categories ac ON ac.category_id=c.id LEFT JOIN linuxatlas.category_translations ct ON ct.category_id=c.id AND ct.locale=@lang WHERE ac.application_id=a.id),'[]'::jsonb),'channels',COALESCE((SELECT jsonb_agg(jsonb_build_object('name',ch.name,'packageType',ch.package_type,'version',ch.version,'sourceUrl',ch.source_url,'installCommand',ch.install_command) ORDER BY ch.sort_order) FROM linuxatlas.channels ch WHERE ch.application_id=a.id),'[]'::jsonb),'translations',CASE WHEN @admin THEN COALESCE((SELECT jsonb_agg(jsonb_build_object('locale',x.locale,'name',x.name,'summary',x.summary,'description',x.description)) FROM linuxatlas.application_translations x WHERE x.application_id=a.id),'[]'::jsonb) ELSE '[]'::jsonb END)";
     static async Task<IResult> List(Database db,string? q,string? category,int? page,bool admin,string? requestedLanguage)
     {
         var lang=Validation.Locale(requestedLanguage);var p=Math.Clamp(page??1,1,100000);var query=(q??"").Trim();if(query.Length>200)return Results.BadRequest();
         var pattern="%"+query.Replace("\\","\\\\").Replace("%","\\%").Replace("_","\\_")+"%";
         var filter="(@admin OR a.status='published') AND (@q='' OR COALESCE(at.name,a.name) ILIKE @pattern OR COALESCE(at.summary,a.summary) ILIKE @pattern) AND (@cat='' OR EXISTS(SELECT 1 FROM linuxatlas.application_categories ac JOIN linuxatlas.categories c ON c.id=ac.category_id WHERE ac.application_id=a.id AND c.slug=@cat))";
-        return Results.Ok(await db.Json($"SELECT jsonb_build_object('items',COALESCE((SELECT jsonb_agg(item) FROM (SELECT {Shape} item FROM linuxatlas.applications a LEFT JOIN linuxatlas.application_translations at ON at.application_id=a.id AND at.locale=@lang WHERE {filter} ORDER BY a.updated_at DESC,a.id LIMIT 24 OFFSET @offset) t),'[]'::jsonb),'total',(SELECT count(*) FROM linuxatlas.applications a LEFT JOIN linuxatlas.application_translations at ON at.application_id=a.id AND at.locale=@lang WHERE {filter}),'page',@page,'pageSize',24)::text",("admin",admin),("lang",lang),("q",query),("pattern",pattern),("cat",category??""),("offset",(p-1)*24),("page",p)));
+        var order=admin?"a.updated_at DESC,a.id":"""
+            CASE WHEN @q<>'' AND lower(COALESCE(at.name,a.name))=lower(@q) THEN 0 ELSE 1 END,
+            CASE WHEN @q='' THEN array_position(@featured,a.slug) END NULLS LAST,
+            CASE WHEN @lang='en' AND @q='' THEN lower(COALESCE(at.name,a.name)) END,
+            a.updated_at DESC,a.id
+            """;
+        return Results.Ok(await db.Json($"SELECT jsonb_build_object('items',COALESCE((SELECT jsonb_agg(item ORDER BY position) FROM (SELECT {Shape} item,row_number() OVER (ORDER BY {order}) position FROM linuxatlas.applications a LEFT JOIN linuxatlas.application_translations at ON at.application_id=a.id AND at.locale=@lang WHERE {filter} ORDER BY position LIMIT 24 OFFSET @offset) t),'[]'::jsonb),'total',(SELECT count(*) FROM linuxatlas.applications a LEFT JOIN linuxatlas.application_translations at ON at.application_id=a.id AND at.locale=@lang WHERE {filter}),'page',@page,'pageSize',24)::text",("admin",admin),("lang",lang),("q",query),("pattern",pattern),("featured",lang=="en"?EnglishFeatured:ChineseFeatured),("cat",category??""),("offset",(p-1)*24),("page",p)));
     }
     public static void MapCatalog(this WebApplication app)
     {
