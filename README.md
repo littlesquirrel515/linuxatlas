@@ -134,6 +134,8 @@ compose=(docker compose -f compose.sg-gcp.yaml)
 
 没有共享反向代理的服务器可以用 `compose.yaml` 启动应用和 Caddy，由 Caddy 提供 HTTPS。此方式需要 80/443 可用，以及独立的数据库网络。
 
+正式域名确定前，可将 `SITE_DOMAIN` 设为服务器公网 IP，并运行 `docker compose -f compose.sg-gcp.yaml --profile ip-preview up -d app preview`。临时 Nginx 默认通过 TCP 15432 提供 HTTP 只读预览。接入正式 HTTPS 后，停止 `preview` 并将 `SITE_DOMAIN` 改为正式域名。
+
 ## 备份与升级
 
 上线前先建立可恢复备份。对独立数据库使用 `pg_dump -Fc`，将备份保存在服务器之外并定期验证 `pg_restore`。现有共享数据库可只导出 `--schema=linuxatlas`。keys卷也需要备份。
