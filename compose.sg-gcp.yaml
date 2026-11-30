@@ -7,6 +7,7 @@ services:
       service: app
     environment:
       TrustedProxy: ${ATLAS_TRUSTED_PROXY:?Set ATLAS_TRUSTED_PROXY to the Nginx container address}
+      AllowedHosts: ${ATLAS_ALLOWED_HOSTS:-${SITE_DOMAIN:?Set SITE_DOMAIN}}
     ports:
       - "127.0.0.1:${ATLAS_HTTP_PORT:-18081}:8080"
     networks:

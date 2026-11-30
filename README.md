@@ -134,7 +134,9 @@ compose=(docker compose -f compose.sg-gcp.yaml)
 
 没有共享反向代理的服务器可以用 `compose.yaml` 启动应用和 Caddy，由 Caddy 提供 HTTPS。此方式需要 80/443 可用，以及独立的数据库网络。
 
-正式域名确定前，可将 `SITE_DOMAIN` 设为服务器公网 IP，并运行 `docker compose -f compose.sg-gcp.yaml --profile ip-preview up -d app preview`。临时 Nginx 默认通过 TCP 15432 提供 HTTP 只读预览。接入正式 HTTPS 后，停止 `preview` 并将 `SITE_DOMAIN` 改为正式域名。
+正式域名确定前，可将 `SITE_DOMAIN` 设为服务器公网 IP，并运行 `docker compose -f compose.sg-gcp.yaml --profile ip-preview up -d app preview`。临时 Nginx 默认通过 TCP 15432 提供 HTTP 只读预览。
+
+正式 HTTPS 使用 `deploy/nginx-sg-gcp.conf`，安装在服务器的 `/data/nginx/conf.d/linuxatlas.conf`。为配置内的五个根域名和五个 `www` 域名启用 Cloudflare DNS 代理及 **Full (strict)**。源站 Origin CA 证书和私钥放在 `/data/certificates/cloudflare/linuxatlas-origin.crt` 和 `linuxatlas-origin.key`。在服务器 `.env` 中将 `SITE_DOMAIN` 设为 `linuxatlas.io`，将 `ATLAS_ALLOWED_HOSTS` 设为由分号分隔的十个主机名。用 `docker exec nginx nginx -t` 验证配置后热重载 Nginx。公网 HTTPS 验证通过后可停止 `preview`。
 
 ## 备份与升级
 
