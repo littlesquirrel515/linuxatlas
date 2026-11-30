@@ -125,12 +125,13 @@ docker compose build app
   export ConnectionStrings__Atlas
   docker compose run --rm -e ConnectionStrings__Atlas app --migrate
 )
+# 首次部署时先完成运行角色授权、创建管理员和初始化内容，再启动站点
 # 首次启动
 docker compose up -d app proxy
 # 此后的应用更新用 docker compose up -d --no-deps app
 ```
 
-首次初始化时，在完成迁移和运行账号授权后，单独运行 `docker compose run --rm app --seed-content`，并通过一次性容器环境传入 `Bootstrap__Username` 和 `Bootstrap__Password` 执行 `--create-admin`。应用密钥与 Caddy 状态由各自的命名卷持久化。发布后通过站点 HTTPS 检查 `/health/ready` 和 `/api/v1/applications`。
+首次初始化时，在完成迁移和运行账号授权后，先通过一次性容器环境传入 `Bootstrap__Username` 和 `Bootstrap__Password` 执行 `--create-admin`，再运行 `docker compose run --rm app --seed-content`。应用密钥与 Caddy 状态由各自的命名卷持久化。发布后通过站点 HTTPS 检查 `/health/ready` 和 `/api/v1/applications`。
 
 ## 备份与升级
 
