@@ -1,0 +1,37 @@
+import assert from 'node:assert/strict';
+import{createRequire}from'node:module';const require=createRequire(import.meta.url);const{chromium,request}=process.env.PLAYWRIGHT_MODULE?require(process.env.PLAYWRIGHT_MODULE):require('playwright');
+if(process.env.CONFIRM_ISOLATED_TEST_DB!=='yes')throw Error('Run only on isolated test DB');
+const baseURL=process.env.TEST_BASE_URL||'http://127.0.0.1:5081',password=process.env.TEST_ADMIN_PASSWORD;if(!password)throw Error('TEST_ADMIN_PASSWORD required');
+let count=0;const check=(name,x)=>{assert.ok(x,name);count++;console.log('PASS '+name)};
+const ctx=await request.newContext({baseURL}),anon=await request.newContext({baseURL});
+let token=(await(await ctx.get('/api/v1/auth/csrf')).json()).token;
+const write=(method,url,data,headers={})=>ctx.fetch(url,{method,data,headers:{'X-CSRF-TOKEN':token,...headers}});
+check('login',(await write('POST','/api/v1/auth/login',{username:'admin',password})).status()===204);token=(await(await ctx.get('/api/v1/auth/csrf')).json()).token;
+check('anonymous content admin denied',(await anon.get('/api/v1/admin/content?kind=news')).status()===401);
+for(const[kind,n]of[['news',4],['guide',6],['distro',8],['page',6]])check(kind+' seeded',(await(await anon.get('/api/v1/content?kind='+kind)).json()).total>=n);
+const krita=await(await anon.get('/api/v1/applications/krita')).json();check('Krita sources',krita.channels.length===2);const metadata=await(await anon.get('/api/v1/applications/krita/metadata')).json();check('metadata and screenshots',metadata.screenshots.length>0&&metadata.sourceUrl.includes('flathub.org'));
+const thunder=await(await anon.get('/api/v1/applications/thunderbird')).json();check('EOL Flatpak excluded',thunder.channels.every(c=>c.packageType!=='flatpak'));
+const suffix=Date.now(),article={kind:'news',slug:'test-news-'+suffix,title:'集成测试新闻 '+suffix,summary:'核对新闻编辑流程',body:'测试原创内容 <script>alert(1)</script>',topic:'应用更新',sourceUrl:'https://example.com/news',sourceName:'测试来源',sourcePublishedAt:'2026-08-01T00:00:00Z',links:[{label:'官方说明',url:'https://example.com/help'}],relatedApplicationId:krita.id,status:'draft'};
+let r=await write('POST','/api/v1/admin/content',article);check('create content',r.status()===201);const id=(await r.json()).id;
+check('draft hidden',(await anon.get('/api/v1/content/news/'+article.slug)).status()===404);
+check('future date rejected',(await write('POST','/api/v1/admin/content',{...article,slug:'future-'+suffix,sourcePublishedAt:'2099-01-01T00:00:00Z'})).status()===400);
+check('source required',(await write('POST','/api/v1/admin/content',{...article,slug:'missing-'+suffix,sourceUrl:''})).status()===400);
+check('unsafe resource rejected',(await write('POST','/api/v1/admin/content',{...article,slug:'unsafe-'+suffix,links:[{label:'bad',url:'javascript:alert(1)'}]})).status()===400);
+article.status='published';check('publish',(await write('PUT','/api/v1/admin/content/'+id,article,{'If-Match':'1'})).status()===204);check('revision conflict',(await write('PUT','/api/v1/admin/content/'+id,article,{'If-Match':'1'})).status()===409);
+const news=await(await anon.get('/api/v1/content/news/'+article.slug)).json();check('related app and dates',news.relatedApplicationSlug==='krita'&&news.publishedAt!==news.sourcePublishedAt);
+check('RSS',((await(await anon.get('/feed.xml')).text()).includes('<rss version="2.0">')));
+const old=await(await ctx.get('/api/v1/site')).json();check('save site',(await write('PUT','/api/v1/admin/site',{operatorName:old.operatorName,contactEmail:'test@example.com',feedbackUrl:''},{'If-Match':String(old.revision)})).status()===204);check('site conflict',(await write('PUT','/api/v1/admin/site',{operatorName:old.operatorName,contactEmail:'test@example.com',feedbackUrl:''},{'If-Match':String(old.revision)})).status()===409);await write('PUT','/api/v1/admin/site',old,{'If-Match':String(old.revision+1)});
+const anonToken=(await(await anon.get('/api/v1/auth/csrf')).json()).token;r=await anon.post('/api/v1/feedback',{data:{name:'测试访客',email:'test@example.com',subject:'反馈测试',message:'测试消息',website:''},headers:{'X-CSRF-TOKEN':anonToken}});check('feedback receipt',r.status()===201);const feedback=(await r.json()).id;
+check('feedback visible to admin',(await(await ctx.get('/api/v1/admin/feedback')).json()).items.some(f=>f.id===feedback));check('mark processed',(await write('PUT','/api/v1/admin/feedback/'+feedback,{status:'done'})).status()===204);check('delete feedback',(await write('DELETE','/api/v1/admin/feedback/'+feedback)).status()===204);
+const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||undefined,headless:true});try{
+const page=await browser.newPage({viewport:{width:1440,height:1000}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+for(const[path,heading]of[['/news','Linux 日报'],['/guides','新手起步'],['/distros','发行版导航'],['/pages/about','关于 Linux Atlas'],['/pages/privacy','隐私说明'],['/contact','联系我们']]){await page.goto(baseURL+path);await page.getByRole('heading',{name:heading,exact:true}).waitFor();check('page '+path,true)}
+await page.getByLabel('称呼').fill('浏览器测试');await page.getByLabel('主题').fill('来自表单');await page.getByLabel('反馈内容').fill('确认反馈表单可用');await page.getByRole('button',{name:'提交反馈'}).click();await page.getByText(/反馈已保存，编号/).waitFor();check('contact form writes',true);
+await page.goto(baseURL+'/news/'+article.slug);await page.getByRole('heading',{name:article.title,exact:true}).waitFor();check('article body escaped',await page.locator('.article-body').textContent()===article.body);
+await page.goto(baseURL+'/admin');await page.getByLabel('用户名').fill('admin');await page.getByLabel('密码',{exact:true}).fill(password);await page.getByRole('button',{name:'登录后台'}).click();await page.getByRole('heading',{name:'软件管理'}).waitFor();await page.getByRole('button',{name:'资讯管理',exact:true}).click();await page.getByRole('button',{name:'＋ 新增内容'}).click();await page.getByLabel('标题',{exact:false}).fill('浏览器内容 '+suffix);await page.getByLabel('URL 标识').fill('ui-news-'+suffix);await page.getByLabel('摘要').fill('浏览器资讯摘要');await page.getByLabel('正文').fill('编辑器内容');await page.getByLabel('原始来源名称').fill('官方测试来源');await page.getByLabel('原始来源 URL').fill('https://example.com/news');await page.getByLabel('原文发布日期').fill('2026-08-01T12:00');await page.getByLabel('发布状态').selectOption('published');await page.getByRole('button',{name:'保存内容',exact:true}).click();await page.getByText('内容已保存。已发布内容会出现在对应栏目。',{exact:true}).waitFor();check('browser editorial publish',(await anon.get('/api/v1/content/news/ui-news-'+suffix)).status()===200);
+await page.getByRole('button',{name:'访客反馈',exact:true}).click();await page.getByRole('heading',{name:'访客反馈',exact:true}).waitFor();check('feedback admin UI',true);
+await page.setViewportSize({width:390,height:844});for(const path of['/','/news','/guides','/contact','/?app=krita']){await page.goto(baseURL+path);await page.locator('main h1').waitFor();check('mobile '+path,await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))}
+check('browser no runtime errors',errors.length===0);
+}finally{await browser.close()}
+article.status='draft';check('unpublish content',(await write('PUT','/api/v1/admin/content/'+id,article,{'If-Match':'2'})).status()===204);check('unpublished hidden',(await anon.get('/api/v1/content/news/'+article.slug)).status()===404);
+await ctx.dispose();await anon.dispose();console.log('Completed '+count+' editorial checks.');

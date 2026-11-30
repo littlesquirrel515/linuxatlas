@@ -1,0 +1,12 @@
+CREATE SCHEMA IF NOT EXISTS linuxatlas;
+CREATE TABLE IF NOT EXISTS linuxatlas.schema_versions(version integer PRIMARY KEY, applied_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE IF NOT EXISTS linuxatlas.admins(id uuid PRIMARY KEY, username varchar(100) UNIQUE NOT NULL, password_hash text NOT NULL, session_version integer NOT NULL DEFAULT 1, created_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE IF NOT EXISTS linuxatlas.categories(id uuid PRIMARY KEY, name varchar(100) NOT NULL, slug varchar(100) UNIQUE NOT NULL);
+CREATE TABLE IF NOT EXISTS linuxatlas.applications(id uuid PRIMARY KEY, name varchar(160) NOT NULL, slug varchar(100) UNIQUE NOT NULL, summary varchar(400) NOT NULL, description text NOT NULL, website_url text, icon_url text, license varchar(100), status varchar(20) NOT NULL CHECK(status IN ('draft','published')), revision integer NOT NULL DEFAULT 1, created_at timestamptz NOT NULL DEFAULT now(), updated_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE IF NOT EXISTS linuxatlas.application_categories(application_id uuid NOT NULL REFERENCES linuxatlas.applications(id) ON DELETE CASCADE, category_id uuid NOT NULL REFERENCES linuxatlas.categories(id) ON DELETE RESTRICT, PRIMARY KEY(application_id,category_id));
+CREATE TABLE IF NOT EXISTS linuxatlas.channels(id uuid PRIMARY KEY, application_id uuid NOT NULL REFERENCES linuxatlas.applications(id) ON DELETE CASCADE, name varchar(100) NOT NULL, package_type varchar(40) NOT NULL, version varchar(100), source_url text NOT NULL, install_command text, sort_order integer NOT NULL);
+CREATE TABLE IF NOT EXISTS linuxatlas.audit_logs(id uuid PRIMARY KEY, actor_id uuid NOT NULL, action varchar(100) NOT NULL, entity_id uuid NOT NULL, occurred_at timestamptz NOT NULL DEFAULT now());
+CREATE INDEX IF NOT EXISTS ix_applications_listing ON linuxatlas.applications(status,updated_at DESC,id);
+CREATE INDEX IF NOT EXISTS ix_application_categories_category ON linuxatlas.application_categories(category_id);
+CREATE INDEX IF NOT EXISTS ix_channels_application ON linuxatlas.channels(application_id);
+INSERT INTO linuxatlas.schema_versions(version) VALUES(1) ON CONFLICT DO NOTHING;

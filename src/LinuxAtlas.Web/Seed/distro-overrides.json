@@ -1,0 +1,244 @@
+[
+  {
+    "slug": "ubuntu",
+    "screenshots": ["/media/distros/ubuntu-desktop.jpeg", "/media/distros/ubuntu-welcome.jpeg", "/media/distros/ubuntu-applications.jpeg"],
+    "zh": {
+      "title": "Ubuntu",
+      "summary": "兼顾新手体验、硬件支持和长期维护的 Debian 系桌面发行版，适合第一次安装 Linux、日常办公与开发工作。",
+      "topic": "Debian 系 · GNOME · APT / Snap",
+      "body": "## 它是什么\n\nUbuntu 是由 Canonical 推动、建立在 Debian 基础上的通用 Linux 发行版。桌面版以 GNOME 为默认桌面，并针对安装、驱动、语言、无障碍和日常设置提供图形化入口。软件通常来自 APT/DEB 仓库与 Snap，也可以自行启用 Flatpak。\n\n## 适合谁\n\n如果你第一次从 Windows 或 macOS 转向 Linux，希望获得较多硬件厂商资料、中文社区经验和第三方软件支持，Ubuntu 往往是容易开始的选择。LTS 长期支持版本更适合主力电脑与稳定工作环境；中间版本更新更快，但支持周期也更短。\n\n## 使用前知道这些\n\n先在 Live USB 环境测试 Wi-Fi、蓝牙、休眠、摄像头和显卡，再决定安装。涉及磁盘分区、双系统或全盘加密时务必先备份。安装软件时要区分 DEB、Snap 和 Flatpak，同一软件不要无目的地重复安装多个格式。\n\n## 图片说明\n\n上方图片来自 Ubuntu 官方桌面安装文档，展示 24.04 桌面、欢迎设置和应用选择。新版界面可能变化，请以官方发布说明为准。",
+      "links": [
+        {"label":"Ubuntu 桌面官网","url":"https://ubuntu.com/desktop"},
+        {"label":"下载 Ubuntu Desktop","url":"https://ubuntu.com/download/desktop"},
+        {"label":"官方桌面文档","url":"https://documentation.ubuntu.com/desktop/en/latest/"},
+        {"label":"官方安装教程与完整截图","url":"https://documentation.ubuntu.com/desktop/en/24.04/tutorial/install-ubuntu-desktop/"},
+        {"label":"版本与支持周期","url":"https://ubuntu.com/about/release-cycle"}
+      ]
+    },
+    "en": {
+      "title": "Ubuntu",
+      "summary": "A Debian-based desktop distribution balancing newcomer-friendly setup, hardware enablement and long-term maintenance for everyday work and development.",
+      "topic": "Debian family · GNOME · APT / Snap",
+      "body": "## What it is\n\nUbuntu is a general-purpose Linux distribution developed by Canonical on a Debian base. Its desktop edition uses GNOME by default and provides graphical paths for installation, drivers, language, accessibility and everyday settings. Software commonly comes from APT/DEB repositories and Snap, while Flatpak can be enabled separately.\n\n## Who it suits\n\nUbuntu is a practical first choice for people moving from Windows or macOS who value broad hardware documentation, a large community and strong third-party software coverage. LTS releases fit stable primary machines; interim releases move faster but have shorter support windows.\n\n## Before installing\n\nUse the live environment to test Wi-Fi, Bluetooth, suspend, cameras and graphics. Back up before partitioning, dual boot or encryption. Learn whether an app is installed as DEB, Snap or Flatpak so that duplicate installations do not become confusing.\n\n## About the images\n\nThe images above come from Ubuntu's official desktop installation documentation and show the 24.04 desktop, welcome flow and application selection. Newer releases may look different.",
+      "links": [
+        {"label":"Ubuntu Desktop","url":"https://ubuntu.com/desktop"},
+        {"label":"Download Ubuntu Desktop","url":"https://ubuntu.com/download/desktop"},
+        {"label":"Official desktop documentation","url":"https://documentation.ubuntu.com/desktop/en/latest/"},
+        {"label":"Installation tutorial and full screenshots","url":"https://documentation.ubuntu.com/desktop/en/24.04/tutorial/install-ubuntu-desktop/"},
+        {"label":"Release cycle","url":"https://ubuntu.com/about/release-cycle"}
+      ]
+    }
+  },
+  {
+    "slug": "fedora",
+    "screenshots": ["/media/distros/fedora-apps.webp", "/media/distros/fedora-dark.webp", "/media/distros/fedora-language.webp"],
+    "zh": {
+      "title": "Fedora Workstation",
+      "summary": "更新节奏积极、贴近上游技术的 RPM 系桌面发行版，以干净的 GNOME 体验、开发工具和容器工作流见长。",
+      "topic": "RPM 系 · GNOME · DNF / Flatpak",
+      "body": "## 它是什么\n\nFedora 是社区驱动的 Linux 发行版，Fedora Workstation 是面向笔记本和台式机的官方桌面版本。它通常提供较新的内核、GNOME 与开发工具，并把不少新技术先带给桌面用户。软件主要通过 DNF/RPM 管理，图形软件中心也能使用 Flatpak。\n\n## 适合谁\n\n它适合开发者、希望较早使用新 Linux 技术的人，以及喜欢接近 GNOME 原生工作方式的用户。Fedora 的发布节奏比传统长期支持发行版快，定期升级是正常维护的一部分。若偏爱 KDE 或不可变系统，也应比较 Fedora KDE Plasma Desktop 与 Atomic Desktops，而不是只看 Workstation。\n\n## 使用前知道这些\n\n先确认显卡、媒体编解码器和所需专有软件的获取路径。工作站升级前阅读发布说明，保留备份，并确认常用开发环境或第三方仓库已支持新版本。\n\n## 图片说明\n\n上方图片来自 Fedora Workstation 官方展示页，分别呈现软件中心、深色主题和语言支持；实际桌面会随 Fedora 与 GNOME 版本演进。",
+      "links": [
+        {"label":"Fedora Workstation 官网与完整截图","url":"https://fedoraproject.org/workstation/"},
+        {"label":"官方下载","url":"https://fedoraproject.org/workstation/download/"},
+        {"label":"Fedora 官方文档","url":"https://docs.fedoraproject.org/"},
+        {"label":"版本生命周期","url":"https://docs.fedoraproject.org/en-US/releases/lifecycle/"},
+        {"label":"其他桌面版本","url":"https://fedoraproject.org/spins/"}
+      ]
+    },
+    "en": {
+      "title": "Fedora Workstation",
+      "summary": "A fast-moving RPM desktop distribution close to upstream Linux, known for a clean GNOME experience, developer tooling and container workflows.",
+      "topic": "RPM family · GNOME · DNF / Flatpak",
+      "body": "## What it is\n\nFedora is a community-driven Linux distribution, and Fedora Workstation is its official laptop and desktop edition. It generally ships recent kernels, GNOME and development tools, bringing newer Linux technology to desktop users early. DNF/RPM handles system packages and the graphical software center can also use Flatpak.\n\n## Who it suits\n\nIt fits developers, people who want newer Linux technology and users who prefer GNOME's upstream workflow. Fedora releases move faster than long-term-support distributions, so periodic upgrades are part of normal maintenance. Compare the KDE Plasma edition and Atomic Desktops if those models suit you better.\n\n## Before installing\n\nCheck the route for graphics drivers, media codecs and proprietary software you depend on. Read release notes before upgrades, keep backups, and confirm third-party repositories and development environments support the next release.\n\n## About the images\n\nThese images come from Fedora Workstation's official showcase and illustrate software discovery, dark style and language support. Details change with Fedora and GNOME releases.",
+      "links": [
+        {"label":"Fedora Workstation and full showcase","url":"https://fedoraproject.org/workstation/"},
+        {"label":"Official download","url":"https://fedoraproject.org/workstation/download/"},
+        {"label":"Fedora documentation","url":"https://docs.fedoraproject.org/"},
+        {"label":"Release life cycle","url":"https://docs.fedoraproject.org/en-US/releases/lifecycle/"},
+        {"label":"Alternative desktop spins","url":"https://fedoraproject.org/spins/"}
+      ]
+    }
+  },
+  {
+    "slug": "linux-mint",
+    "screenshots": ["/media/distros/mint-desktop-1.jpg", "/media/distros/mint-desktop-2.jpg", "/media/distros/mint-desktop-3.jpg"],
+    "zh": {
+      "title": "Linux Mint",
+      "summary": "强调熟悉、稳妥桌面体验的 Ubuntu/Debian 系发行版，Cinnamon 版本尤其适合从 Windows 转来的普通用户。",
+      "topic": "Ubuntu / Debian 系 · Cinnamon · APT",
+      "body": "## 它是什么\n\nLinux Mint 以易用桌面为核心，主版本通常建立在 Ubuntu 长期支持基础上，并提供 Cinnamon、MATE 与 Xfce 桌面；另有直接基于 Debian 的 LMDE。它预置了一组自研桌面工具，用于更新、驱动、软件来源、备份与日常设置。\n\n## 适合谁\n\nCinnamon 的开始菜单、任务栏和系统托盘对 Windows 用户较熟悉，适合日常办公、网页、影音和轻度开发。MATE 与 Xfce 可用于偏爱传统布局或资源更有限的设备。选择版本时先比较桌面环境，而不是只看发行版名称。\n\n## 使用前知道这些\n\n安装后先通过更新管理器完成更新，再使用驱动管理器检查硬件。Timeshift 系统快照可帮助恢复系统文件，但不能替代个人文件备份。添加 PPA 或第三方软件源前，应确认其与你当前基础版本兼容。\n\n## 图片说明\n\n上方缩略图来自 Linux Mint 官方截图页。点击下方“官方完整截图”可查看更多 Cinnamon 桌面细节与当前版本外观。",
+      "links": [
+        {"label":"Linux Mint 官网","url":"https://linuxmint.com/"},
+        {"label":"官方完整截图","url":"https://linuxmint.com/screenshots.php"},
+        {"label":"官方安装指南","url":"https://linuxmint-installation-guide.readthedocs.io/en/latest/"},
+        {"label":"版本下载","url":"https://linuxmint.com/download.php"},
+        {"label":"系统快照说明","url":"https://linuxmint-installation-guide.readthedocs.io/en/latest/timeshift.html"}
+      ]
+    },
+    "en": {
+      "title": "Linux Mint",
+      "summary": "An Ubuntu/Debian-family distribution focused on a familiar, stable desktop; its Cinnamon edition is especially approachable for Windows migrants.",
+      "topic": "Ubuntu / Debian family · Cinnamon · APT",
+      "body": "## What it is\n\nLinux Mint focuses on an approachable desktop. Its main editions are usually based on Ubuntu LTS and offer Cinnamon, MATE and Xfce, while LMDE is based directly on Debian. Mint includes its own tools for updates, drivers, software sources, backups and common settings.\n\n## Who it suits\n\nCinnamon's menu, panel and tray feel familiar to Windows users and work well for office tasks, browsing, media and light development. MATE and Xfce suit people who prefer traditional layouts or lighter resource use. Compare desktop editions before choosing.\n\n## Before installing\n\nRun Update Manager first, then use Driver Manager to inspect hardware support. Timeshift can restore system files but is not a replacement for personal-file backups. Confirm that any PPA or third-party repository supports your Mint base release.\n\n## About the images\n\nThe thumbnails above come from Linux Mint's official screenshot gallery. Follow the full gallery link for more Cinnamon details and the current release appearance.",
+      "links": [
+        {"label":"Linux Mint home","url":"https://linuxmint.com/"},
+        {"label":"Official full screenshot gallery","url":"https://linuxmint.com/screenshots.php"},
+        {"label":"Installation guide","url":"https://linuxmint-installation-guide.readthedocs.io/en/latest/"},
+        {"label":"Download editions","url":"https://linuxmint.com/download.php"},
+        {"label":"System snapshots","url":"https://linuxmint-installation-guide.readthedocs.io/en/latest/timeshift.html"}
+      ]
+    }
+  },
+  {
+    "slug": "debian",
+    "screenshots": ["/media/distros/debian-installer.png", "/media/distros/debian-project.png"],
+    "zh": {
+      "title": "Debian",
+      "summary": "历史悠久、重视自由软件与稳定性的社区发行版，是 Ubuntu 等众多系统的上游基础，也能直接作为可靠桌面使用。",
+      "topic": "Debian 系 · 多桌面 · APT",
+      "body": "## 它是什么\n\nDebian 是由全球社区维护的通用发行版，以庞大的软件仓库、清晰的社会契约和稳健发布著称。Stable 适合需要可预测更新的生产与日常环境，Testing 和 Unstable 面向希望更快获得新软件并愿意承担维护成本的用户。\n\n## 桌面选择\n\nDebian 不把用户限定在单一桌面：安装时可以选择 GNOME、KDE Plasma、Xfce、Cinnamon、MATE、LXDE 或 LXQt。Live 镜像适合先体验硬件和桌面，再决定是否安装。包管理以 APT/DEB 为核心，也可以按需使用 Flatpak。\n\n## 使用前知道这些\n\nStable 的优势是变化节制，但部分桌面软件版本可能不如滚动发行版新。安装前阅读对应架构和当前 Stable 版本的安装指南；若需要非自由固件、显卡驱动或特殊网络硬件，也应先查看官方说明。\n\n## 图片说明\n\n上方第一张是 Debian 官网展示的 Calamares 图形安装器，第二张是 Debian 官方项目视觉。Debian 没有唯一默认外观，请通过官方截图页和 Live 镜像比较具体桌面。",
+      "links": [
+        {"label":"Debian 官网","url":"https://www.debian.org/"},
+        {"label":"Debian 官方截图入口","url":"https://wiki.debian.org/ScreenShots"},
+        {"label":"下载与 Live 镜像","url":"https://www.debian.org/CD/live/"},
+        {"label":"官方文档","url":"https://www.debian.org/doc/"},
+        {"label":"Stable 安装指南","url":"https://www.debian.org/releases/stable/installmanual"}
+      ]
+    },
+    "en": {
+      "title": "Debian",
+      "summary": "A long-running community distribution centered on free software and stability, upstream to Ubuntu and many others, and a dependable desktop in its own right.",
+      "topic": "Debian family · Multiple desktops · APT",
+      "body": "## What it is\n\nDebian is a general-purpose distribution maintained by a global community, known for a large repository, a clear social contract and conservative stable releases. Stable offers predictable updates; Testing and Unstable offer newer software with greater maintenance responsibility.\n\n## Desktop choice\n\nDebian does not lock users to one desktop. The installer can offer GNOME, KDE Plasma, Xfce, Cinnamon, MATE, LXDE or LXQt. Live images let you test a desktop and hardware first. APT/DEB is the core package system, with Flatpak available when wanted.\n\n## Before installing\n\nStable changes carefully, so some desktop applications may be older than in rolling distributions. Read the installation guide for the current Stable release and your architecture, and check official guidance for firmware, graphics and unusual network hardware.\n\n## About the images\n\nThe first image shows the Calamares installer promoted on Debian's site; the second is official Debian project art. Debian has no single canonical look, so use the official screenshot entry and live images to compare desktops.",
+      "links": [
+        {"label":"Debian home","url":"https://www.debian.org/"},
+        {"label":"Official screenshot entry","url":"https://wiki.debian.org/ScreenShots"},
+        {"label":"Downloads and live images","url":"https://www.debian.org/CD/live/"},
+        {"label":"Official documentation","url":"https://www.debian.org/doc/"},
+        {"label":"Stable installation guide","url":"https://www.debian.org/releases/stable/installmanual"}
+      ]
+    }
+  },
+  {
+    "slug": "arch",
+    "screenshots": ["/media/distros/arch-logo.svg"],
+    "zh": {
+      "title": "Arch Linux",
+      "summary": "面向愿意亲手搭建和维护系统的用户：滚动更新、简洁基础系统、pacman 包管理与极其完整的 ArchWiki。",
+      "topic": "独立系 · 自选桌面 · pacman",
+      "body": "## 它是什么\n\nArch Linux 是独立开发的滚动发行版，遵循简洁、用户中心和自行选择的理念。官方安装介质提供基础环境，用户按需求选择桌面、显示服务器、网络、音频和应用，而不是接受一套固定桌面组合。系统通过 pacman 持续升级。\n\n## 适合谁\n\n它适合希望理解 Linux 组成、愿意阅读公告和 Wiki、并能处理偶发手动干预的人。它并不以“安装后立刻什么都有”为目标。ArchWiki 即使对其他发行版用户也很有价值，但命令和包名仍要结合自己的系统判断。\n\n## 使用前知道这些\n\n安装前完整阅读官方 Installation guide，并在每次较大更新前查看 Arch 新闻。AUR 是用户提交的构建脚本集合，不等同于官方仓库；使用前检查 PKGBUILD、维护状态和上游来源。保持可启动介质、重要数据备份与回滚方案。\n\n## 为什么只有品牌图\n\nArch 不指定默认桌面，因此不存在一张能代表所有 Arch 安装的“官方桌面截图”。GNOME、KDE、Xfce、Sway 或窗口管理器都可能成为它的外观。我们保留官方品牌图，并直接链接到官方桌面环境索引，避免把某个个人配置误称为 Arch 默认界面。",
+      "links": [
+        {"label":"Arch Linux 官网","url":"https://archlinux.org/"},
+        {"label":"官方下载","url":"https://archlinux.org/download/"},
+        {"label":"官方安装指南","url":"https://wiki.archlinux.org/title/Installation_guide"},
+        {"label":"桌面环境索引","url":"https://wiki.archlinux.org/title/Desktop_environment"},
+        {"label":"系统维护建议","url":"https://wiki.archlinux.org/title/System_maintenance"},
+        {"label":"升级前必看的官方新闻","url":"https://archlinux.org/news/"}
+      ]
+    },
+    "en": {
+      "title": "Arch Linux",
+      "summary": "For people who want to assemble and maintain their system: rolling updates, a minimal base, pacman package management and exceptionally thorough ArchWiki guidance.",
+      "topic": "Independent · Choose your desktop · pacman",
+      "body": "## What it is\n\nArch Linux is an independently developed rolling distribution guided by simplicity, user centrality and choice. Its installation media provides a base from which users select the desktop, display server, networking, audio and applications instead of receiving a fixed desktop stack. pacman handles continuous upgrades.\n\n## Who it suits\n\nIt suits people who want to understand their Linux system, read announcements and documentation, and handle occasional manual intervention. It is not designed to provide everything immediately after installation. ArchWiki is valuable beyond Arch, but commands and package names must still be adapted.\n\n## Before installing\n\nRead the official Installation guide fully and review Arch news before major upgrades. The AUR contains user-submitted build recipes and is not an official repository; inspect PKGBUILDs, maintenance and upstream sources. Keep boot media, backups and a recovery path.\n\n## Why there is no desktop screenshot\n\nArch defines no default desktop, so no single official desktop image can represent every installation. GNOME, KDE, Xfce, Sway or a window manager may all be the result. We show official branding and link to the desktop-environment index instead of presenting one person's setup as the default.",
+      "links": [
+        {"label":"Arch Linux home","url":"https://archlinux.org/"},
+        {"label":"Official download","url":"https://archlinux.org/download/"},
+        {"label":"Installation guide","url":"https://wiki.archlinux.org/title/Installation_guide"},
+        {"label":"Desktop environment index","url":"https://wiki.archlinux.org/title/Desktop_environment"},
+        {"label":"System maintenance","url":"https://wiki.archlinux.org/title/System_maintenance"},
+        {"label":"News to read before upgrades","url":"https://archlinux.org/news/"}
+      ]
+    }
+  },
+  {
+    "slug": "opensuse",
+    "screenshots": ["/media/distros/opensuse-welcome.png"],
+    "zh": {
+      "title": "openSUSE",
+      "summary": "同时提供稳定发布与滚动更新路线的 RPM 系发行版，以 YaST 管理中心、Btrfs 快照和 KDE/GNOME 桌面选择见长。",
+      "topic": "RPM 系 · KDE / GNOME · Zypper / YaST",
+      "body": "## 它是什么\n\nopenSUSE 社区提供不同更新模型：Tumbleweed 是经过自动化测试的滚动发行版，Leap 系列则强调更稳定、节制的生命周期。软件通过 Zypper/RPM 管理，YaST 将软件源、用户、网络、启动和服务等系统设置集中到图形或终端界面。\n\n## 适合谁\n\n喜欢 KDE Plasma、希望系统管理工具完整，或想在稳定与滚动路线之间选择的用户值得考虑 openSUSE。Tumbleweed 适合希望持续获得新桌面与工具链的人；稳定路线更适合不想频繁适应变化的工作环境。\n\n## 使用前知道这些\n\n先确认所选产品当前的支持状态和升级路线。默认 Btrfs 配合 Snapper 可提供系统快照，但仍不能替代个人数据备份。添加社区仓库时要避免混合不兼容来源，并留意软件包供应商切换提示。\n\n## 图片说明\n\n上方图片来自 openSUSE 官方网站，展示 KDE Welcome。openSUSE 可使用不同桌面，外观取决于安装选择和版本。",
+      "links": [
+        {"label":"openSUSE 官网与展示","url":"https://www.opensuse.org/"},
+        {"label":"Tumbleweed 下载","url":"https://get.opensuse.org/tumbleweed/"},
+        {"label":"Leap 下载","url":"https://get.opensuse.org/leap/"},
+        {"label":"官方文档","url":"https://doc.opensuse.org/"},
+        {"label":"openSUSE Wiki","url":"https://en.opensuse.org/Portal:Documentation"}
+      ]
+    },
+    "en": {
+      "title": "openSUSE",
+      "summary": "An RPM-family distribution offering stable and rolling paths, notable for YaST administration, Btrfs snapshots and strong KDE/GNOME choices.",
+      "topic": "RPM family · KDE / GNOME · Zypper / YaST",
+      "body": "## What it is\n\nThe openSUSE community offers different update models. Tumbleweed is a rolling distribution gated by automated testing, while the Leap line emphasizes a more measured life cycle. Zypper/RPM manages packages and YaST brings repositories, users, networking, boot and services into graphical and terminal interfaces.\n\n## Who it suits\n\nConsider openSUSE if you enjoy KDE Plasma, value integrated system administration, or want to choose between stable and rolling approaches. Tumbleweed suits people wanting current desktops and toolchains; a stable path better fits work where frequent change is unwelcome.\n\n## Before installing\n\nConfirm the current support and upgrade path of the product you choose. Btrfs with Snapper can provide system snapshots, but not a substitute for personal-data backups. Avoid mixing incompatible community repositories and pay attention to package-vendor changes.\n\n## About the image\n\nThis official openSUSE website image shows KDE Welcome. openSUSE supports multiple desktops, so appearance depends on edition and installation choices.",
+      "links": [
+        {"label":"openSUSE home and showcase","url":"https://www.opensuse.org/"},
+        {"label":"Get Tumbleweed","url":"https://get.opensuse.org/tumbleweed/"},
+        {"label":"Get Leap","url":"https://get.opensuse.org/leap/"},
+        {"label":"Official documentation","url":"https://doc.opensuse.org/"},
+        {"label":"openSUSE Wiki documentation","url":"https://en.opensuse.org/Portal:Documentation"}
+      ]
+    }
+  },
+  {
+    "slug": "pop-os",
+    "screenshots": ["/media/distros/pop-workflow.png", "/media/distros/pop-customization.png"],
+    "zh": {
+      "title": "Pop!_OS",
+      "summary": "System76 打造、以 Ubuntu 为基础的桌面发行版，聚焦生产力、显卡支持，并采用用 Rust 开发的 COSMIC 桌面。",
+      "topic": "Ubuntu 系 · COSMIC · APT / Flatpak",
+      "body": "## 它是什么\n\nPop!_OS 是美国电脑厂商 System76 开发的桌面 Linux，沿用 Ubuntu 软件生态，并围绕自家的 COSMIC 桌面构建窗口、工作区、启动器、设置和应用商店体验。系统面向普通 PC 以及 System76 硬件提供安装镜像。\n\n## 适合谁\n\n它适合开发者、创作者、多显示器用户，以及喜欢键盘驱动和自动平铺工作流的人。Ubuntu 兼容性意味着大量 DEB 软件和资料仍可参考，但 COSMIC 的交互与传统 GNOME 并不完全相同。\n\n## 使用前知道这些\n\n下载时要按硬件选择通用、NVIDIA 或 ARM 镜像，并核对官方当前说明。安装文档会提示 Secure Boot、磁盘加密与演示模式等事项。COSMIC 仍会持续快速演进，依赖扩展或特定 GNOME 工作流的用户应先在 Live 环境测试。\n\n## 图片说明\n\n上方图片来自 System76 官方 Pop!_OS 展示页，呈现窗口工作流和桌面定制。具体组件与布局随 COSMIC 更新而变化。",
+      "links": [
+        {"label":"Pop!_OS 官网与完整展示","url":"https://system76.com/pop"},
+        {"label":"官方下载与发行说明","url":"https://system76.com/download-pop/"},
+        {"label":"官方安装指南与截图","url":"https://support.system76.com/support/install-pop"},
+        {"label":"Pop!_OS 桌面基础","url":"https://support.system76.com/support/pop-basics"},
+        {"label":"System76 支持中心","url":"https://support.system76.com/"}
+      ]
+    },
+    "en": {
+      "title": "Pop!_OS",
+      "summary": "System76's Ubuntu-based desktop distribution, focused on productivity and graphics support and built around the Rust-developed COSMIC desktop.",
+      "topic": "Ubuntu family · COSMIC · APT / Flatpak",
+      "body": "## What it is\n\nPop!_OS is a desktop Linux distribution developed by US computer maker System76. It retains the Ubuntu software ecosystem while building its window, workspace, launcher, settings and app-store experience around COSMIC. Images are available for general PCs and System76 hardware.\n\n## Who it suits\n\nIt suits developers, creators, multi-monitor users and people who enjoy keyboard-driven or auto-tiling workflows. Ubuntu compatibility keeps a broad DEB software and documentation base, although COSMIC interaction is not identical to traditional GNOME.\n\n## Before installing\n\nChoose the generic, NVIDIA or ARM image according to current official guidance. Read the installation notes concerning Secure Boot, disk encryption and demo mode. COSMIC continues to evolve quickly, so users dependent on extensions or a particular GNOME workflow should test the live environment first.\n\n## About the images\n\nThe images come from System76's official Pop!_OS showcase and illustrate its window workflow and customization. Components and layouts change as COSMIC evolves.",
+      "links": [
+        {"label":"Pop!_OS home and full showcase","url":"https://system76.com/pop"},
+        {"label":"Official downloads and release notes","url":"https://system76.com/download-pop/"},
+        {"label":"Installation guide and screenshots","url":"https://support.system76.com/support/install-pop"},
+        {"label":"Pop!_OS desktop basics","url":"https://support.system76.com/support/pop-basics"},
+        {"label":"System76 support","url":"https://support.system76.com/"}
+      ]
+    }
+  },
+  {
+    "slug": "zorin",
+    "screenshots": ["/media/distros/zorin-desktop.png", "/media/distros/zorin-layouts.png", "/media/distros/zorin-speed.png"],
+    "zh": {
+      "title": "Zorin OS",
+      "summary": "面向 Windows 与 macOS 转入用户的 Ubuntu 系桌面发行版，以熟悉布局、Zorin Appearance 和开箱即用体验降低迁移门槛。",
+      "topic": "Ubuntu 系 · Zorin Desktop · APT / Flatpak",
+      "body": "## 它是什么\n\nZorin OS 建立在 Ubuntu 基础上，通过定制桌面、主题和 Zorin Appearance 提供多种熟悉布局。系统集成软件商店、日常应用和 Zorin Connect，并提供免费与付费版本；具体版本差异应以官方下载页的实时对照表为准。\n\n## 适合谁\n\n它尤其适合第一次离开 Windows、希望开始菜单和任务栏逻辑容易理解的用户，也适合想先获得完整桌面再逐步学习 Linux 的家庭与办公场景。布局相似不代表 Windows 软件天然兼容，关键应用仍应逐个查找 Linux 原生版、Web 版或兼容方案。\n\n## 使用前知道这些\n\n可以先从 USB 试用而不改动硬盘，检查无线、声音、显卡和缩放。比较 Core、Education 与 Pro 时，应按真实需要选择，不要把付费版误解为安全更新的必要条件。双系统安装前先做好备份并阅读官方指南。\n\n## 图片说明\n\n上方图片来自 Zorin OS 官方产品页，展示桌面、布局选择和设备场景。它们是宣传与界面识别资料，实际版本、壁纸和预装应用可能不同。",
+      "links": [
+        {"label":"Zorin OS 官网与完整展示","url":"https://zorin.com/os/"},
+        {"label":"版本下载与对比","url":"https://zorin.com/os/download/"},
+        {"label":"官方帮助中心","url":"https://help.zorin.com/"},
+        {"label":"官方安装指南","url":"https://help.zorin.com/docs/getting-started/install-zorin-os/"},
+        {"label":"历史版本截图","url":"https://zorin.com/os/archive/"}
+      ]
+    },
+    "en": {
+      "title": "Zorin OS",
+      "summary": "An Ubuntu-family desktop aimed at Windows and macOS migrants, using familiar layouts, Zorin Appearance and an out-of-box experience to lower the transition barrier.",
+      "topic": "Ubuntu family · Zorin Desktop · APT / Flatpak",
+      "body": "## What it is\n\nZorin OS builds on Ubuntu and uses a customized desktop, themes and Zorin Appearance to provide several familiar layouts. It integrates a software store, everyday applications and Zorin Connect, with free and paid editions. Check the live comparison on the official download page for exact differences.\n\n## Who it suits\n\nIt particularly suits first-time Windows migrants who want recognizable menu and panel conventions, and households or offices that prefer a complete desktop before learning Linux details. A familiar layout does not make every Windows application compatible; check native Linux, web and compatibility options app by app.\n\n## Before installing\n\nTry it from USB without changing the disk, checking wireless, sound, graphics and scaling. Compare Core, Education and Pro by actual requirements; the paid edition is not a prerequisite for ordinary security updates. Back up before dual boot and follow the official guide.\n\n## About the images\n\nThese images come from Zorin OS's official product page and show the desktop, layout choices and device scenarios. They are promotional/interface-identification material; release, wallpaper and bundled apps may differ.",
+      "links": [
+        {"label":"Zorin OS home and full showcase","url":"https://zorin.com/os/"},
+        {"label":"Edition downloads and comparison","url":"https://zorin.com/os/download/"},
+        {"label":"Official help center","url":"https://help.zorin.com/"},
+        {"label":"Official installation guide","url":"https://help.zorin.com/docs/getting-started/install-zorin-os/"},
+        {"label":"Historic release screenshots","url":"https://zorin.com/os/archive/"}
+      ]
+    }
+  }
+]

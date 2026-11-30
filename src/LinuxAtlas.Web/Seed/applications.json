@@ -1,0 +1,1450 @@
+[
+  {
+    "slug": "firefox",
+    "name": "Firefox",
+    "summary": "注重隐私控制的网页浏览器",
+    "description": "日常浏览、扩展插件和跨设备同步。适合希望管理跟踪保护与浏览器设置的用户。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "web",
+    "websiteUrl": "https://www.mozilla.org/firefox/",
+    "iconUrl": "https://dl.flathub.org/media/icons/128x128/org.mozilla.firefox.png",
+    "license": "MPL-2.0",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.mozilla.firefox",
+        "installCommand": "flatpak install flathub org.mozilla.firefox"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://www.mozilla.org/firefox/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.mozilla.firefox",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Mozilla",
+      "licenseDetail": "MPL-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/org.mozilla.firefox-stable/624x351/org.mozilla.firefox-af5d1ae7c121ea4864b3c5a1098f8f9c.png",
+        "https://dl.flathub.org/media/org.mozilla.firefox-stable/624x351/org.mozilla.firefox-c6f98b38b8b28b113a75a6b34037b759.png",
+        "https://dl.flathub.org/media/org.mozilla.firefox-stable/624x351/org.mozilla.firefox-60e855c1f4180607e40c9762a0fb9fa6.png"
+      ]
+    }
+  },
+  {
+    "slug": "chromium",
+    "name": "Chromium",
+    "summary": "开源 Chromium 浏览器",
+    "description": "适合测试 Chromium 内核网页和使用基于 Web 的应用。与 Google Chrome 的品牌、服务集成和发行方式不同。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "web",
+    "websiteUrl": "https://www.chromium.org/Home",
+    "iconUrl": "https://dl.flathub.org/media/org/chromium/Chromium/b7b49ceb3f0b0a9f445a071b39d547cd/icons/128x128/org.chromium.Chromium.png",
+    "license": "多许可证（详见来源）",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.chromium.Chromium",
+        "installCommand": "flatpak install flathub org.chromium.Chromium"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://www.chromium.org/Home",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.chromium.Chromium",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "The Chromium Authors",
+      "licenseDetail": "BSD-3-Clause and LGPL-2.1+ and Apache-2.0 and IJG and MIT and GPL-2.0+ and ISC and OpenSSL and (MPL-1.1 or GPL-2.0 or LGPL-2.0)",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/chromium/Chromium/b7b49ceb3f0b0a9f445a071b39d547cd/screenshots/image-1_1248x702@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "libreoffice",
+    "name": "LibreOffice",
+    "summary": "文档、电子表格与演示文稿办公套件",
+    "description": "包含 Writer、Calc 和 Impress 等组件。适合离线办公与开放文档格式；复杂的 Microsoft Office 文件建议先检查排版和宏兼容性。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "office",
+    "websiteUrl": "http://www.libreoffice.org/discover/libreoffice/",
+    "iconUrl": "https://dl.flathub.org/media/org/libreoffice/LibreOffice/ebfb52f9f2e593b5b0919bb903a7fe64/icons/128x128/org.libreoffice.LibreOffice.png",
+    "license": "MPL-2.0",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.libreoffice.LibreOffice",
+        "installCommand": "flatpak install flathub org.libreoffice.LibreOffice"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "http://www.libreoffice.org/discover/libreoffice/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.libreoffice.LibreOffice",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "The Document Foundation",
+      "licenseDetail": "MPL-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/libreoffice/LibreOffice/ebfb52f9f2e593b5b0919bb903a7fe64/screenshots/image-1_1248x873@1.png",
+        "https://dl.flathub.org/media/org/libreoffice/LibreOffice/ebfb52f9f2e593b5b0919bb903a7fe64/screenshots/image-2_1248x724@1.png",
+        "https://dl.flathub.org/media/org/libreoffice/LibreOffice/ebfb52f9f2e593b5b0919bb903a7fe64/screenshots/image-3_1248x906@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "onlyoffice",
+    "name": "ONLYOFFICE Desktop Editors",
+    "summary": "桌面文档、表格与演示编辑器",
+    "description": "适合需要处理常见办公文件和连接协作服务的用户。桌面编辑器与服务器协作产品的功能、部署及许可应分别查看。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "office",
+    "websiteUrl": "https://onlyoffice.com",
+    "iconUrl": "https://dl.flathub.org/media/org/onlyoffice/desktopeditors/5602da018a6ffaae80da2f668f0113e0/icons/128x128/org.onlyoffice.desktopeditors.png",
+    "license": "AGPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.onlyoffice.desktopeditors",
+        "installCommand": "flatpak install flathub org.onlyoffice.desktopeditors"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://onlyoffice.com",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.onlyoffice.desktopeditors",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "ONLYOFFICE",
+      "licenseDetail": "AGPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/onlyoffice/desktopeditors/5602da018a6ffaae80da2f668f0113e0/screenshots/image-1_1248x873@1.png",
+        "https://dl.flathub.org/media/org/onlyoffice/desktopeditors/5602da018a6ffaae80da2f668f0113e0/screenshots/image-2_1248x873@1.png",
+        "https://dl.flathub.org/media/org/onlyoffice/desktopeditors/5602da018a6ffaae80da2f668f0113e0/screenshots/image-3_1248x873@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "obsidian",
+    "name": "Obsidian",
+    "summary": "基于本地 Markdown 文件的知识管理工具",
+    "description": "使用链接和图谱组织笔记，适合个人知识库和写作。插件与同步服务需要单独评估；同步、发布等服务的条件以官网为准。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "productivity",
+    "websiteUrl": "https://obsidian.md/",
+    "iconUrl": "https://dl.flathub.org/media/md/obsidian/Obsidian/56e379aaf3973395285fb351884e0fb9/icons/128x128/md.obsidian.Obsidian.png",
+    "license": "专有许可（详见官网）",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/md.obsidian.Obsidian",
+        "installCommand": "flatpak install flathub md.obsidian.Obsidian"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://obsidian.md/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/md.obsidian.Obsidian",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Obsidian",
+      "licenseDetail": "LicenseRef-proprietary=https://obsidian.md/eula",
+      "screenshots": [
+        "https://dl.flathub.org/media/md/obsidian/Obsidian/56e379aaf3973395285fb351884e0fb9/screenshots/image-1_1248x661@1.png",
+        "https://dl.flathub.org/media/md/obsidian/Obsidian/56e379aaf3973395285fb351884e0fb9/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/md/obsidian/Obsidian/56e379aaf3973395285fb351884e0fb9/screenshots/image-3_1248x873@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "joplin",
+    "name": "Joplin",
+    "summary": "支持 Markdown 和同步的笔记应用",
+    "description": "适合整理笔记、待办事项和附件。可选择不同同步方式；配置同步和加密前应保留本地备份。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "productivity",
+    "websiteUrl": "https://joplinapp.org/",
+    "iconUrl": "https://dl.flathub.org/media/net/cozic/joplin_desktop/0c54b6a3692520386643044ae30f6cae/icons/128x128/net.cozic.joplin_desktop.png",
+    "license": "MIT",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/net.cozic.joplin_desktop",
+        "installCommand": "flatpak install flathub net.cozic.joplin_desktop"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://joplinapp.org/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/net.cozic.joplin_desktop",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "laurent22",
+      "licenseDetail": "MIT",
+      "screenshots": [
+        "https://dl.flathub.org/media/net/cozic/joplin_desktop/0c54b6a3692520386643044ae30f6cae/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/net/cozic/joplin_desktop/0c54b6a3692520386643044ae30f6cae/screenshots/image-2_1248x1008@1.png",
+        "https://dl.flathub.org/media/net/cozic/joplin_desktop/0c54b6a3692520386643044ae30f6cae/screenshots/image-3_1248x972@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "calibre",
+    "name": "calibre",
+    "summary": "电子书管理、阅读与格式转换工具",
+    "description": "集中整理电子书书库、元数据及阅读设备。格式转换结果受源文件影响；使用时应遵守电子书的授权条件。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "education",
+    "websiteUrl": "https://calibre-ebook.com/",
+    "iconUrl": "https://dl.flathub.org/media/com/calibre_ebook/calibre/42df4cc1fa6830a00f75081dbbda07cd/icons/128x128/com.calibre_ebook.calibre.png",
+    "license": "GPL-3.0",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/com.calibre_ebook.calibre",
+        "installCommand": "flatpak install flathub com.calibre_ebook.calibre"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://calibre-ebook.com/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.calibre_ebook.calibre",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Kovid Goyal",
+      "licenseDetail": "GPL-3.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/calibre_ebook/calibre/42df4cc1fa6830a00f75081dbbda07cd/screenshots/image-1_1248x702@1.png",
+        "https://dl.flathub.org/media/com/calibre_ebook/calibre/42df4cc1fa6830a00f75081dbbda07cd/screenshots/image-2_1248x702@1.png",
+        "https://dl.flathub.org/media/com/calibre_ebook/calibre/42df4cc1fa6830a00f75081dbbda07cd/screenshots/image-3_1248x702@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "gimp",
+    "name": "GIMP",
+    "summary": "用于照片处理和图像合成的编辑器",
+    "description": "支持图层、选区、修饰及可扩展的图像处理工作流。适合照片编辑与位图设计，专业交换文件需要确认格式支持。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "graphics",
+    "websiteUrl": "https://www.gimp.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/gimp/GIMP/ab48223ba11e3bad9493fcda45e9ac04/icons/128x128/org.gimp.GIMP.png",
+    "license": "GPL-3.0+ AND LGPL-3.0+",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.gimp.GIMP",
+        "installCommand": "flatpak install flathub org.gimp.GIMP"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://www.gimp.org/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.gimp.GIMP",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "The GIMP team",
+      "licenseDetail": "GPL-3.0+ AND LGPL-3.0+",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/gimp/GIMP/ab48223ba11e3bad9493fcda45e9ac04/screenshots/image-1_1248x702@1.png",
+        "https://dl.flathub.org/media/org/gimp/GIMP/ab48223ba11e3bad9493fcda45e9ac04/screenshots/image-2_1248x681@1.png",
+        "https://dl.flathub.org/media/org/gimp/GIMP/ab48223ba11e3bad9493fcda45e9ac04/screenshots/image-3_1248x681@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "krita",
+    "name": "Krita",
+    "summary": "面向插画与数字绘画的创作工具",
+    "description": "提供笔刷、图层及动画相关工具，适合概念设计、漫画和绘画。数位板压力感应等体验需结合设备与桌面环境验证。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "graphics",
+    "websiteUrl": "https://www.krita.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/kde/krita/2d1e8935a00814a3aae96df66090a85a/icons/128x128/org.kde.krita.png",
+    "license": "GPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.kde.krita",
+        "installCommand": "flatpak install flathub org.kde.krita"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://www.krita.org/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.kde.krita",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Krita Foundation",
+      "licenseDetail": "GPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/kde/krita/2d1e8935a00814a3aae96df66090a85a/screenshots/image-1_1248x677@1.png",
+        "https://dl.flathub.org/media/org/kde/krita/2d1e8935a00814a3aae96df66090a85a/screenshots/image-2_1248x677@1.png",
+        "https://dl.flathub.org/media/org/kde/krita/2d1e8935a00814a3aae96df66090a85a/screenshots/image-3_1248x702@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "inkscape",
+    "name": "Inkscape",
+    "summary": "以 SVG 为核心的矢量绘图工具",
+    "description": "适合图标、标志、插画和信息图制作。支持路径与文本编辑；交付印刷文件前应检查字体、颜色及导出格式。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "graphics",
+    "websiteUrl": "https://inkscape.org",
+    "iconUrl": "https://dl.flathub.org/media/org/inkscape/Inkscape/d06b79da7ad6df73032683fbcf8c4d56/icons/128x128/org.inkscape.Inkscape.png",
+    "license": "GPL-2.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.inkscape.Inkscape",
+        "installCommand": "flatpak install flathub org.inkscape.Inkscape"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://inkscape.org",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.inkscape.Inkscape",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "The Inkscape Community",
+      "licenseDetail": "GPL-2.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/inkscape/Inkscape/d06b79da7ad6df73032683fbcf8c4d56/screenshots/image-1_1248x767@1.png",
+        "https://dl.flathub.org/media/org/inkscape/Inkscape/d06b79da7ad6df73032683fbcf8c4d56/screenshots/image-2_1248x765@1.png",
+        "https://dl.flathub.org/media/org/inkscape/Inkscape/d06b79da7ad6df73032683fbcf8c4d56/screenshots/image-3_1248x764@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "blender",
+    "name": "Blender",
+    "summary": "集建模、动画和渲染于一体的 3D 创作套件",
+    "description": "适合三维建模、动画、合成和可视化。大型场景与 GPU 渲染对显卡、驱动和内存有要求，请参考官方硬件说明。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "graphics",
+    "websiteUrl": "https://www.blender.org",
+    "iconUrl": "https://dl.flathub.org/media/org/blender/Blender/c6b07403115901571923d99f1b725b0e/icons/128x128/org.blender.Blender.png",
+    "license": "GPL-3.0",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.blender.Blender",
+        "installCommand": "flatpak install flathub org.blender.Blender"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://www.blender.org",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.blender.Blender",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Blender Foundation",
+      "licenseDetail": "GPL-3.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/blender/Blender/c6b07403115901571923d99f1b725b0e/screenshots/image-1_1248x703@1.png",
+        "https://dl.flathub.org/media/org/blender/Blender/c6b07403115901571923d99f1b725b0e/screenshots/image-2_1248x702@1.png",
+        "https://dl.flathub.org/media/org/blender/Blender/c6b07403115901571923d99f1b725b0e/screenshots/image-3_1248x702@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "darktable",
+    "name": "darktable",
+    "summary": "面向摄影的 RAW 工作流工具",
+    "description": "通过照片管理和非破坏性处理组织摄影工作流。适合 RAW 显影；相机格式支持和色彩管理应查阅项目说明。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "graphics",
+    "websiteUrl": "https://www.darktable.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/darktable/Darktable/8b29482b906beb49a33dd58062a71752/icons/128x128/org.darktable.Darktable.png",
+    "license": "GPL-3.0+",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.darktable.Darktable",
+        "installCommand": "flatpak install flathub org.darktable.Darktable"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://www.darktable.org/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.darktable.Darktable",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "darktable developers",
+      "licenseDetail": "GPL-3.0+",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/darktable/Darktable/8b29482b906beb49a33dd58062a71752/screenshots/image-1_1248x702@1.png",
+        "https://dl.flathub.org/media/org/darktable/Darktable/8b29482b906beb49a33dd58062a71752/screenshots/image-2_1248x702@1.png",
+        "https://dl.flathub.org/media/org/darktable/Darktable/8b29482b906beb49a33dd58062a71752/screenshots/image-3_1248x702@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "vlc",
+    "name": "VLC",
+    "summary": "支持多种媒体格式的播放器",
+    "description": "适合播放本地音视频、光盘及网络媒体。具体编解码和硬件加速能力会受到发行包及系统环境影响。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "multimedia",
+    "websiteUrl": "https://www.videolan.org/vlc/",
+    "iconUrl": "https://dl.flathub.org/media/org/videolan/VLC/34e7c2b6a026c5c290606225a84582d3/icons/128x128/org.videolan.VLC.png",
+    "license": "GPL-2.0+",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.videolan.VLC",
+        "installCommand": "flatpak install flathub org.videolan.VLC"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://www.videolan.org/vlc/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.videolan.VLC",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "VideoLAN et al.",
+      "licenseDetail": "GPL-2.0+",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/videolan/VLC/34e7c2b6a026c5c290606225a84582d3/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/videolan/VLC/34e7c2b6a026c5c290606225a84582d3/screenshots/image-2_orig.png"
+      ]
+    }
+  },
+  {
+    "slug": "mpv",
+    "name": "mpv",
+    "summary": "轻量且可配置的音视频播放器",
+    "description": "界面简洁，支持命令行参数、配置文件和脚本扩展。适合希望精细调整播放行为的用户。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "multimedia",
+    "websiteUrl": "https://mpv.io/",
+    "iconUrl": "https://dl.flathub.org/media/io/mpv/Mpv/4021dec7d90c2c9591fef27ba6a04f5b/icons/128x128/io.mpv.Mpv.png",
+    "license": "GPL-2.0+ AND LGPL-2.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/io.mpv.Mpv",
+        "installCommand": "flatpak install flathub io.mpv.Mpv"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://mpv.io/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/io.mpv.Mpv",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "The mpv player contributors",
+      "licenseDetail": "GPL-2.0+ AND LGPL-2.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/io/mpv/Mpv/4021dec7d90c2c9591fef27ba6a04f5b/screenshots/image-1_orig.png"
+      ]
+    }
+  },
+  {
+    "slug": "kdenlive",
+    "name": "Kdenlive",
+    "summary": "多轨非线性视频编辑器",
+    "description": "支持剪辑、转场、字幕和代理工作流，适合桌面视频创作。大型项目建议先整理素材并测试导出设置。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "multimedia",
+    "websiteUrl": "https://kdenlive.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/kde/kdenlive.desktop/20b0b766a2f8d1a34cf0db46159000d7/icons/128x128/org.kde.kdenlive.desktop.png",
+    "license": "GPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.kde.kdenlive",
+        "installCommand": "flatpak install flathub org.kde.kdenlive"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://kdenlive.org/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.kde.kdenlive",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "KDE",
+      "licenseDetail": "GPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/kde/kdenlive.desktop/20b0b766a2f8d1a34cf0db46159000d7/screenshots/image-1_1248x738@1.png",
+        "https://dl.flathub.org/media/org/kde/kdenlive.desktop/20b0b766a2f8d1a34cf0db46159000d7/screenshots/image-2_1248x712@1.png",
+        "https://dl.flathub.org/media/org/kde/kdenlive.desktop/20b0b766a2f8d1a34cf0db46159000d7/screenshots/image-3_1248x716@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "obs-studio",
+    "name": "OBS Studio",
+    "summary": "用于录屏和直播的场景制作工具",
+    "description": "将窗口、显示器和音频组合成场景，适合课程录制与直播。Wayland 捕获、硬件编码和音频路由应按官方说明配置。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "multimedia",
+    "websiteUrl": "https://obsproject.com",
+    "iconUrl": "https://dl.flathub.org/media/com/obsproject/Studio/b24d8f7f7f9672e48342e70759b01e5e/icons/128x128/com.obsproject.Studio.png",
+    "license": "GPL-2.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/com.obsproject.Studio",
+        "installCommand": "flatpak install flathub com.obsproject.Studio"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://obsproject.com",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.obsproject.Studio",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "OBS Project",
+      "licenseDetail": "GPL-2.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/obsproject/Studio/b24d8f7f7f9672e48342e70759b01e5e/screenshots/image-1_orig.png"
+      ]
+    }
+  },
+  {
+    "slug": "audacity",
+    "name": "Audacity",
+    "summary": "用于录音和音频编辑的工具",
+    "description": "适合配音、播客和基础音频处理。工作流可包含多轨编辑与效果处理，导出前请检查采样率和目标格式。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "multimedia",
+    "websiteUrl": "https://www.audacityteam.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/audacityteam/Audacity/0ad4a24524b6c06220649dc83a08ae81/icons/128x128/org.audacityteam.Audacity.png",
+    "license": "GPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.audacityteam.Audacity",
+        "installCommand": "flatpak install flathub org.audacityteam.Audacity"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://www.audacityteam.org/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.audacityteam.Audacity",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Muse Group",
+      "licenseDetail": "GPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/audacityteam/Audacity/0ad4a24524b6c06220649dc83a08ae81/screenshots/image-1_orig.png"
+      ]
+    }
+  },
+  {
+    "slug": "vscode",
+    "name": "Visual Studio Code",
+    "summary": "支持扩展的代码编辑器",
+    "description": "适合代码编写、调试和远程开发。微软发行版与开源代码的许可不同；扩展及第三方软件包的维护者需分别核对。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "development",
+    "websiteUrl": "https://code.visualstudio.com",
+    "iconUrl": "https://dl.flathub.org/media/com/visualstudio/code/d086e55a35042d29ac5741e927b0d76f/icons/128x128/com.visualstudio.code.png",
+    "license": "专有许可（详见官网）",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/com.visualstudio.code",
+        "installCommand": "flatpak install flathub com.visualstudio.code"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://code.visualstudio.com",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.visualstudio.code",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Microsoft Corporation",
+      "licenseDetail": "LicenseRef-proprietary=https://code.visualstudio.com/license",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/visualstudio/code/d086e55a35042d29ac5741e927b0d76f/screenshots/image-1_1248x678@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "vscodium",
+    "name": "VSCodium",
+    "summary": "基于 VS Code 开源代码构建的编辑器发行版",
+    "description": "适合希望使用社区构建编辑器的开发者。扩展市场和部分微软服务的兼容性应按项目说明确认。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "development",
+    "websiteUrl": "https://vscodium.com/",
+    "iconUrl": "https://dl.flathub.org/media/com/vscodium/codium/0127475b4272afb034a4cc24582bf123/icons/128x128/com.vscodium.codium.png",
+    "license": "MIT",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/com.vscodium.codium",
+        "installCommand": "flatpak install flathub com.vscodium.codium"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://vscodium.com/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.vscodium.codium",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "The VSCodium team",
+      "licenseDetail": "MIT",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/vscodium/codium/0127475b4272afb034a4cc24582bf123/screenshots/image-1_1248x840@1.png",
+        "https://dl.flathub.org/media/com/vscodium/codium/0127475b4272afb034a4cc24582bf123/screenshots/image-2_1248x840@1.png",
+        "https://dl.flathub.org/media/com/vscodium/codium/0127475b4272afb034a4cc24582bf123/screenshots/image-3_1248x798@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "geany",
+    "name": "Geany",
+    "summary": "轻量级代码编辑器与开发环境",
+    "description": "提供语法高亮、项目管理和构建命令集成。适合偏好轻量工具的开发者，编译器和语言工具链需另外安装。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "development",
+    "websiteUrl": "https://geany.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/geany/Geany/6d7a567e5d1e8f59b54c263e8d93b56a/icons/128x128/org.geany.Geany.png",
+    "license": "GPL-2.0+",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.geany.Geany",
+        "installCommand": "flatpak install flathub org.geany.Geany"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://geany.org/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.geany.Geany",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Geany Team",
+      "licenseDetail": "GPL-2.0+",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/geany/Geany/6d7a567e5d1e8f59b54c263e8d93b56a/screenshots/image-1_1248x652@1.png",
+        "https://dl.flathub.org/media/org/geany/Geany/6d7a567e5d1e8f59b54c263e8d93b56a/screenshots/image-2_1248x656@1.png",
+        "https://dl.flathub.org/media/org/geany/Geany/6d7a567e5d1e8f59b54c263e8d93b56a/screenshots/image-3_1248x656@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "godot",
+    "name": "Godot",
+    "summary": "用于 2D 和 3D 游戏开发的引擎",
+    "description": "集成场景编辑、脚本和资源管理。适合学习游戏开发及独立创作；使用 C# 时要选择支持 .NET 的对应发行包。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "development",
+    "websiteUrl": "https://godotengine.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/godotengine/Godot.desktop/7d0473583b3a7a60927f7e289669a20c/icons/128x128/org.godotengine.Godot.desktop.png",
+    "license": "MIT",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.godotengine.Godot",
+        "installCommand": "flatpak install flathub org.godotengine.Godot"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://godotengine.org/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.godotengine.Godot",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "The Godot Engine Community",
+      "licenseDetail": "MIT",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/godotengine/Godot.desktop/7d0473583b3a7a60927f7e289669a20c/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/godotengine/Godot.desktop/7d0473583b3a7a60927f7e289669a20c/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/org/godotengine/Godot.desktop/7d0473583b3a7a60927f7e289669a20c/screenshots/image-3_orig.png"
+      ]
+    }
+  },
+  {
+    "slug": "steam",
+    "name": "Steam",
+    "summary": "游戏购买、安装与管理平台",
+    "description": "提供游戏库与社区功能。Linux 原生游戏和兼容层运行体验不同，反作弊、显卡驱动和具体游戏支持需逐项确认。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "games",
+    "websiteUrl": "https://store.steampowered.com/",
+    "iconUrl": "https://dl.flathub.org/media/com/valvesoftware/Steam/f0343a4b277e822cce53b904454d3a7d/icons/128x128/com.valvesoftware.Steam.png",
+    "license": "专有许可（详见官网）",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/com.valvesoftware.Steam",
+        "installCommand": "flatpak install flathub com.valvesoftware.Steam"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://store.steampowered.com/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.valvesoftware.Steam",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Valve Corporation",
+      "licenseDetail": "LicenseRef-proprietary",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/valvesoftware/Steam/f0343a4b277e822cce53b904454d3a7d/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/com/valvesoftware/Steam/f0343a4b277e822cce53b904454d3a7d/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/com/valvesoftware/Steam/f0343a4b277e822cce53b904454d3a7d/screenshots/image-3_orig.png"
+      ]
+    }
+  },
+  {
+    "slug": "lutris",
+    "name": "Lutris",
+    "summary": "集中管理 Linux 游戏与运行环境",
+    "description": "组织来自不同来源的游戏和运行器。安装脚本与运行环境可能由社区维护，使用前应查看对应项目说明。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "games",
+    "websiteUrl": "https://lutris.net",
+    "iconUrl": "https://dl.flathub.org/media/net/lutris/Lutris/3cc8d32fd68604816f0a5f6872bf91b5/icons/128x128/net.lutris.Lutris.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/net.lutris.Lutris",
+        "installCommand": "flatpak install flathub net.lutris.Lutris"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://lutris.net",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/net.lutris.Lutris",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Lutris Team",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/net/lutris/Lutris/3cc8d32fd68604816f0a5f6872bf91b5/screenshots/image-1_1248x807@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "bottles",
+    "name": "Bottles",
+    "summary": "管理 Wine 应用运行环境的图形工具",
+    "description": "为不同 Windows 应用配置独立环境、依赖和运行器。兼容性依应用而异，不保证所有 Windows 软件均可运行。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "games",
+    "websiteUrl": "https://usebottles.com",
+    "iconUrl": "https://dl.flathub.org/media/com/usebottles/bottles/cccdebea67131f56d06ff9384b9b3060/icons/128x128/com.usebottles.bottles.png",
+    "license": "GPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/com.usebottles.bottles",
+        "installCommand": "flatpak install flathub com.usebottles.bottles"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://usebottles.com",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.usebottles.bottles",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "The Bottles Contributors",
+      "licenseDetail": "GPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/usebottles/bottles/cccdebea67131f56d06ff9384b9b3060/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/com/usebottles/bottles/cccdebea67131f56d06ff9384b9b3060/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/com/usebottles/bottles/cccdebea67131f56d06ff9384b9b3060/screenshots/image-3_orig.png"
+      ]
+    }
+  },
+  {
+    "slug": "filezilla",
+    "name": "FileZilla",
+    "summary": "FTP、FTPS 与 SFTP 文件传输客户端",
+    "description": "适合管理服务器文件和传输队列。连接远程服务器时优先使用支持加密的协议，并核对服务器身份。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "network",
+    "websiteUrl": "https://filezilla-project.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/filezillaproject/Filezilla/5160b88ed6c01ce752c9e46f86093d6e/icons/128x128/org.filezillaproject.Filezilla.png",
+    "license": "GPL-2.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.filezillaproject.Filezilla",
+        "installCommand": "flatpak install flathub org.filezillaproject.Filezilla"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://filezilla-project.org/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.filezillaproject.Filezilla",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Tim Kosse",
+      "licenseDetail": "GPL-2.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/filezillaproject/Filezilla/5160b88ed6c01ce752c9e46f86093d6e/screenshots/image-1_1248x702@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "qbittorrent",
+    "name": "qBittorrent",
+    "summary": "用于 BitTorrent 下载的桌面客户端",
+    "description": "支持种子任务、队列及带宽管理。适合下载开放发行的镜像与文件，请确认内容授权及来源。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "network",
+    "websiteUrl": "https://www.qbittorrent.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/qbittorrent/qBittorrent/552d81c012aa895f118b2aaff55a5dbf/icons/128x128/org.qbittorrent.qBittorrent.png",
+    "license": "GPL-3.0-or-later and OpenSSL",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.qbittorrent.qBittorrent",
+        "installCommand": "flatpak install flathub org.qbittorrent.qBittorrent"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://www.qbittorrent.org/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.qbittorrent.qBittorrent",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "The qBittorrent Project",
+      "licenseDetail": "GPL-3.0-or-later and OpenSSL",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/qbittorrent/qBittorrent/552d81c012aa895f118b2aaff55a5dbf/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/qbittorrent/qBittorrent/552d81c012aa895f118b2aaff55a5dbf/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/org/qbittorrent/qBittorrent/552d81c012aa895f118b2aaff55a5dbf/screenshots/image-3_orig.png"
+      ]
+    }
+  },
+  {
+    "slug": "transmission",
+    "name": "Transmission",
+    "summary": "界面简洁的 BitTorrent 客户端",
+    "description": "适合管理常见种子下载任务。启用远程访问功能时应配置认证，避免暴露未保护的控制接口。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "network",
+    "websiteUrl": "https://transmissionbt.com/",
+    "iconUrl": "https://dl.flathub.org/media/com/transmissionbt/Transmission/4025226c46bc029efcfcf8314b9b42d2/icons/128x128/com.transmissionbt.Transmission.png",
+    "license": "GPL-2.0 OR GPL-3.0",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/com.transmissionbt.Transmission",
+        "installCommand": "flatpak install flathub com.transmissionbt.Transmission"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://transmissionbt.com/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.transmissionbt.Transmission",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "The Transmission Project",
+      "licenseDetail": "GPL-2.0 OR GPL-3.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/transmissionbt/Transmission/4025226c46bc029efcfcf8314b9b42d2/screenshots/image-1_orig.png"
+      ]
+    }
+  },
+  {
+    "slug": "thunderbird",
+    "name": "Thunderbird",
+    "summary": "邮件、日历和通讯录客户端",
+    "description": "适合集中管理多个邮件账号和日程。账号认证方式、服务器设置与同步能力由邮件服务提供方决定。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。\n\n来源说明\n核对时原 Flathub 条目被标记为停止维护，本页仅保留官网入口。此标记不代表上游软件停止开发。",
+    "category": "communication",
+    "websiteUrl": "https://www.thunderbird.net/",
+    "iconUrl": "https://dl.flathub.org/media/icons/128x128/org.mozilla.Thunderbird.png",
+    "license": "MPL-2.0",
+    "channels": [
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://www.thunderbird.net/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.mozilla.Thunderbird",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "MZLA Technologies, part of the Mozilla Foundation",
+      "licenseDetail": "MPL-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/org.mozilla.Thunderbird-stable/624x351/org.mozilla.Thunderbird-6d680df8fa5a1a0c374882c019e09714.png",
+        "https://dl.flathub.org/media/org.mozilla.Thunderbird-stable/624x351/org.mozilla.Thunderbird-70c1d7576c238e58e02e7ae0fcb7906b.png"
+      ]
+    }
+  },
+  {
+    "slug": "telegram",
+    "name": "Telegram Desktop",
+    "summary": "Telegram 的桌面消息客户端",
+    "description": "用于访问 Telegram 消息、群组和频道。账号、通信功能及隐私特性由服务本身决定，应按官方说明理解加密范围。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "communication",
+    "websiteUrl": "https://desktop.telegram.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/telegram/desktop/6de0c57224464a5e26eb7d0c4632b5d5/icons/128x128/org.telegram.desktop.png",
+    "license": "GPL-3.0",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.telegram.desktop",
+        "installCommand": "flatpak install flathub org.telegram.desktop"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://desktop.telegram.org/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.telegram.desktop",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Telegram FZ-LLC",
+      "licenseDetail": "GPL-3.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/telegram/desktop/6de0c57224464a5e26eb7d0c4632b5d5/screenshots/image-1_1248x862@1.png",
+        "https://dl.flathub.org/media/org/telegram/desktop/6de0c57224464a5e26eb7d0c4632b5d5/screenshots/image-2_1248x780@1.png",
+        "https://dl.flathub.org/media/org/telegram/desktop/6de0c57224464a5e26eb7d0c4632b5d5/screenshots/image-3_1248x780@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "element",
+    "name": "Element",
+    "summary": "基于 Matrix 的通信客户端",
+    "description": "用于访问 Matrix 聊天和协作空间。选择可信服务器，并按官方流程保存加密恢复信息。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "communication",
+    "websiteUrl": "https://element.io/",
+    "iconUrl": "https://dl.flathub.org/media/im/riot/Riot/ebd473261fa37af55b552fe159734e13/icons/128x128/im.riot.Riot.png",
+    "license": "AGPL-3.0-only OR GPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/im.riot.Riot",
+        "installCommand": "flatpak install flathub im.riot.Riot"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://element.io/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/im.riot.Riot",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Element Creations Ltd",
+      "licenseDetail": "AGPL-3.0-only OR GPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/im/riot/Riot/ebd473261fa37af55b552fe159734e13/screenshots/image-1_1248x679@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "keepassxc",
+    "name": "KeePassXC",
+    "summary": "基于本地数据库的密码管理器",
+    "description": "使用加密数据库集中管理凭据。适合自行控制密码库文件的用户，主密码、密钥文件和备份需要妥善保管。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "security",
+    "websiteUrl": "https://keepassxc.org",
+    "iconUrl": "https://dl.flathub.org/media/org/keepassxc/KeePassXC.desktop/4c36ed73b0a57050b7fda2be02da09f1/icons/128x128/org.keepassxc.KeePassXC.desktop.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.keepassxc.KeePassXC",
+        "installCommand": "flatpak install flathub org.keepassxc.KeePassXC"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://keepassxc.org",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.keepassxc.KeePassXC",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "KeePassXC Team",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/keepassxc/KeePassXC.desktop/4c36ed73b0a57050b7fda2be02da09f1/screenshots/image-1_1248x949@1.png",
+        "https://dl.flathub.org/media/org/keepassxc/KeePassXC.desktop/4c36ed73b0a57050b7fda2be02da09f1/screenshots/image-2_1248x888@1.png",
+        "https://dl.flathub.org/media/org/keepassxc/KeePassXC.desktop/4c36ed73b0a57050b7fda2be02da09f1/screenshots/image-3_1248x890@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "bitwarden",
+    "name": "Bitwarden",
+    "summary": "支持多设备使用的密码管理器",
+    "description": "管理密码及其他敏感条目，可结合浏览器扩展使用。服务套餐、自托管和恢复方式应参考官方说明。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "security",
+    "websiteUrl": "https://www.bitwarden.com/",
+    "iconUrl": "https://dl.flathub.org/media/com/bitwarden/desktop/a658fdd56acda4f3ff25898c8855aa55/icons/128x128/com.bitwarden.desktop.png",
+    "license": "GPL-3.0",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/com.bitwarden.desktop",
+        "installCommand": "flatpak install flathub com.bitwarden.desktop"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://www.bitwarden.com/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.bitwarden.desktop",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Bitwarden Inc.",
+      "licenseDetail": "GPL-3.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/bitwarden/desktop/a658fdd56acda4f3ff25898c8855aa55/screenshots/image-1_1248x748@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "deja-dup",
+    "name": "Déjà Dup",
+    "summary": "为个人文件提供备份的图形工具",
+    "description": "帮助建立常规文件备份和恢复流程。备份范围与保存位置需要自行选择，并建议定期验证恢复。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "system",
+    "websiteUrl": "https://dejadup.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/gnome/DejaDup/00692dcba561d76fbde09a6cf43b953a/icons/128x128/org.gnome.DejaDup.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.gnome.DejaDup",
+        "installCommand": "flatpak install flathub org.gnome.DejaDup"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://dejadup.org/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.gnome.DejaDup",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Michael Terry",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/gnome/DejaDup/00692dcba561d76fbde09a6cf43b953a/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/gnome/DejaDup/00692dcba561d76fbde09a6cf43b953a/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/org/gnome/DejaDup/00692dcba561d76fbde09a6cf43b953a/screenshots/image-3_orig.png"
+      ]
+    }
+  },
+  {
+    "slug": "flatseal",
+    "name": "Flatseal",
+    "summary": "查看与调整 Flatpak 应用权限",
+    "description": "适合排查 Flatpak 文件访问和设备权限问题。调整权限会改变隔离范围，应按具体需求逐项修改。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "system",
+    "websiteUrl": "https://github.com/tchx84/flatseal",
+    "iconUrl": "https://dl.flathub.org/media/com/github/tchx84.Flatseal/462bde383c024a52b3132ae3df79704a/icons/128x128/com.github.tchx84.Flatseal.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/com.github.tchx84.Flatseal",
+        "installCommand": "flatpak install flathub com.github.tchx84.Flatseal"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://github.com/tchx84/flatseal",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.github.tchx84.Flatseal",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Martin Abente Lahaye",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/github/tchx84.Flatseal/462bde383c024a52b3132ae3df79704a/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/com/github/tchx84.Flatseal/462bde383c024a52b3132ae3df79704a/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/com/github/tchx84.Flatseal/462bde383c024a52b3132ae3df79704a/screenshots/image-3_orig.png"
+      ]
+    }
+  },
+  {
+    "slug": "resources",
+    "name": "Resources",
+    "summary": "图形化查看系统与应用资源使用情况",
+    "description": "查看进程和硬件资源的使用信息，适合日常排查性能问题。可见指标取决于硬件与系统支持。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "system",
+    "websiteUrl": "https://apps.gnome.org/app/net.nokyan.Resources/",
+    "iconUrl": "https://dl.flathub.org/media/net/nokyan/Resources/26207441617772360b43556d7ac89840/icons/128x128/net.nokyan.Resources.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/net.nokyan.Resources",
+        "installCommand": "flatpak install flathub net.nokyan.Resources"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://apps.gnome.org/app/net.nokyan.Resources/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/net.nokyan.Resources",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "nokyan",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/net/nokyan/Resources/26207441617772360b43556d7ac89840/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/net/nokyan/Resources/26207441617772360b43556d7ac89840/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/net/nokyan/Resources/26207441617772360b43556d7ac89840/screenshots/image-3_orig.png"
+      ]
+    }
+  },
+  {
+    "slug": "stellarium",
+    "name": "Stellarium",
+    "summary": "用于观察与学习星空的天文软件",
+    "description": "按地点和时间展示星空，适合天文入门与观测规划。配置观测地点后，再核对相关星体与时间信息。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "education",
+    "websiteUrl": "https://www.stellarium.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/stellarium/Stellarium/74bf2694b9ceb1027ef95ad268663a41/icons/128x128/org.stellarium.Stellarium.png",
+    "license": "GPL-2.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.stellarium.Stellarium",
+        "installCommand": "flatpak install flathub org.stellarium.Stellarium"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://www.stellarium.org/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.stellarium.Stellarium",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Stellarium team",
+      "licenseDetail": "GPL-2.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/stellarium/Stellarium/74bf2694b9ceb1027ef95ad268663a41/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/stellarium/Stellarium/74bf2694b9ceb1027ef95ad268663a41/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/org/stellarium/Stellarium/74bf2694b9ceb1027ef95ad268663a41/screenshots/image-3_orig.png"
+      ]
+    }
+  },
+  {
+    "slug": "freecad",
+    "name": "FreeCAD",
+    "summary": "参数化 3D 建模和 CAD 工具",
+    "description": "适合机械设计、模型构建与工程学习。不同工作台和交换格式各有适用范围，生产用途应验证输出结果。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "science",
+    "websiteUrl": "https://www.freecad.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/freecad/FreeCAD/6383556ee1dc0730acd26e49e26da201/icons/128x128/org.freecad.FreeCAD.png",
+    "license": "LGPL-2.1",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.freecad.FreeCAD",
+        "installCommand": "flatpak install flathub org.freecad.FreeCAD"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://www.freecad.org/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.freecad.FreeCAD",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "The FreeCAD Team",
+      "licenseDetail": "LGPL-2.1",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/freecad/FreeCAD/6383556ee1dc0730acd26e49e26da201/screenshots/image-1_1248x767@1.png",
+        "https://dl.flathub.org/media/org/freecad/FreeCAD/6383556ee1dc0730acd26e49e26da201/screenshots/image-2_1248x767@1.png",
+        "https://dl.flathub.org/media/org/freecad/FreeCAD/6383556ee1dc0730acd26e49e26da201/screenshots/image-3_1248x766@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "octave",
+    "name": "GNU Octave",
+    "summary": "面向数值计算的编程环境",
+    "description": "适合矩阵运算、数值实验及教学。与其他数值软件的兼容程度受函数和工具箱影响。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "science",
+    "websiteUrl": "https://www.octave.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/octave/Octave/1b9d23c5c48717ef0d904047c1271ccb/icons/128x128/org.octave.Octave.png",
+    "license": "GPL-3.0+",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.octave.Octave",
+        "installCommand": "flatpak install flathub org.octave.Octave"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://www.octave.org/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.octave.Octave",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "John W. Eaton and others",
+      "licenseDetail": "GPL-3.0+",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/octave/Octave/1b9d23c5c48717ef0d904047c1271ccb/screenshots/image-1_1248x702@1.png"
+      ]
+    }
+  },
+  {
+    "slug": "okular",
+    "name": "Okular",
+    "summary": "支持 PDF 等格式的文档阅读器",
+    "description": "适合阅读文档、添加批注和查看多种文档格式。签名及其他高级功能取决于相应后端与系统配置。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "office",
+    "websiteUrl": "https://okular.kde.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/kde/okular.desktop/0317c20dc29e75b2c16aa725cce48672/icons/128x128/org.kde.okular.desktop.png",
+    "license": "GPL-2.0+ and GFDL-1.3",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.kde.okular",
+        "installCommand": "flatpak install flathub org.kde.okular"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://okular.kde.org/",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.kde.okular",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "KDE",
+      "licenseDetail": "GPL-2.0+ and GFDL-1.3",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/kde/okular.desktop/0317c20dc29e75b2c16aa725cce48672/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/kde/okular.desktop/0317c20dc29e75b2c16aa725cce48672/screenshots/image-2_orig.png"
+      ]
+    }
+  },
+  {
+    "slug": "gnome-builder",
+    "name": "GNOME Builder",
+    "summary": "面向 GNOME 应用的集成开发环境",
+    "description": "集成编辑、构建与调试工作流，适合学习和开发 GNOME 应用。具体语言、SDK和构建系统支持请参考官方资料。\n\n安装建议\n可先在所用发行版的软件中心搜索，也可通过下方来源获取。选择软件包时核对维护者、架构、权限和版本；不同来源的更新时间可能不同。",
+    "category": "development",
+    "websiteUrl": "https://apps.gnome.org/Builder",
+    "iconUrl": "https://dl.flathub.org/media/org/gnome/Builder/18ce275bf2230a495c992e08b5fbf088/icons/128x128/org.gnome.Builder.png",
+    "license": "GPL-3.0+ and GPL-2.0+ and LGPL-3.0+ and LGPL-2.0+ and MIT",
+    "channels": [
+      {
+        "name": "Flathub（维护者信息见来源）",
+        "packageType": "flatpak",
+        "version": "",
+        "sourceUrl": "https://flathub.org/apps/org.gnome.Builder",
+        "installCommand": "flatpak install flathub org.gnome.Builder"
+      },
+      {
+        "name": "项目官网 / 获取软件",
+        "packageType": "官网指引",
+        "version": "",
+        "sourceUrl": "https://apps.gnome.org/Builder",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.gnome.Builder",
+      "checkedAt": "2026-09-07T00:00:00Z",
+      "developer": "Christian Hergert",
+      "licenseDetail": "GPL-3.0+ and GPL-2.0+ and LGPL-3.0+ and LGPL-2.0+ and MIT",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/gnome/Builder/18ce275bf2230a495c992e08b5fbf088/screenshots/image-1_1248x782@1.png",
+        "https://dl.flathub.org/media/org/gnome/Builder/18ce275bf2230a495c992e08b5fbf088/screenshots/image-2_1248x1025@1.png",
+        "https://dl.flathub.org/media/org/gnome/Builder/18ce275bf2230a495c992e08b5fbf088/screenshots/image-3_1248x1025@1.png"
+      ]
+    }
+  }
+]

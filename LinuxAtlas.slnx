@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LinuxAtlas.Web/LinuxAtlas.Web.csproj" />
+  </Folder>
+</Solution>

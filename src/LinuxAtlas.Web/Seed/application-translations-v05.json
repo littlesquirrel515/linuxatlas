@@ -1,0 +1,866 @@
+[
+  {
+    "slug": "flathub-org-codeblocks-codeblocks",
+    "name": "Code::Blocks",
+    "summary": "IDE for C, C++ and Fortran",
+    "description": "Code::Blocks is a highly extensible Integrated Development Environment (IDE) for the C, C++ and Fortran programming languages. It features support for a wide range of compilers, parallel builds, multi-target projects, and also provides an interface with GNU GDB. Note: Code::Blocks runs in an isolated space from the main system, it has the tools provided by the SDK and its extensions, it also has a plugin that can be installed to add more dependencies. More information at https://github.com/flathub/org.codeblocks.codeblocks.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-gaphor-gaphor",
+    "name": "Gaphor",
+    "summary": "Simple UML and SysML modeling tool",
+    "description": "Gaphor is a UML, SysML, RAAML, and C4 modeling application. It is designed to be easy to use, while still being powerful. Gaphor implements a fully-compliant UML 2 data model, so it is much more than a picture drawing tool. You can use Gaphor to quickly visualize different aspects of a system as well as create complete, highly complex models. Gaphor provides four modeling languages: UML, SysML, RAAML and C4 and makes them accessible to beginners.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-vscodium-codium-insiders",
+    "name": "VSCodium - Insiders",
+    "summary": "Telemetry-less code editing",
+    "description": "VSCodium Insiders combines the simplicity of a code editor with what developers need for the core edit-build-debug cycle. This is the telemetry-less version of Visual Studio Code, packaged into a Flatpak. This repackaging is not supported by Microsoft.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-net-werwolv-imhex",
+    "name": "ImHex",
+    "summary": "Modern REing Hex Editor",
+    "description": "ImHex is a modern Hex Editor for Reverse Engineers, Developers, Malware Analysists and Hackers who value their retinas when working at 3 AM once again. Features: Featureful hex view Custom C++-like pattern language for parsing and highlighting a file's content Data importing and exporting Data inspector allowing interpretation of data as many different types Huge file support with fast and efficient loading Strings search File hashing support Disassembler supporting many different architectures: ARM, x86, PowerPC, MIPS, and more Bookmarks Data analyzer Helpful tools such as an Itanium and MSVC demangler, ASCII table, Regex replacer, mathematical expression evaluator (calculator), hexadecimal color picker and many more Doesn't burn out your retinas when used in late-night sessions\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-re-sonny-workbench",
+    "name": "Workbench",
+    "summary": "Prototype with GNOME technologies",
+    "description": "Workbench is for learning and prototyping with GNOME technologies, no matter if tinkering for the first time or building and testing a GTK user interface. Among other things, Workbench comes with Live GTK/CSS preview Library of 100+ examples JavaScript, Rust, Python and Vala support Declarative user interface syntax Autosave, sessions and projects Code diagnostics, completion and formatter Terminal output\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-axosoft-gitkraken",
+    "name": "GitKraken",
+    "summary": "For repo management, in-app code editing & issue tracking",
+    "description": "This wrapper is not verified by, affiliated with, or supported by Axosoft, LLC. Git legendary, my friends. GitKraken includes two legendary products that make devs more productive: the Git Client and Glo Boards! Use the Git Client to visualize the history and changes to your repos in a beautiful graph that makes working with Git more intuitive. GitKraken Git Client Features: See your branching, merging and commit history in a dark or light themed graph. Simplify complicated commands like merge, rebase and push into drag and drop actions. Integrate with GitHub, GitHub Enterprise, GitLab, GitLab Self-Hosted, Bitbucket and VSTS. Create, clone and add remote repos from integrated services. Create and view pull requests from integrated services. Easily open repos, set favorites, and organize them in project groups. View file history and blame. Quickly undo or redo with one click. Use the built-in code editor to directly edit files without switching tools. While editing code, use diff split view, syntax highlighting and search files. Resolve merge conflicts without ever leaving the app. Use multiple profiles for work and personal projects. Use Gitflow, Git Hooks, LFS and submodules. GitKraken Glo Boards Features: Reduce context switching, and use Glo Boards to help your dev team track tasks and issues from inside the GitKraken Git Client. Also access Glo inside VS Code, Atom, a browser or from our iPhone or Android apps. Create cards to track tasks, issues, items, features, etc. Sync GitHub Issues, assignees, descriptions, comments and labels in real-time across systems. Visualize the progress of GitHub issues with workflows. Create different workflows and labels for each board. Add different users and security permissions for each board. Track board activity. See only what you’re looking for with powerful search & filters. Use card labels to quickly see priority, item type, etc. Use card task lists to create additional checklists for each card. Easily add images and files by dragging and dropping. Use markdown in card descriptions and comments. Get notifications in-app and via email. Tag people in comments using @mentions. Choose the light or dark theme.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-notepadng-notepadng",
+    "name": "Notepadng",
+    "summary": "Notepad++-like editor",
+    "description": "Notepadng is a Notepad++-like editor for programmers and power users.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-jetbrains-webstorm",
+    "name": "WebStorm",
+    "summary": "JavaScript and TypeScript IDE",
+    "description": "Integrated development environment for JavaScript, TypeScript, and related technologies, is one of the most popular software development tools from JetBrains. It lets you get straight to coding and makes it easy to tackle the most challenging tasks, like Git merge conflict resolution or renaming a symbol across multiple files. Here are some key features you get with WebStorm: Out-of-the-box support for JavaScript, TypeScript, React, Vue, Angular, Node.js, HTML, style sheets, and others. Smart editor with code completion, on-the-fly error detection, safe code refactorings. Navigation and search across the entire codebase helps you save time moving around as your projects grow in size and complexity. Integrated developer tools that allow you to debug and test your client-side and Node.js apps as well as to work with version control, linters, build tools, terminal, and HTTP client. AI Assistant provides context-aware support and AI-powered features to help you streamline time-consuming tasks. It can generate documentation and tests, explain parts of the code, and generate commit messages. Collaborative and remote development, including a service for real time collaborative development and pair programming. Customize your workspace the way you like with different themes, customizable shortcuts, and plugins.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-eu-jumplink-learn6502",
+    "name": "Learn 6502 Assembly",
+    "summary": "Program vintage game consoles",
+    "description": "Discover the fascinating world of programming classic computers and game consoles! Learn 6502 assembly language - the same code that powered iconic systems like the NES, Commodore 64, and Apple II. No prior programming experience needed. Start with interactive lessons and build your skills step by step. Interactive tutorials guide you from beginner to advanced Write and edit code with a built-in code editor Debug your programs with real-time inspection tools Test your creations on a virtual game console Learn about computer history while coding Perfect for hobbyists, students, and anyone curious about how computers really work under the hood!\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-github-murmele-gittyup",
+    "name": "Gittyup",
+    "summary": "Graphical Git client designed to help you understand and manage your source code history",
+    "description": "Graphical Git client designed to help you understand and manage your source code history Features: Fast native interface designed to help you understand and manage your source code history Staging of single lines Double tree view: Seeing staged and unstaged changes in different trees. Maximize History or Diff view by pressing Ctrl+M Ignore Pattern: Ability to ignore all files defined by a pattern instead of only one file Tag Viewer: When creating a new tag all available tags are visible. Makes it easier to create consistent tags. Commit Message template: Making it easier to write template based commit messages.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-github-skylot-jadx",
+    "name": "JADX",
+    "summary": "Dex to Java decompiler",
+    "description": "Command line and GUI tools for producing Java source code from Android Dex and Apk files decompile Dalvik bytecode to java classes from APK, dex, aar, aab and zip files decode AndroidManifest.xml and other resources from resources.arsc deobfuscator included view decompiled code with highlighted syntax jump to declaration find usage full text search smali debugger\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-spyder-ide-spyder",
+    "name": "Spyder",
+    "summary": "The Scientific Python Development Environment",
+    "description": "Spyder is a powerful scientific environment written in Python, for Python, and designed by and for scientists, engineers and data analysts. It features a unique combination of the advanced editing, analysis, debugging and profiling functionality of a comprehensive development tool with the data exploration, interactive execution, deep inspection and beautiful visualization capabilities of an analysis package. Furthermore, Spyder offers built-in integration with many popular scientific libraries, including NumPy, SciPy, Pandas, IPython, QtConsole, Matplotlib, SymPy, and more, and can be extended further with full plugin support. Spyder can also be used as a PyQt5 extension library, allowing you to build upon its functionality and embed its components, such as the interactive console, in your own software.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-nl-openoffice-bluefish",
+    "name": "Bluefish",
+    "summary": "Code and text editor with many web and software development extras",
+    "description": "Bluefish is a powerful editor targeted towards programmers and web developers, with many options to write code, scripts and websites. Bluefish supports many programming and markup languages and has many features, but is still a very fast and lightweight application. Note that the flatpak version of Bluefish does not integrate well with other tools on your system due to flatpak security restrictions. A selection of the features: Well done syntax highlighting which for example supports languages inside languages (e.g. Javascript inside HTML inside PHP) All kind of powerful editor features like auto indenting and auto completion for many functions and libraries in many programming languages Project support Support for remote files over ftp, sftp, webdav, etc Powerful multi-file and regex capable search and replace engine Customizable integration of external programs such as pylint, make, etc Snippets plugin to automate often used code Code-aware in-line spell checking Zencoding or Emmet support Bookmarks If you are an occasional coder who is in need for a simple to learn editor, or a heavy coder who dislikes heavy IDE's like eclipse or netbeans, Bluefish is your editor of choice!\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-qt-qtcreator",
+    "name": "Qt Creator",
+    "summary": "Cross-platform integrated development environment (IDE)",
+    "description": "Qt Creator provides a cross-platform, complete integrated development environment (IDE) for application developers to create applications for multiple desktop and mobile device platforms, such as Android and iOS. Qt Creator enables a team of developers to share a project across different development platforms with a common tool for development and debugging. The main goal for Qt Creator is meeting the development needs of Qt developers who are looking for simplicity, usability, productivity, extendibility and openness, while aiming to lower the barrier of entry for newcomers to Qt.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-de-lernsoftware-filius-filius",
+    "name": "Filius",
+    "summary": "Filius is a network simulator for educational purpose",
+    "description": "Filius is a network simulator for educational purpose.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-jetbrains-rustrover",
+    "name": "RustRover",
+    "summary": "Powerful IDE for Rust",
+    "description": "RustRover is a cross-platform IDE that provides consistent experience on the Windows, macOS, and Linux operating systems. It also provides essential support for Python, popular web technologies (like JavaScript, XML, HTML, Markdown and others), and this also includes support for all the other languages that are available through bundled and repository plugins. RustRover is free for non-commercial use. When using commercially, it is available for a free 30-day evaluation. After that period monthly and yearly subscription options exists for commercial use.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-github-longsoft-uefitool",
+    "name": "UEFITool",
+    "summary": "UEFI firmware image viewer and editor",
+    "description": "UEFITool is a cross-platform open source application, that parses UEFI PI-compatible firmware image into a tree structure, verifies image integrity and provides a GUI to manipulate image elements.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-gnu-emacs",
+    "name": "GNU Emacs",
+    "summary": "An extensible text editor",
+    "description": "GNU Emacs is an extensible, customizable text editor - and more. At its core is an interpreter for Emacs Lisp, a dialect of the Lisp programming language with extensions to support text editing. The features of GNU Emacs include: Content-sensitive editing modes, including syntax coloring, for a wide-range of file types Complete built-in documentation, including a tutorial for new users Full Unicode support for nearly all human languages and their scripts Highly customizable, using Emacs Lisp code or a graphical interface Includes a project planner, mail and news reader, debugger interface, calendar, and more\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-bluej-bluej",
+    "name": "BlueJ",
+    "summary": "Java IDE for beginners",
+    "description": "BlueJ is an education-focused interactive Java IDE. It provides a basic debugger and GUI-based method calling.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-gnome-ghex",
+    "name": "GHex",
+    "summary": "Inspect and edit binary files",
+    "description": "GHex is a hex editor for the GNOME desktop. GHex can load raw data from binary files and display them for editing in the traditional hex editor view. The display is split in two columns, with hexadecimal values in one column and the ASCII representation in the other. GHex is a useful tool for working with raw data.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-dev-pulsar-edit-pulsar",
+    "name": "Pulsar",
+    "summary": "A community-led, hyper-hackable text editor",
+    "description": "Pulsar is a fork of the discontinued Atom editor - assuming its mission of being a zero-compromise combination of hackability and usability.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-jetbrains-phpstorm",
+    "name": "PhpStorm",
+    "summary": "PHP IDE for Professional Development",
+    "description": "PhpStorm is a PHP IDE that actually ‘gets’ your code. It supports PHP 5.3-8.2, provides on-the-fly error prevention, the best autocompletion and code refactoring, zero-configuration debugging, and an extended HTML, CSS, and JavaScript editor. PhpStorm is available for a free 30-day evaluation. Monthly and yearly subscription options are available for companies and individual users. Find out more on https://www.jetbrains.com/phpstorm/buy/\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-zyedidia-micro",
+    "name": "Micro Text Editor",
+    "summary": "A modern and intuitive terminal-based text editor",
+    "description": "micro is a terminal-based text editor that aims to be easy to use and intuitive, while also taking advantage of the capabilities of modern terminals. It comes as a single, batteries-included, static binary with no dependencies; you can download and use it right now! As its name indicates, micro aims to be somewhat of a successor to the nano editor by being easy to install and use. It strives to be enjoyable as a full-time editor for people who prefer to work in a terminal, or those who regularly edit files over SSH.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-studio-planetpeanut-bobby",
+    "name": "Bobby",
+    "summary": "View SQLite databases",
+    "description": "Bobby lets you open SQLite database files (.db, .sqlite) and browse the tables inside. Handy for app development or inspecting downloaded databases. Scroll through tables and views of any size Copy rows or cells to the clipboard Made with care by a human Don't forget to sanitize your database inputs!\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-jetpackduba-gitnuro",
+    "name": "Gitnuro",
+    "summary": "Multiplatform Git client",
+    "description": "Gitnuro is a Git client that allows you to manage multiple repositories with a modern experience and live visual representation of your repositories' state.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-achetagames-epic-asset-manager",
+    "name": "Epic Asset Manager",
+    "summary": "Manage your Epic assets",
+    "description": "An unofficial client to install Unreal Engine, download and manage purchased assets, projects, plugins and games from the Epic Games Store Features: Downloading purchased assets from unreal marketplace Downloading official binary Unreal Engine packages Adding assets to projects and creating new projects from assets Listing and launching Unreal projects Listing and launching Unreal Engine installations\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-redis-redisinsight",
+    "name": "Redis Insight",
+    "summary": "Developer GUI for Redis, by Redis",
+    "description": "RedisInsight is an intuitive and efficient GUI for Redis, allowing you to interact with your databases and manage your data—with built-in support for Redis modules. RedisInsight Highlights: Browse, filter, visualise your key-value Redis data structures and see key values in different formats (including JSON, Hex, ASCII, etc.) CRUD support for lists, hashes, strings, sets, sorted sets, and streams CRUD support for JSON data structure Interactive tutorials to learn easily, among other things, how to leverage the native JSON data structure supporting structured querying and full-text search, including vector similarity search for your AI use cases Contextualised recommendations to optimize performance and memory usage. The list of recommendations gets updated as you interact with your database Profiler - analyze every command sent to Redis in real-time SlowLog - analyze slow operations in Redis instances based on the Slowlog command Pub/Sub - support for Redis pub/sub, enabling subscription to channels and posting messages to channels Bulk actions - Delete the keys in bulk based on the filters set in Browser or Tree view Workbench - advanced command line interface with intelligent command auto-complete, complex data visualizations and support for the raw mode Command auto-complete support for search and query capability, JSON and time series data structures Visualizations of your search and query indexes and results Ability to build your own data visualization plugins Built-in click-through guides for Redis capabilities Officially supported for Redis OSS, Redis Cloud. Works with Microsoft Azure Cache for Redis\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-app-drey-biblioteca",
+    "name": "Biblioteca",
+    "summary": "Read GNOME documentation offline",
+    "description": "Biblioteca lets you browse and read GNOME documentation. Among other things, Biblioteca comes with Offline documentation Web browsing Tabs Dark mode support Fuzzy search Mobile / adaptive\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-it-fabiodistasio-antaressql",
+    "name": "Antares SQL",
+    "summary": "A modern, fast and productivity driven SQL client with a focus in UX",
+    "description": "Antares is an SQL client that aims to become an useful and complete tool, especially for developers. The main goal is to develop a totally free, full featured, cross platform and open source alternative. A modern application created with minimalism and semplicity in mind, with features in the right places, not hundreds of tiny buttons, nested tabs or submenu; productivity comes first. Supported database: MySQL/MariaDB PostgreSQL SQLite Firebird SQL\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-dev-lapce-lapce",
+    "name": "Lapce",
+    "summary": "Lightning-fast and powerful code editor written in Rust",
+    "description": "Lapce is an open source code editor written in Rust. By utilising native GUI and GPU rendering, and with the performance Rust provides, Lapce is one of the fastest code editors out there. Features: Modal Editing (Vim like) support as first class citizen (can be turned off as well) Built-in LSP (Language Server Protocol) support to give you code intelligence like code completion, diagnostics and code actions etc. Built-in remote development support (inspired by VSCode Remote Development) for a seamless \"local\" experience, benefiting from the full power of the remote system. Plugins can be written in programming languages that can compile to the WASI format (C, Rust, AssemblyScript) Built-in terminal, so you can execute commands in your workspace, without leaving Lapce.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-godotengine-godotsharp",
+    "name": "Godot Engine (C#/.NET)",
+    "summary": "Easily create 2D and 3D games",
+    "description": "NOTE: This Flatpak is unofficial and not supported by Godot Engine developers. Find officially supported binaries on godotengine.org. The feature-packed, cross-platform game engine to create 2D and 3D games from a unified interface. Godot Engine provides a comprehensive set of common tools, so that you can focus on making games without having to reinvent the wheel. Games can be exported in one click to a number of platforms, including the major desktop platforms (Linux, macOS, Windows) as well as mobile (Android, iOS), web-based (HTML5) platforms and consoles (Switch, PS4 and Xbox One - via thirdparty publishers). Completely free and open source under the very permissive MIT license. No strings attached, no royalties, nothing. Your game is yours down to the last line of engine code. Godot's development is fully independent and community-driven, empowering you to help shape the engine to match your expectations. It is supported by the non-profit Godot Foundation. Create games with ease, using Godot's unique approach to game development: Nodes for all your needs. Godot comes with hundreds of built-in nodes that make game design a breeze. You can also create your own for custom behaviors, editors and much more. Flexible scene system. Create node compositions with support for instancing and inheritance. Visual editor with all the tools you need packed into a beautiful and uncluttered context-sensitive UI. Friendly content creation pipeline for artists, level designers, animators and everything in between. Persistent live editing where changes are not lost after stopping the game. It even works on mobile devices! Create your own custom tools with ease using the incredible tool system. Current limitations of this Flatpak version: C#/.NET external editor support does not work out-of-the-box, though this is currently being discussed and worked on. See: https://github.com/flathub/org.godotengine.GodotSharp/issues/2 External script editors are still supported (for use outside of C#/.NET), but you need to follow the steps described here: https://github.com/flathub/org.godotengine.GodotSharp#using-an-external-script-editor After the first C# script is created, it is necessary to click Build within Godot. Alternatively, running dotnet restore in the IDE's terminal would work as well. Godot 4's Blender importer is supported, but Blender needs to be installed on your system and you need to follow the steps described here: https://github.com/flathub/org.godotengine.GodotSharp#using-blender For projects using text-to-speech, make sure speech-dispatcher is installed on your system, so that this Flatpak can access it.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-josephmawa-bella",
+    "name": "Bella",
+    "summary": "Pick a color from the screen",
+    "description": "Pick a color from anywhere on your screen and save it in one of the common color formats. Below are the main features of Bella: Pick a color from the screen Save the picked color Modify the picked color Switch to dark, light, or system mode\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-dbgate-dbgate",
+    "name": "DbGate",
+    "summary": "(no)SQL database client",
+    "description": "DbGate is cross-platform database manager. It's designed to be simple to use and effective, when working with more databases simultaneously. But there are also many advanced features like schema compare, visual query designer, chart visualisation or batch export and import.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-cx-modal-testcenter",
+    "name": "Test Center",
+    "summary": "Install and manage experiments",
+    "description": "Try experimental versions of apps and system components, from a merge request, branch, or bundle file. System component installation only works on GNOME OS.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-ar-xjuan-cambalache",
+    "name": "Cambalache",
+    "summary": "Create GTK 4 user interfaces",
+    "description": "Cambalache is a RAD tool that enables the creation of user interfaces for Gtk 4/3 applications.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-app-freelens-freelens",
+    "name": "Freelens",
+    "summary": "Free IDE for Kubernetes",
+    "description": "Freelens is a Kubernetes IDE that provides a graphical interface for managing and monitoring Kubernetes clusters. It simplifies cluster operations by offering: A dashboard with real-time cluster insights Support for multiple clusters Built-in terminal access to nodes and pods Visualization of workloads, networking, storage, and configurations Extension support to add custom functionality Freelens is maintained by the community. Note specific to Flatpak: The application is sandboxed. It includes bundled kubectl and helm commands and uses ~/.kube/config file by default. Flatpak adds wrapper for the aws, doctl, gke-gcloud-auth-plugin, glab and kubelogin tools and runs them as a commands from the host system. The terminal uses /bin/sh by default, but it can be switched to, for example, /bin/bash for sandboxed environment or /app/bin/host-spawn for a host environment. You can use flatpak-override to give access to the filesystem f.e. if you're missing .minikube certificates. flatpak override --user --filesystem=~/.minikube app.freelens.Freelens.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-kde-marknote",
+    "name": "Marknote",
+    "summary": "Write down your thoughts",
+    "description": "Marknote lets you create rich text notes and easily organise them into notebooks. You can personalise your notebooks by choosing an icon and accent color for each one, making it easy to distinguish between them and keep your notes at your fingertips. Your notes are saved as Markdown files in your Documents folder, making it easy to use your notes outside of Marknote as well as inside the app.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-dev-zed-zed-preview",
+    "name": "Zed Preview",
+    "summary": "High-performance code editor",
+    "description": "Productive coding starts with a tool that stays out of your way. Zed blends the power of an IDE with the speed of a lightweight editor for productivity you can feel under your fingertips. Features: Performance: Efficiently uses every CPU core and your GPU for instant startup, quick file loading, and responsive keystrokes. Language-aware: Maintains a syntax tree for precise highlighting, and auto-indent, with LSP support for autocompletion and refactoring. Collaboration: Real-time editing and navigation for multiple developers in a shared workspace. AI Integration: Integrates GitHub Copilot and GPT-4 for natural language code generation.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-flashforge-flashprint",
+    "name": "FlashPrint",
+    "summary": "Slicer for the FlashForge 3D printers",
+    "description": "FlashPrint is a beginner-friendly slicer developped in-house by Flashforge for use with its line of 3D printers, featuring a 3D viewer, scaling and cutting abilities, and multiple printer related configuration options. It also sports an expert mode for more experienced users.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-re-sonny-eloquent",
+    "name": "Eloquent",
+    "summary": "Your proofreading assistant",
+    "description": "Eloquent is a proofreading software for English, Spanish, French, German, Portuguese, Polish, Dutch, and more than 20 other languages. It finds many errors that a simple spell checker cannot detect. It works fully offline, powered by LanguageTool standalone server.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-texstudio-texstudio",
+    "name": "TeXstudio",
+    "summary": "Craft beautiful LaTeX documents",
+    "description": "TeXstudio is an integrated writing environment for creating LaTeX documents. It integrates editing, building and viewing into a single, user-friendly interface. Our goal is to make writing LaTeX as easy and comfortable as possible. This means you can focus on your content with the help of a powerful set of features: Easy source code navigation: A structure view, clickable links and a cursor history Detailed syntax highlighting Auto-completion Live checking for spelling, grammar, citations, references, syntax and packages Innovative table editing Clear display of LaTeX errors and warnings (in-editor and as a list) Integrated PDF viewer with (almost) word-level syncing Live-updating inline preview for formulas and code segments Scripting support Requires either TeX Live being installed on the system from your distribution's repositories or the TeX Live Flatpak which you can install by running 'flatpak install flathub org.freedesktop.Sdk.Extension.texlive//25.08'\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-faridjaff-stickynotescanvas",
+    "name": "Sticky Notes",
+    "summary": "Spatial sticky notes canvas for Linux",
+    "description": "Sticky Notes is a spatial canvas for organizing sticky notes into folders. Pan, zoom, and drop notes wherever they feel right on an infinite workspace. Link two notes together and the connection shows up as a dashed arrow on the canvas. Features: Infinite pan-and-zoom canvas — your whole desk, at a glance Folders with colored badges, per-folder note counts, and a drawer that gets out of the way Three themes — Paper, Flat, and Terminal — for whatever mood the notes session is in Markdown bodies, link arrows between notes, color-coded folder badges Import notes from a photo using your own AI — snap your physical sticky notes and paste them straight onto the canvas Right-to-left language support, so notes in Arabic, Hebrew, or Persian read naturally Pinned notes that follow you into every folder Plain JSON storage you can read with cat, sync with rsync, or version with git Import and export your notes as JSON Keyboard shortcuts for the common actions, drag-and-drop for everything else What it does not do: cloud sync, real-time collaboration, push notifications, or AI-generated insights. These are sticky notes.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-zettlr-zettlr",
+    "name": "Zettlr",
+    "summary": "A Markdown editor for the 21st century",
+    "description": "Writing is an essential part of our everyday life. Why make it complicated? Zettlr redefines what writing means. It is slim, fast, and versatile. Focus on what matters to you. Publish, not perish. In modern times, getting a hold of the flood of information is almost as hard as inserting a USB drive the right way on the first attempt. Zettlr allows you to connect pieces of information using state of the art Zettelkasten methodology. Links? Check. File IDs? Check. File tagging? Also check. And the best is: Unlike many competitors, Zettlr never locks you in. Zettlr supports almost every conceivable way to create links and identify your files. In other words: No matter where you come from — all Zettelkästen are beautiful and supported by Zettlr. Out of the box. Zettlr integrates well with reference managers such as Zotero, JabRef, or Juris-M. Simply load your library into Zettlr, and begin to cite. Zettlr strictly adheres to established standards and does not reinvent the wheel. Citations can be loaded using CSL-JSON or BibTex and the citation processor only uses Citation Style Language, the de-facto industry standard for citations. This enables you to use one of over 9,000 different styles from the official Zotero repository! Due to its designing flexibility, Zettlr supports dark mode out of the box, as well as many different themes, suited to your needs. Switching is as easy as pressing a button. Not satisfied with the provided themes? No problem: Zettlr allows full customization of every single element; you can even create completely new themes using Custom CSS! No matter whether you work with a lot of notes, such as a Zettelkasten, or simply have a lot of files with different important contents: Zettlr's revolutionary heatmap search lets you find every single note you've ever written. No more confusion over where that one citation was! Twitter invented them and, since then, everybody adopted them: Hashtags! Zettlr goes one step further, not only allowing you to link and categorize your notes using tags, but using its tag-manager you can assign colors to tags to visualize your notes immediately! Zettlr scales well with your aspirations. From the first texts in university to your dissertation thesis: Using the advanced features of Zettlr tailored to researchers, journalists, and novelists writing whole books is as easy as creating a new project. Zettlr will never stand in your way, just like a good app should. Note: In order to be able to export to PDF via LaTeX you need to additionally install the extension org.freedesktop.Sdk.Extension.texlive\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-electronstudio-weyluscommunityedition",
+    "name": "Weylus Community Edition",
+    "summary": "Use your tablet as graphic tablet/touch screen on your computer",
+    "description": "Weylus turns your tablet or smart phone into a graphic tablet/touch screen for your computer! Control your mouse with your tablet Mirror your screen to your tablet Send keyboard input using physical keyboards Hardware accelerated video encoding Support for a stylus/pen (supports pressure and tilt) Multi-touch: Try it with software that supports multi-touch, like Krita, and see for yourself! Capturing specific windows and only drawing to them Faster screen mirroring Tablet as second screen\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-typora-typora",
+    "name": "Typora",
+    "summary": "A minimal Markdown reading & writing app",
+    "description": "Typora gives you a seamless experience as both a reader and a writer. It removes the preview window, mode switcher, syntax symbols of markdown source code, and all other unnecessary distractions. Instead, it provides a real live preview feature to help you concentrate on the content itself.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-kde-ghostwriter",
+    "name": "ghostwriter",
+    "summary": "Distraction-free text editor for Markdown",
+    "description": "ghostwriter is a distraction-free text editor for Markdown featuring a live HTML preview as you type, theme creation, focus mode, fullscreen mode, live word count, and document navigation in an aesthetic writing environment. It comes with the cmark-gfm Markdown processor built in, and can integrate with Pandoc, MultiMarkdown, Discount, and cmark processors if they are installed.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-brunofin-cohesion",
+    "name": "Cohesion",
+    "summary": "Unofficial Notion Desktop client",
+    "description": "An Electron wrapper around Notion NOTE: This wrapper is not verified by, affiliated with, or supported by Notion Inc.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-odnoyko-valot",
+    "name": "Valot",
+    "summary": "Time tracking without the hassle",
+    "description": "Valot combines time tracking with earnings calculation in one clean app. Set your hourly rates, track your work time, and instantly see what you've earned. Simple tracking for professionals who value their time. Key Features: Compact tracker accessible via system hotkeys for quick time logging Real-time task tracking with live timer updates and instant feedback Project organization with custom colors and icons for easy identification Client management with custom currency support for international work Comprehensive reporting with detailed charts and statistics HTML/PDF export capabilities with professional formatting options Built-in Pomodoro timer with customizable session lengths for focused work Clear and intuitive interface designed for effortless daily use Valot offers a clean, modern interface, making time tracking simple and efficient without getting in your way.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-net-sourceforge-pdfedit",
+    "name": "PDFedit",
+    "summary": "PDF editor with ability to browse/edit the tree of raw pdf objects",
+    "description": "Free editor for PDF documents. Complete editing of PDF documents is possible with PDFedit. You can either change raw pdf objects (for advanced users) or use predefined gui functions. ---------- DISCLAIMER ---------- This is legacy software which uses old unmaintained libraries (Qt3, Xpdf 3.02) for which there are no security backports, therefore you should NOT open any untrusted pdf files with this software. Because of this, we have restricted the application to only have access to the standard \"Downloads\" and \"Documents\" folders, so you may need to copy/move your pdf file there so you can open it with PDFedit.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-abisource-abiword",
+    "name": "AbiWord",
+    "summary": "A word processor",
+    "description": "AbiWord is a free word processing program. It is suitable for a wide variety of word processing tasks but remain focused on word processing. AbiWord is meant to remain relatively lightweight and support many file formats.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-troyeguo-koodo-reader",
+    "name": "Koodo Reader",
+    "summary": "All-in-one ebook reader",
+    "description": "Koodo Reader is an all-in-one ebook reader that can help you better manage and study your ebooks. It's free and open-source. Extensive formats support Save your data to Dropbox or Webdav Customize the source folder and synchronize among multiple devices using OneDrive, iCloud, Dropbox, etc. Single-column, two-column, or continuous scrolling layouts Text-to-speech, translation, progress slider, touch screen support, batch import Add bookmarks, notes, highlights to your books Adjust font size, font family, line-spacing, paragraph spacing, background color, text color, margins, and brightness Night mode and theme color Text highlight, underline, boldness, italics and shadow\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-page-codeberg-censor-censor",
+    "name": "Censor",
+    "summary": "Redact PDF documents",
+    "description": "Censor is a PDF document redaction tool. It permanently removes text and images in redacted areas and can draw rectangles over them.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-kde-crowtranslate",
+    "name": "Crow Translate",
+    "summary": "Application that allows you to translate and speak text using Mozhi",
+    "description": "Application written in C++ / Qt that allows you to translate and speak text using Mozhi. Features: Multiple translation engines provided by Mozhi (some instances can disable specific engines)* Translate and speak text from screen or selection Highly customizable shortcuts Command-line interface with rich options D-Bus API Available for Linux and Windows *While Mozhi acts as a proxy to protect your privacy, the third-party services it uses may store and analyze the text you send.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-net-xmind-xmind",
+    "name": "Xmind (2026)",
+    "summary": "Mind Mapping & Brainstorming",
+    "description": "Ideas Grow on Trees. Xmind is a full-featured mind mapping and brainstorming app. Like a Swiss Army Knife for your brain, spark creativity and improve thinking skills. 100+ million installations on the planet.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-github-muriloventuroso-pdftricks",
+    "name": "PDF Tricks",
+    "summary": "Tricks for PDF Files",
+    "description": "A simple, efficient application for small manipulations in PDF files. Compress PDF (multiple resolutions) Split PDF (All pages or page ranges) Merge PDF Convert PDF In recent versions of ImageMagick has been added a security policy that blocks manipulations in PDF files. This affects PDFTricks operations. To correct this change the settings of your ImageMagick installation. Check the homepage for instructions.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-danklinux-dankcalendar",
+    "name": "DankCalendar",
+    "summary": "Calendar from the Dank Linux Suite",
+    "description": "Dank Calendar is a standalone calendar app for the modern Linux desktop with a Material Design 3 inspired UI. It brings your Local, Google, Microsoft, CalDAV, and iCloud calendars together in one place. It runs as a lightweight daemon with a tray icon, keeps your accounts in sync, and reminds you about events. It's one of the first to be built with Quickshell, Qt6, and Go. You can optionally pair it with DankMaterialShell (DMS) for a more integrated and streamlined experience.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-ticktick-ticktick",
+    "name": "TickTick",
+    "summary": "Your wonderful to-do & task list to make all things done and get life well organized.",
+    "description": "NOTE: This wrapper is not created by, affiliated with, or supported by TickTick Team. TickTick is a powerful to-do & task management app with seamless cloud synchronization across all your devices. Whether you need to schedule an agenda, make memos, share shopping lists, collaborate in a team, or even develop a new habit, TickTick is always here to help you get stuff done and keep life on track. Key features of TickTick: Sync tasks across all devices Multiple reminders Flexible calendar views Integrate with calendar application Set flexible recurring tasks Create checklists Share task lists for collaboration Add task via email Upload attachments to tasks Classify tasks with tags More functions to help you get focused and boost productivity: Use Siri to create tasks faster and easier Enable Focus feature to stay concentrated Integrate with the Health app to sync your Focus data Set a Goal to develop a Habit Instant time & location reminder Four priority levels Different sort options (by order/date/name/priority) Add description/comments to tasks Batch edit tasks Quick search tasks How TickTick makes you more productive? Get all things done Never miss a schedule Collaborate more efficiently Sync across multiple platforms Save efforts for stuff that really matters Our Privacy Policy: https://www.ticktick.com/about/privacy Our Terms of Use: https://www.ticktick.com/about/tos For questions, feedback, or tips, we're happy to help you at support@ticktick.com Connect with us: Facebook: @TickTickApp | Twitter: @TickTick | Reddit: r/ticktick\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-kde-kmymoney",
+    "name": "KMyMoney",
+    "summary": "Personal finance manager based on double-entry bookkeeping",
+    "description": "KMyMoney is a personal finance manager by KDE. It comes with a large set of features while being easy to use for the non-technical user. It supports different account types, categorisation of expenses and incomes, reconciliation of bank accounts and import/export to the “QIF” file format. Direct download using the OFX and HBCI formats is also possible via plugins. Online banking support (statement download) is also provided for the OFX and HBCI protocols.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-gramps-project-gramps",
+    "name": "Gramps",
+    "summary": "Manage genealogical information, perform genealogical research and analysis",
+    "description": "Gramps is a genealogy program that is both intuitive for hobbyists and feature-complete for professional genealogists. It gives you the ability to record the many details of the life of an individual as well as the complex relationships between various people, places and events. All of your research is kept organized, searchable and as precise as you need it to be.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-kde-kontact",
+    "name": "Kontact",
+    "summary": "Handle all your emails, calendars, contacts and more within a single window",
+    "description": "Handle your email, calendar, contacts and other personal data with Kontact. Kontact groups everything together in one place and helps you manage your communications, organize your day and work with your colleagues. Kontact unifies several personal information management applications into a single window to give you the best possible experience and boost your productivity. With Kontact you can use all the tools of our powerful suite in one place. Unlike proprietary web applications we value your privacy and support open standards, which is why Kontact gives you full control over your data. You can of course also access your data offline if you want to. Kontact consists of several well-integrated components: KMail - a powerful and feature-rich email client with support for a wide range of email providers. KOrganizer - a calendar and scheduling component of Kontact which is able to work with NextCloud, Kolab, Google Calendar and other calendaring services. KAddressBook - an easy to use contact management tool that can synchronize contacts with many popular services. Akregator - a news reader with powerful search and archiving functionality.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-br-eng-silas-qpdftools",
+    "name": "Qpdf Tools",
+    "summary": "Manage and optimize PDF files",
+    "description": "Qpdf Tools is a user-friendly Qt interface for Ghostscript and QPDF, designed to make PDF management simple and accessible for everyone. With Qpdf Tools, you can easily perform common PDF operations such as: Compress PDF files to reduce their size Split documents into multiple files Merge multiple PDFs into a single document Rotate PDF pages\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-github-vladimiry-electronmail",
+    "name": "ElectronMail",
+    "summary": "Unofficial ProtonMail desktop app",
+    "description": "ElectronMail is an Electron-based unofficial desktop client for ProtonMail. The app aims to provide enhanced desktop user experience enabling features that are not supported by the official in-browser web clients. It is written in TypeScript and uses Angular.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-freeplane-app",
+    "name": "Freeplane",
+    "summary": "Mind Mapping, Knowledge Management, Project Management. Develop, organize and communicate your ideas and knowledge in the most effective way",
+    "description": "Application for Mind Mapping, Knowledge Management, Project Management. Develop, organize and communicate your ideas and knowledge in the most effective way. Freeplane is a free and open source software application that supports thinking, sharing information and getting things done at work, in school and at home. The software can be used for mind mapping and analyzing the information contained in mind maps.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-kde-merkuro",
+    "name": "Merkuro",
+    "summary": "Manage your tasks, events and contacts with speed and ease",
+    "description": "Merkuro is a calendar and contact application that allows you to manage your tasks, events and contacts. Merkuro supports both local calendars as well as a multitude of online calendars: Nextcloud, Google® Calendar, Outlook®, Caldav, and many more. Merkuro was built with the idea to be usable on desktop, on mobile and everything in between.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-work-openpaper-paperwork",
+    "name": "Paperwork",
+    "summary": "Personal document manager",
+    "description": "Sorting documents is a machine's job. Paperwork is an easy-to-use application which allows you to find in all your documents when you need them. Type a few keywords in the search bar and the list of papers will shrink to only the relevant content. This is where the magic happens: Paperwork uses automatically optical character recognition (OCR) to convert your papers into searchable documents. Main features are: Scanner support PDF support Automatic detection of page orientation OCR Document labels Automatic guessing of the labels to apply on new documents Search Keyword suggestions Quick edit of scans\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-app-tintero-tintero",
+    "name": "Tintero",
+    "summary": "Write and plan long-form projects",
+    "description": "Tintero is a writing studio for long or structured projects. It was built for creative writers, so characters, worldbuilding, scenes, plot grids, cork boards and screenplay formatting come built in, but at its core it is a place to write, link and organize text. A novel, a screenplay, a thesis, a research paper, a role-playing campaign, a set of documentation or a personal knowledge base all fit, and dozens of project templates (classic story structures, academic papers, memoirs, business documents) give each one a starting point. Your files stay on your device unless you choose to sync them. The editor adapts to what you write: distraction-free and typewriter modes, a manuscript page view and dedicated screenplay formatting. Open several documents side by side, insert elements from a quick slash menu, link documents to each other, search and replace across the whole project, and see your characters and worldbuilding elements highlighted directly in the text. Organize everything in a hierarchical tree with colors, icons and status, and see how it all connects in the project map, a graph of documents, links, characters and worldbuilding. Plan on a cork board, track plot lines and character arcs in a plot grid, place events on timelines and draw flow maps for branching stories. Sticky notes, collections and an outline view keep the big picture within reach. Build detailed character profiles with galleries, relationships, variants and psychological traits, and describe your world with more than a dozen entity types: locations, factions, items, events, species, languages, magic systems, deities and more. A global relationship map shows how they relate to one another. Listen to your manuscript with natural voices, or produce a directed multi-voice narration by annotating who speaks and how. Dictate straight into the document. An optional AI assistant can brainstorm, summarize and answer questions about your own project, running on a local model (Ollama or LM Studio) or on your own cloud provider: it is there to consult, not to write for you. Import DOCX, RTF, Markdown, HTML, Fountain and plain text, or whole projects from Scrivener, bibisco and novelWriter. Export the whole book to PDF, EPUB, DOCX or HTML from the Book Studio, or single documents to Markdown, RTF and plain text. Loose Markdown or DOCX files can be opened and edited without a project. Share private drafts with beta readers and collect their inline comments, and extend Tintero with plugins and about thirty themes. Snapshots, version comparison and backups protect your work, and optional live sync (a premium feature) keeps desktop, mobile and web in step, with end-to-end encryption if you want it. Highlights: Distraction-free, typewriter, page view and screenplay modes in a multi-tab editor Links between documents and a project map that draws the whole project as a graph Cork board, plot grid, timelines and flow maps for planning Characters and worldbuilding with relationships, variants and inline highlighting Narrated audio with directed multi-voice packs, and voice dictation AI assistant on a local model or your own provider, focused on your project Import from DOCX, RTF, Markdown, Fountain, Scrivener and more; export to PDF, EPUB and DOCX Statistics, writing sessions and custom writing goals with a progress calendar Snapshots, version comparison, backups and optional live sync with end-to-end encryption Plugins, about thirty themes, beta reader sharing and zero telemetry by default\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-mgba-mgba",
+    "name": "mGBA",
+    "summary": "Nintendo Game Boy Advance Emulator",
+    "description": "mGBA is an emulator for running Game Boy Advance games. It aims to be faster and more accurate than many existing Game Boy Advance emulators, as well as adding features that other emulators lack. It also supports Game Boy and Game Boy Color games.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-mamedev-mame",
+    "name": "MAME",
+    "summary": "MAME is a multi-purpose emulation framework.",
+    "description": "MAME's purpose is to preserve decades of software history. As electronic technology continues to rush forward, MAME prevents this important \"vintage\" software from being lost and forgotten. This is achieved by documenting the hardware and how it functions. The source code to MAME serves as this documentation. The fact that the software is usable serves primarily to validate the accuracy of the documentation (how else can you prove that you have recreated the hardware faithfully?). Over time, MAME (originally stood for Multiple Arcade Machine Emulator) absorbed the sister-project MESS (Multi Emulator Super System), so MAME now documents a wide variety of (mostly vintage) computers, video game consoles and calculators, in addition to the arcade video games that were its initial focus.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-net-supertuxkart-supertuxkart",
+    "name": "SuperTuxKart",
+    "summary": "A 3D open-source kart racing game",
+    "description": "Karts. Nitro. Action! SuperTuxKart is a 3D open-source arcade racer with a variety of characters, tracks, and modes to play. Our aim is to create a game that is more fun than realistic, and provide an enjoyable experience for all ages. We have several tracks with various themes for players to enjoy, from driving underwater, rural farmlands, jungles or even in space! Try your best while avoiding other karts as they may overtake you, but don't eat the bananas! Watch for bowling balls, plungers, bubble gum, and cakes thrown by your opponents. You can do a single race against other karts, compete in one of several Grand Prix, try to beat the high score in time trials on your own, play battle mode against the computer or your friends, and more! For a greater challenge, join online and meet players from all over the world and prove your racing skills!\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-polymc-polymc",
+    "name": "PolyMC",
+    "summary": "A custom launcher for Minecraft that allows you to easily manage multiple installations of Minecraft at once",
+    "description": "PolyMC is a custom launcher for Minecraft that focuses on predictability, long term stability, and simplicity. Features: Easily install game modifications, such as Fabric, Forge, and Quilt Control your Java settings Manage worlds and resource packs from the launcher See logs and other details easily Kill Minecraft in case of a crash/freeze Isolate Minecraft instances to keep everything clean Install and update mods directly from the launcher\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-fightcade-fightcade",
+    "name": "Fightcade",
+    "summary": "Play arcade games online",
+    "description": "The best way to play retro games online. Fightcade is a matchmaking platform for retro gaming, bundled with different emulators for seamless online play. Our main emulator is FightcadeFBNeo, built using latest FBNeo (0.2.97.44) with a custom and improved GGPO implementation and a better rendering core, making it the current best netplay implementation for rollback-based P2P online play. In layman terms, this means that demanding games in terms of input lag and responsiveness (such as fighting games) can be played over the internet with very little perceivable lag.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-app-xmcl-voxelum",
+    "name": "X Minecraft Launcher",
+    "summary": "Play and manage Minecraft",
+    "description": "X Minecraft Launcher (XMCL) is a feature-rich Minecraft launcher that lets you manage resources like modpacks, resource packs, mods, and shader packs. It integrates with Minecraft Forge, Fabric, Quilt, CurseForge, and Modrinth. Key features: ⚡️ Blazing-Fast Downloads: Concurrent multi-part downloads with HTTP/HTTPS socket reuse for maximum speed 📚 Isolated Multi-Instancing: Create conflict-free environments for mods, versions, and custom configurations 🗂 Smart Resource Management: Zero-duplication storage using hard/symbolic links to optimize disk space 📦 One-Click Modpacks: Fully compliant import/export for CurseForge & Modrinth collections 🔧 Direct Mod Integration: Browse and install individual mods from CurseForge & Modrinth ⚙️ All Major Mod Loaders: Native support for Forge, Fabric, and Quilt frameworks 🎨 Visual Enhancement Hub: Unified management for resource packs, shader packs, and texture packs 👥 Multi-Account Hub: Seamless switching between Microsoft, Mojang, and third-party accounts 🌐 Serverless Multiplayer: Built-in peer-to-peer hosting for instant game sharing\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-fastrizwaan-winezgui",
+    "name": "WineZGUI",
+    "summary": "Wine GUI using Zenity",
+    "description": "WineZGUI (pronounced Wine-Zee-Goo-Eee) is a wine frontend for playing windows games with wine easily. It is a collection of Bash scripts for Wine Prefix Management and Linux Desktop Integration for easier wine gaming experience using Zenity. IMPORTANT: wine-9.0 from org.winehq.Wine needs \"winetricks dxvk vkd3d\" or install other runners like wine-9.0 or proton-ge from Runner->Download Runner WineZGUI features: Runs windows games or exe files from file manager. Creates application shortcut for easier access. Separate prefix for every exe file launched with WineZGUI Imports other wine directory from Bottles, Wine, Lutris, Heroic Launcher into WineZGUI and create shortcuts for all found exes. Imported wine directory from lutris or bottles may require: winetricks vkd3d dxvk Backup and Restore prefixes for later use. Runners (different builds of wine like proton) can be used with prefixes. Create Game Bundles for sharing (prefix+game+runner). Open Terminal/Shell supports konsole, gnome-terminal, xfce4-terminal.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-lunarclient-lunarclient",
+    "name": "Lunar Client",
+    "summary": "A modpack for all modern versions of Minecraft!",
+    "description": "Boosted frames, all the popular mods, multi OS support, and did we mention it’s completely free? So what are you waiting for - Download today!\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-kde-kpat",
+    "name": "KPatience",
+    "summary": "Solitaire card game",
+    "description": "KPat (aka KPatience) is a relaxing card sorting game. To win the game a player has to arrange a single deck of cards in certain order amongst each other.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-dev-goats-xivlauncher",
+    "name": "XIVLauncher",
+    "summary": "Custom 3rd-party launcher for a critically acclaimed MMO",
+    "description": "XIVLauncher is a custom 3rd-party launcher that offers painless patching, a customized WINE version for perfect compatibility, and multitude of useful plugins. Install, log in, patch, and get started! Note: This flatpak will not work perfectly with Steam due to flatpak limitations. Please see our Linux and Steam Deck FAQ linked under the help tab for more information and an alternative install options.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-luanti-luanti",
+    "name": "Luanti",
+    "summary": "Block-based multiplayer game platform",
+    "description": "Luanti is a block-based sandbox game platform. Players can create and destroy various types of blocks in a three-dimensional open world. This allows forming structures in every possible creation, on multiplayer servers or in singleplayer. Luanti is designed to be simple, stable, and portable. It is lightweight enough to run on fairly old hardware. Luanti has many features, including: Ability to walk around, dig, and build in a near-infinite voxel world Crafting of items from raw materials A simple modding API that supports many additions and modifications to the game Multiplayer support via servers hosted by users Beautiful lightning-fast map generator\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-pokemmo-pokemmo",
+    "name": "PokeMMO",
+    "summary": "Multiplayer Nintendo DS and GBA game emulator",
+    "description": "This is the official flatpak for PokeMMO, a turn-based MMORPG. PokeMMO is an online-only emulator for several popular Nintendo DS & Game Boy Advance games, allowing you to play, talk, fight, and trade with other players in real time. PokeMMO supports Windows, macOS, Linux, Android, and iOS, with tens of thousands of players online daily in a cross-play environment PokeMMO requires certain third-party ROM files to play. Visit https://pokemmo.com/downloads/linux/ for the current list of ROM files compatible with the game This game requires a constant internet connection. Usage of this program requires an account with https://pokemmo.com/ and requires you to accept the PokeMMO Terms of Service at login. Visit https://pokemmo.com/tos and https://pokemmo.com/privacy for service terms\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-snes9x-snes9x",
+    "name": "Snes9x",
+    "summary": "A Super Nintendo emulator",
+    "description": "Snes9x is a portable, freeware Super Nintendo Entertainment System (SNES) emulator. It basically allows you to play most games designed for the SNES and Super Famicom Nintendo game systems on your PC or Workstation; which includes some real gems that were only ever released in Japan.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-adamcake-bolt",
+    "name": "Bolt Launcher",
+    "summary": "Third-party Jagex launcher",
+    "description": "Bolt is an unofficial alternative to the Jagex launcher for RuneScape.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-wivrn-wivrn",
+    "name": "WiVRn server",
+    "summary": "Play your PC VR games on a standalone headset",
+    "description": "WiVRn allows you to run your VR games from your PC and play them from a standalone headset. Works with the WiVRn client app on standalone headsets, available as an APK and on the Meta Store. Features: Supports OpenXR and OpenVR applications through xrizer or OpenComposite Controller tracking, hand tracking, eye gaze tracking, body tracking as supported by the headset Audio streaming and microphone Low latency video streaming with H264 / HEVC / AV1 compression Hardware accelerated compression with Vulkan video encode, VAAPI or NVENC Software compression with x264 Supported headsets: Meta Quest 1, 2, 3, 3S, pro Pico Neo 4 HTC Vive Focus 3, XR Elite Samsung Galaxy XR For desktop streaming, check out WayVR.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-moe-launcher-an-anime-game-launcher",
+    "name": "An Anime Game Launcher",
+    "summary": "Play your favorite anime game on Linux",
+    "description": "An Anime Game Launcher is an unofficial launcher for Genshin Impact that handles setting up Wine and installing the game on Linux.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-gnome-aisleriot",
+    "name": "Aisleriot Solitaire",
+    "summary": "Play many different solitaire games",
+    "description": "Aisleriot — also known as sol or solitaire — is a card game application that features over 80 different solitaire-type card games which are designed to play using a mouse, keyboard, or trackpad.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-itch-itch",
+    "name": "itch",
+    "summary": "Install, update and play indie games",
+    "description": "The itch.io app, itch, lets you effortlessly download and run games and software from itch.io. All of your downloads are kept in a single place and are automatically updated. Access your collections and purchases, or browse for new games via the in-app browser. Browse games like the creator intended. On itch.io creators control how their project pages look. The built in browser lets you download and install games while exploring the unique page designs of our creators. Always updated. Not only will the games you've installed automatically update, the app itself will automatically transform as we launch new functionality and features. Games using our new command line tools will generate delta patches, ensuring that you only download what's changed when new games come out. Browser games offline. You can sync any browser based games right into the app, letting you play them offline whenever you want. Once you're back online you'll be able to grab any updates if necessary. Join the community. Learn more about the development of the app in our community. Share feature requests and general feedback with other members of itch.io. If you're a programmer then you'll be glad to hear that the entire project is open source on GitHub, we look forward to your pull requests. Available in your language. The itch app is available in over 20 languages, thanks to the itch.io community!\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-at-vintagestory-vintagestory",
+    "name": "Vintage Story",
+    "summary": "Wilderness survival sandbox game",
+    "description": "To play this game, you must purchase an account at https://www.vintagestory.at/. Vintage Story is an uncompromising wilderness survival sandbox game inspired by lovecraftian horror themes. Find yourself in a ruined world reclaimed by nature and permeated by unnerving temporal disturbances. Relive the advent of human civilization, or take your own path.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-app-twintaillauncher-ttl",
+    "name": "Twintail Launcher",
+    "summary": "Run anime games hassle free",
+    "description": "Twintaillauncher (TTL) is a multi-platform launcher that brings mod support, quality-of-life improvements, and advanced features to a variety of anime-styled games. TTL is an all-in-one tool for downloading, managing, and launching your favorite anime games. It’s designed with flexibility, ease of use, and customization in mind. Supported games: Genshin Impact, Honkai: Star Rail, Honkai Impact 3rd, Zenless Zone Zero, Wuthering Waves, Punishing Gray Raven, AetherGazer, Arknights Endfield, The Seven Deadly Sins: Grand Cross\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-srb2-srb2",
+    "name": "Sonic Robo Blast 2",
+    "summary": "A 3D Sonic the Hedgehog fangame based on a modified version of Doom Legacy",
+    "description": "Sonic Robo Blast 2 is a 3D open-source Sonic the Hedgehog fangame built using a modified version of the Doom Legacy port of Doom. SRB2 is closely inspired by the original Sonic games from the Sega Genesis, and attempts to recreate the design in 3D. It features tons of levels, enemies, speed, and quite a lot of the fun that the original Sonic games provided.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-play0ad-zeroad",
+    "name": "0 A.D.",
+    "summary": "Real-time strategy game",
+    "description": "0 A.D. is a real-time strategy (RTS) game of ancient warfare. It's a historically-based war/economy game that allows players to relive or rewrite the history of fifteen ancient civilizations, each depicted at their peak of economic growth and military prowess. The fifteen factions are: Three of the Hellenic States (Athens, Sparta and Macedonia), two of the kingdoms of Alexander the Great's successors (Seleucids and Ptolemaic Egyptians), two Celtic tribes (Britons and Gauls), the Germans, the Romans, the Persians, the Iberians, the Carthaginians, the Han, the Mauryas and the Kushites. Each civilization is complete with substantially unique artwork, technologies and civilization bonuses.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-hmlendea-geforcenow-electron",
+    "name": "GeForce NOW Electron",
+    "summary": "Unofficial GeForce NOW application written in Electron",
+    "description": "Unofficial Linux Desktop client for Nvidia's GeForce NOW game streaming service.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-net-shadps4-shadps4",
+    "name": "shadPS4",
+    "summary": "PS4 Emulator",
+    "description": "shadPS4 is an early PlayStation 4 emulator for Windows, Linux and macOS written in C++. For ease of use, this Flatpak distribution of shadPS4 bundles the latest stable release of the emulator with the official shadPS4 Qt Launcher as a GUI front-end. The launcher in the Flatpak distribution is pre-set to use the bundled emulator and cannot download or run other versions. If you want the ability to select different versions of shadPS4, please download the AppImage release from the shadPS4 website instead. The emulator is still early in development, so don't expect a flawless experience. Nonetheless, the emulator can already run a number of commercial games.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-atlauncher-atlauncher",
+    "name": "ATLauncher",
+    "summary": "A launcher for Minecraft which integrates multiple different modpacks to allow you to download and install modpacks easily and quickly",
+    "description": "ATLauncher is a launcher for Minecraft which integrates multiple different modpacks to allow you to download and install modpacks easily and quickly. ATLauncher has a few nice features including: Allows quick and easy install of modpacks, no more messing around trying to install mods A range of different packs, and more being added all the time Multiple instances. Install a pack as many times as you like without messing up a previous install Multiple accounts allow you to login as different users from the one install Private instances. This allows you to only install instances under your account so people can't mess up your worlds 1 click backup of your saves Easy server creation from within the Launcher Install packs from CurseForge and FTB Mod management for instances, including auto download and installation of mods, maps and resource packs from CurseForge and Modrinth Support for both Mojang and Microsoft accounts More features always being added Below is the steps to run this flatpak in a custom directory Open Flatseal Select ATLauncher on the left Scroll down to \"Filesystem\", \"Other files\" Add a new entry via the icon with a \"folder\" and \"plus\" sign Input the path you want to let ATLauncher run in. IE `/home/name/Games/ATLauncher` Scroll down to \"Environment\", \"Variables\" Click the \"plus\" sign to add a new entry Write down an enviroment variable, IE `CUSTOM_DIR=/home/name/Games/ATLauncher` Run ATLauncher Notice that ATLauncher is now working using CUSTOM_DIR\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-zdoom-uzdoom",
+    "name": "UZDoom",
+    "summary": "Game engine for Classic Doom",
+    "description": "UZDoom is a source port for the modern era, supporting current hardware and operating systems and sporting a vast array of user options. Make Doom your own again! In addition to Doom, UZDoom supports Heretic, Hexen, Strife, Chex Quest, and fan-created games like Harmony and Hacx. Meet the entire idTech 1 family! Experience mind-bending user-created mods, made possible by ZDoom's advanced mapping features and the ZScript language for complex game mechanics and behaviors. Or make a mod of your own! Can play all Doom engine games, including Ultimate Doom, Doom II, Heretic, Hexen, Strife, and more Supports all the editing features of Hexen. (ACS, hubs, new map format, etc.) Supports most of the Boom editing features Features complete translations of Doom, Heretic, Hexen, Strife and other games into over ten different languages with Unicode support for Latin, Cyrillic, and Hangul so far All Doom limits are gone Several softsynths for MUS and MIDI playback, including an OPL softsynth for an authentic \"oldschool\" flavor High resolutions Quake-style console and key bindings Crosshairs Free look (look up/down) Jumping, crouching, swimming, and flying Network games for up to 64 players, including team-based gameplay Support for the Bloodbath announcer from the classic Monolith game Blood Walk over/under monsters and other things Commercial data files are required to run the supported games. For more info about all supported games and their data files, see Help -> List of supported games. For the Flatpak distribution of UZDoom, all file access is restricted to ~/.var/app/org.zdoom.UZDoom/ by default for security reasons. You will need to place your IWADs and PWADS there, or use an application like Flatseal to give UZDoom additional permissions.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-gnome-gitlab-wwarner-solitaire",
+    "name": "Solitaire",
+    "summary": "Play patience games",
+    "description": "Solitaire features simple interface to play a variety of patience games, also known as solitaire games. Solitaire can figure out if the game you're playing can be won, and will let you undo the move that made the game unwinnable. If you need a hint, Solitaire will give you one that is guaranteed to lead to a win.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-openmw-openmw",
+    "name": "OpenMW",
+    "summary": "Reimplementation of The Elder Scrolls III: Morrowind",
+    "description": "OpenMW is a new engine for 2002's Game of the Year, The Elder Scrolls 3: Morrowind. It aims to be a fully playable (and improved!), open source implementation of the game's engine and functionality (including mods). You will still need the original game data to play OpenMW.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-dosbox-x-dosbox-x",
+    "name": "DOSBox-X",
+    "summary": "x86/DOS emulator with sound and graphics",
+    "description": "DOSBox-X is an open-source DOS emulator for running DOS games and applications. DOS-based Windows such as Windows 3.x and Windows 9x are officially supported. Compared to DOSBox, DOSBox-X is much more flexible and provides more features. DOSBox-X emulates a PC necessary for running many DOS games and applications that simply cannot be run on modern PCs and operating systems, similar to DOSBox. However, while the main focus of DOSBox is for running DOS games, DOSBox-X goes much further than this. Started as a fork of the DOSBox project, it retains compatibility with the wide base of DOS games and DOS gaming DOSBox was designed for. But it is also a platform for running DOS applications, including emulating the environments to run Windows 3.x, 9x and ME and software written for those versions of Windows. By adding official support for Windows 95, 98, and ME emulation and acceleration, we hope that those old Windows games and applications could be enjoyed or used once more. Moreover, DOSBox-X adds support for emulating the NEC PC-98 such that you can also play PC-98 games with it. DOSBox-X emulates a legacy IBM PC and DOS environment, and has many emulation options which you can find documented on the DOSBox-X website.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-gnome-mahjongg",
+    "name": "Mahjongg",
+    "summary": "Match tiles and clear the board",
+    "description": "Single-player tile-matching game, commonly known as Mahjong solitaire. Tiles are stacked on the board at the start of the game. The goal is to remove all the tiles in as little time as possible. Select two matching tiles and they will disappear from the board, but you can only select a tile if there is an empty space to its left or right at the same level. Be careful: tiles that look alike may actually be slightly different. You can choose from a variety of starting layouts, some easy and some difficult. If you get stuck, you can ask for a hint, but this adds a large time penalty.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-ca-parallel-launcher-parallellauncher",
+    "name": "Parallel Launcher",
+    "summary": "Modern N64 Emulator",
+    "description": "Parallel Launcher is an emulator launcher that aims to make playing N64 games, both retail and homebrew, as simple and as accessible as possible. Parallel Launcher uses the RetroArch emulator, but replaces its confusing menus and controller setup with a much simpler user interface. It also features optional integration with romhacking.com.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-kde-kmahjongg",
+    "name": "KMahjongg",
+    "summary": "Mahjong Solitaire",
+    "description": "KMahjongg is a fun board game created after the famous oriental game of Mahjong (from Chinese 麻將).\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-be-alexandervanhee-gradia",
+    "name": "Gradia",
+    "summary": "Annotate your screenshots",
+    "description": "Gradia helps you get your screenshots ready for sharing, whether quickly with friends or colleagues, or professionally with the entire world. Key features: Ten annotation modes, including text, arrow, and censor Optional image and gradient backgrounds Image settings like shadow, padding, and auto-balance Quick upload flow to easily share images via services like Imgur Convert code snippets into clean high-resolution images\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-kde-kolourpaint",
+    "name": "KolourPaint",
+    "summary": "Paint Program",
+    "description": "KolourPaint is a simple painting program to quickly create raster images. It is useful as a touch-up tool and for simple image editing tasks. Features: Support for drawing various shapes - lines, rectangles, rounded rectangles, ovals and polygons Curves, lines and text Color picker Selections Rotation, monochrome and other advanced effects\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-cybertimon-rapidraw",
+    "name": "RapidRAW",
+    "summary": "A non-destructive, and GPU-accelerated RAW image editor built with performance in mind",
+    "description": "RapidRAW is a modern, high-performance alternative to Adobe Lightroom®. It delivers a simple, beautiful editing experience in a lightweight package (under 20MB) for Windows, macOS, and Linux. I started developing this project as a personal challenge when I was 18. My goal was to create a high-performance tool for my own photography workflow while deepening my understanding of React, WGSL and Rust, with the support from Google Gemini.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-github-maoschanz-drawing",
+    "name": "Drawing",
+    "summary": "Edit screenshots or memes",
+    "description": "This basic image editor can resize, crop, or rotate an image, apply simple filters, insert or censor text, and manipulate a selected portion of the picture (cut/copy/paste/drag/…) And of course, you can draw! Using tools such as the pencil, the straight line, the curve tool, many shapes, several brushes, and their various colors and options. Supported file types include PNG, JPEG and BMP.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-info-febvre-komikku",
+    "name": "Komikku",
+    "summary": "Discover and read manga & comics",
+    "description": "With its simple, elegant and adaptive interface, this reader lets you search, sort and read your series with ease. Why you will love Komikku? Online and offline reading from dozens of servers Support for locally stored series (in CBZ/CBR/CBT, EPUB and PDF formats) RTL, LTR, Vertical and Webtoon reading modes Support several types of navigation: keyboard arrow keys, right and left navigation layout via mouse click or tapping (touchpad/touch screen), mouse wheel, 2-fingers swipe gesture (touchpad), swipe gesture (touch screen) Categories to organize your library OCR Translator Automatic tracking of series with AniList, MangaUpdates and MyAnimeList Automatic update of series Automatic download of new chapters Reading history Light and dark themes\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-warlordsoftwares-wallpaper-app-4kwall",
+    "name": "4KWALL",
+    "summary": "Set 4K, HD and live wallpapers for your desktop background",
+    "description": "4kWall is a fast wallpaper manager and changer for Linux. Browse, download, and set stunning 4K, UHD, and HD wallpapers as your desktop background in a single click, with thousands of high-resolution images to choose from. FEATURES : Browse Millions of Wallpapers: Explore a huge collection of stunning HD, 4K and 8K wallpapers from the internet High-Quality Wallpaper Downloads: Download wallpapers in their original full resolution One-Click Wallpaper Setting: Apply any wallpaper to your desktop instantly Auto Wallpaper Changer: Automatically rotate your wallpaper at your preferred interval Different Wallpaper Per Monitor: Set a unique wallpaper on each connected monitor Smart Search and Color Filters: Find wallpapers by keyword, resolution, category, ratio and color Favourite Collections: Organize your favourite wallpapers into custom collections Supports HD, 4K and 8K Displays: Optimized for high-resolution and ultrawide monitors System Tray Integration: Change wallpapers quickly without leaving your workflow Clean, Modern Dark UI: A polished, distraction-free interface built for your desktop Regular Wallpaper Library Updates: Discover fresh wallpapers added regularly WHAT SETS 4KWALL APART ? Millions of high-quality HD, 4K and 8K wallpapers Powerful wallpaper search with color filtering Automatic wallpaper rotation Multi-monitor wallpaper support Auto rotation starts with login Regular updates with new wallpapers and features\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-github-flxzt-rnote",
+    "name": "Rnote",
+    "summary": "Sketch and take handwritten notes",
+    "description": "Rnote is a vector-based drawing app for sketching, handwritten notes and to annotate documents and pictures. Disclaimer: The file format is still unstable. It might change and break compatibility between versions.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-net-epson-epsonscan2",
+    "name": "Epson Scan 2",
+    "summary": "Software for Epson scanners & multifunction printer",
+    "description": "Epson Scan 2 is a scanning application for Epson scanner. It allows to set various scanner settings with graphical user interface and save the scanned images to the various file type. It supports USB, and network connection for the network capable scanners. Scanners can also be controlled with the command line. While the application is Free Software, the scanner drivers contains Proprietary components. This build is not supported by Epson Seiko Corporation, and is provided as is.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-kde-drawy",
+    "name": "Drawy",
+    "summary": "Your handy, infinite brainstorming tool",
+    "description": "Drawy lets you create ideas, diagrams, and visual notes on an infinite whiteboard with a smooth and responsive canvas. You can draw with pressure-sensitive tablet support, add text, insert images, and use basic shapes such as rectangles, ellipses, arrows, and lines to organise your content clearly. You can choose your own color palette and export your work as image files whenever needed. Drawy is built to stay lightweight and fast, making it easy to capture ideas and work freely without distractions.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-kde-digikam",
+    "name": "digiKam",
+    "summary": "Photo Management Program",
+    "description": "digiKam is an advanced open-source digital photo management application that runs on Linux, Windows, and MacOS. The application provides a comprehensive set of tools for importing, managing, editing, and sharing photos and raw files. You can use digiKam’s import capabilities to easily transfer photos, raw files, and videos directly from your camera and external storage devices (SD cards, USB disks, etc.). The application allows you to configure import settings and rules that process and organize imported items on-the-fly. digiKam organizes photos, raw files, and videos into albums. But the application also features powerful tagging tools that allow you to assign tags, ratings, and labels to photos and raw files. You can then use filtering functionality to quickly find items that match specific criteria. In addition to filtering functionality, digiKam features powerful searching capabilities that let you search the photo library by a wide range of criteria. You can search photos by tags, labels, rating, data, location, and even specific EXIF, IPTC, or XMP metadata. You can also combine several criteria for more advanced searches. digiKam rely on Exiv2 library and ExifTool to handle metadata tag contents from files to populate the photo library. digiKam can handle raw files, and the application uses the excellent LibRaw library for decoding raw files. The library is actively maintained and regularly updated to include support for the latest camera models. digiKam can also manage video files for cataloging purpose, and the application uses the FFmpeg backends to extract metadata and play media. The application provides a comprehensive set of editing tools. This includes basic tools for adjusting colors, cropping, and sharpening as well as advanced tools for, curves adjustment, panorama stitching, and much more. A special tool based on Lensfun library permit to apply lens corrections automatically on images. The famous Gmic-Qt plugin is also available with more than 600 filters to extend your creativity. All editing operations in digiKam are versioned. Extended functionality in digiKam is implemented via a set of tools based of plugins mechanism (named DPlugins for digiKam Plugins). Plugins can be written to import and export contents to remote web-services, add new features to edit image, and batch process photo. Features: Organization of photos in albums and sub-albums (with tags and comments support) Support for Exif, Iptc, Xmp, Makernotes SQLite or Mysql powered storage for the album contents and its metadata with advanced search tools Support for filtering and sorting albums Import from more than 1100 digital camera devices Support for more than 900 RAW format pictures Light Table to compare photo side by side Extended features using extra tools Share your photos using HTML or publishing them to remote web services Image editor included with advanced tools to fix photo quickly\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-net-scribus-scribus",
+    "name": "Scribus",
+    "summary": "Open Source Page Layout and Desktop Publishing (DTP)",
+    "description": "Scribus is a cross-platform open source page layout program which produces commercial grade output in PDF and Postscript. While the goals of the program are ease of use and simple easy-to-understand tools, Scribus support for professional publishing features, such as CMYK and spot colors, easy PDF creation, Encapsulated Postscript import and export and creation of color separations.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-net-blockbench-blockbench",
+    "name": "Blockbench",
+    "summary": "Blockbench - A boxy 3D model editor",
+    "description": "Blockbench is a free, modern model editor for low-poly and boxy models with pixel art textures. Models can be exported into standardized formats, to be shared, rendered, 3D-printed, or used in game engines. There are also multiple dedicated formats for Minecraft Java and Bedrock Edition with format-specific features. Blockbench features a modern and intuitive UI, plugin support and innovative features. It is the industry standard for creating custom 3D models for the Minecraft Marketplace.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-gnome-snapshot",
+    "name": "Camera",
+    "summary": "Take pictures and videos",
+    "description": "Take pictures and videos on your computer, tablet, or phone.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-cosmic-utils-camera",
+    "name": "Camera",
+    "summary": "Camera for photos, videos and QR codes",
+    "description": "Camera is a modern camera application for Linux, built for desktops and phones alike. Whether you need to snap a quick photo, record a video, or scan a QR code, Camera provides a clean and intuitive interface that stays out of your way. Just open the app and start capturing moments. Add fun filters to your photos, scan QR codes to open links or connect to WiFi, or use virtual camera mode to look great in video calls with your favorite filter applied. Key features: Photo and video capture: high quality and hardware accelerated Photo, video and timelapse modes, with a self timer and composition guides Manual controls: exposure, ISO, shutter, focus and white balance QR code scanner: open links, connect to WiFi, and more 14 creative filters: Mono, Sepia, Vivid, Noir, Pencil, and more Virtual camera: use your filtered camera feed in video calls and other apps Multi-camera support: easily switch between cameras and microphones\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-makemkv-makemkv",
+    "name": "MakeMKV",
+    "summary": "DVD and Blu-ray to MKV converter and network streamer",
+    "description": "MakeMKV is your one-click solution to convert video that you own into free and patents-unencumbered format that can be played everywhere. MakeMKV is a format converter, otherwise called \"transcoder\". It converts the video clips from proprietary (and usually encrypted) disc into a set of MKV files, preserving most information but not changing it in any way. The MKV format can store multiple video/audio tracks with all meta-information and preserve chapters. Additionally MakeMKV can instantly stream decrypted video without intermediate conversion to wide range of players, so you may watch Blu-ray and DVD discs with your favorite player on your favorite OS or on your favorite device. NOTE: users of this software must accept the terms of the \"End User License Agreement\".\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-gnome-networkdisplays",
+    "name": "GNOME Network Displays",
+    "summary": "Screencasting for GNOME",
+    "description": "GNOME Network Displays allows you to cast your desktop to a remote display. Supports the Miracast and Chromecast protocols.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-kde-haruna",
+    "name": "Haruna",
+    "summary": "Media player",
+    "description": "Open source media player with lots of options to make it work the way you want it. Features play online videos, through youtube-dl supports youtube playlists toggle playlist with mouse-over, playlist overlays the video auto skip chapter containing certain words configurable shortcuts and mouse buttons quick jump to next chapter by middle click on progress bar\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-tv-plex-plexdesktop",
+    "name": "Plex",
+    "summary": "Plex client for desktop computers",
+    "description": "Plex for Linux is your client for playback on the Linux desktop. It features the point and click interface you see in your browser but uses a more powerful playback engine as well as some other advanced features.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-gnome-showtime",
+    "name": "Video Player",
+    "summary": "Watch without distraction",
+    "description": "Play your favorite movies and video files without hassle. Video Player features simple playback controls that fade out of your way when you're watching, fullscreen, adjustable playback speed, multiple language and subtitle tracks, and screenshots — everything you need for a straightforward viewing experience.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-jellyfin-jellyfinserver",
+    "name": "Jellyfin Server",
+    "summary": "Media Streaming System",
+    "description": "Jellyfin is the volunteer-built media solution that puts you in control of your media. Stream to any device from your own server, with no strings attached. Your media, your server, your way. About this Flatpak: It includes both the server and a web-based graphical user interface. The web GUI will automatically open in your browser about 10 seconds after you start the app. For more information check the Help and FAQ links below.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-strawberrymusicplayer-strawberry",
+    "name": "Strawberry Music Player",
+    "summary": "A music player and collection organizer",
+    "description": "Strawberry is a music player and music collection organizer. It is aimed at music collectors and audiophiles. Strawberry is free software released under GPL. It's written in C++ using the Qt framework and GStreamer. Features: Play and organize music Supports most popular audio formats and CD playback Native desktop notifications Playlist management and playlists in multiple formats Smart and dynamic playlists Advanced audio output and device configuration for bit-perfect playback on Linux Edit tags on audio files Automatically retrieve tags from MusicBrainz Album cover art from Last.fm, Musicbrainz, Discogs, Musixmatch, Deezer, Tidal, Qobuz and Spotify Lyrics from multiple sources Audio analyzer and equalizer Transfer music to mass-storage USB players, MTP compatible devices and iPod Nano/Classic Scrobbler with support for Last.fm and ListenBrainz Streaming support for Subsonic-compatible servers Unofficial streaming support for Tidal, Spotify and Qobuz\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-net-mkiol-speechnote",
+    "name": "Speech Note",
+    "summary": "Notes with offline Speech to Text, Text to Speech and Machine Translation",
+    "description": "Speech Note let you take, read and translate notes in multiple languages. It uses Speech to Text, Text to Speech and Machine Translation to do so. Text and voice processing take place entirely offline, locally on your computer, without using a network connection. Your privacy is always respected. No data is sent to the Internet.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-gitlab-adhami3310-impression",
+    "name": "Impression",
+    "summary": "Create bootable drives",
+    "description": "Write disk images to your drives with ease. Select an image, insert your drive, and you're good to go! Impression is a useful tool for both avid distro-hoppers and casual computer users.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-jeffshee-hidamari",
+    "name": "Hidamari",
+    "summary": "Video wallpaper for Linux",
+    "description": "Video wallpaper for Linux. Written in Python. 🐍 Hidamari 日溜まり【ひだまり】(n) sunny spot; exposure to the sun Similar functionality to Xwinwrap + mpv or Komorebi, with more features.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-openrgb-openrgb",
+    "name": "OpenRGB",
+    "summary": "Open source RGB lighting control that doesn't depend on manufacturer software",
+    "description": "One of the biggest complaints about RGB is the software ecosystem surrounding it. Every manufacturer has their own app, their own brand, their own style. If you want to mix and match devices, you end up with a ton of conflicting, functionally identical apps competing for your background resources. On top of that, these apps are proprietary and Windows-only. Some even require online accounts. What if there was a way to control all of your RGB devices from a single app, on both Windows and Linux, without any nonsense? That is what OpenRGB sets out to achieve. One app to rule them all. Features Set colors and select effect modes for a wide variety of RGB hardware Save and load profiles Control lighting from third party software using the OpenRGB SDK Command line interface Connect multiple instances of OpenRGB to synchronize lighting across multiple PCs Can operate standalone or in a client/headless server configuration View device information No official/manufacturer software required Graphical view of device LEDs makes creating custom patterns easy\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-ai-lmstudio-lm-studio",
+    "name": "LM Studio",
+    "summary": "Run AI models, locally and privately",
+    "description": "LM Studio is a desktop app for running large language models (LLMs) locally on your own computer. features Run Local LLMs Offline — Execute open-weight models entirely on your own device without cloud dependency. Cross-Platform Support — Available on Windows, macOS, and Linux. Model Discovery & Download — Browse and download GGUF/MLX models directly from Hugging Face. Built-in Chat Interface — Interact with local models through a clean ChatGPT-like UI. OpenAI-Compatible API Server — Serve local models via OpenAI-style REST endpoints for app integration. Document Chat (RAG) — Chat with local documents privately and offline. Model Management — Organize models, prompts, presets, and configurations in one place. Developer Tooling — Includes CLI, Python SDK, TypeScript SDK, and REST Headless Mode — Run LM Studio without GUI for servers or CI environments. MCP Integration — Connect MCP servers and external AI workflows. Privacy-First Design — Prompts and conversations stay on the local machine. Hardware-Aware Optimization — GPU offloading and memory controls for better performance on limited hardware. Multi-Model Support — Supports Llama, Qwen, Mistral, Gemma, Phi, DeepSeek, and more. Local Network Serving — Expose local models across devices on the same network.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-alainm23-planify",
+    "name": "Planify",
+    "summary": "Forget about forgetting things",
+    "description": "Planify is your modern and powerful task manager that helps you keep your life organized. With a clean and intuitive interface, cloud synchronization, and advanced features, you'll never forget what matters again. ✨ Core Features: Modern and clean interface designed with GTK4 and libadwaita Drag and drop to organize tasks and projects effortlessly Visual progress indicators for each project Smart organization with sections and custom labels Calendar integration to visualize your schedule Multiple reminders per task to never miss a deadline Dark mode with seamless system theme integration Quick and powerful search to find anything instantly Recurring tasks with flexible patterns Attachments and links in your tasks ☁️ Cloud Synchronization: Full synchronization with Todoist to access your tasks from anywhere Support for Nextcloud and CalDAV servers (Radicale, Baïkal) to keep your data private Offline mode: work without internet and sync when you're back online Cross-platform synchronization to access from any device * Planify is not created by, affiliated with, or supported by Doist\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-giantpinkrobots-bootqt",
+    "name": "Bootqt",
+    "summary": "Create bootable drives",
+    "description": "Bootqt is a lightweight image writer that allows you to quickly create bootable USB drives. It can also download and apply the latest versions of various Linux distributions automatically, as well as install Ventoy onto your USB, which allows you to include many ISO files within a single drive.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-gnome-calculator",
+    "name": "Calculator",
+    "summary": "Perform arithmetic, scientific or financial calculations",
+    "description": "Calculator is an application that solves mathematical equations. Though it at first appears to be a simple calculator with only basic arithmetic operations, you can switch into Advanced, Financial, or Programming mode to find a surprising set of capabilities. The Advanced calculator supports many operations, including: logarithms, factorials, trigonometric and hyperbolic functions, modulus division, complex numbers, random number generation and prime factorization. Financial mode supports several computations, including periodic interest rate, present and future value, double declining and straight line depreciation, and many others. Programming mode supports calculations using common bases (binary, octal, decimal, and hexadecimal), bitwise operations, two’s complement, character to character code conversion, and more. Conversion mode supports conversions between common units, currencies and number bases.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-flameshot-flameshot",
+    "name": "Flameshot",
+    "summary": "Take and annotate screenshots",
+    "description": "Powerful and simple to use screenshot software with built-in editor with advanced features. Features: Customizable appearance Very easy to use In-app screenshot editing and annotation DBus interface Upload to Imgur\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-aandrew-me-ytdn",
+    "name": "ytDownloader",
+    "summary": "Download videos and audios from hundreds of sites",
+    "description": "ytDownloader (Formerly know as Youtube Downloader Plus) lets you download videos and audios of different qualities from hundreds of sites including the popular ones but not limited to Youtube, Facebook, Instagram, Tiktok, Twitter, Twitch and so on. ✔️ Supports high quality video resolutions ✔️ Video Compressor with Hardware Acceleration ✔️ Supports audio extraction in multiple formats ✔️ Supports playlist downloads ✔️ Supports downloading particular ranges ✔️ Supports downloading subtitles ✔️ Supports multiple themes ✔️ Completely free and open source ✔️ Fast download speeds\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-warlordsoftwares-youtube-downloader-4ktube",
+    "name": "4KTUBE",
+    "summary": "4K YouTube Downloader – Download HD YouTube Videos, Playlists, and Music Instantly.",
+    "description": "ABOUT 4KTUBE : 4KTUBE is a fast, powerful, and user-friendly application designed to download YouTube videos, playlists, and music in high-definition (HD, 4K, 8K) effortlessly. WHY CHOOSE 4KTUBE? One-click YouTube video and audio downloader: Save videos in MP4, WEBM, MP3, and more formats instantly. Download full YouTube playlists: Save entire playlists with a single click. YouTube multi-language audio support: Download videos with multiple dubbed audio tracks. YouTube subtitles and closed captions download: Extract videos with embedded subtitles. Sign-in-required videos: Now you can download sign-in-required videos from YouTube by authenticating your account. Batch downloading: Save multiple videos simultaneously for faster downloads. YouTube music and audio extractor: Convert YouTube videos into high-quality MP3 files. Multi-platform video downloader: Download from Facebook, Instagram, TikTok, Twitter, Twitch, Vimeo, Rumble, Odysee, Bitchute, Reddit, SoundCloud, and 1400+ other platforms. Ad-free YouTube streaming: Play videos without annoying ads. Super-fast download speeds: Optimized for high-speed, high-quality downloads. Search YouTube directly in the app: Find and download videos quickly with regional language support. Lightweight, secure and private: No ads, no trackers, no malware – just seamless downloads. WHAT SETS 4KTUBE APART? Supports 4K and 8K Ultra HD video downloads Optimized for the fastest download speeds Easily Authenticate YouTube account for sign-in-required videos User-friendly, minimalist interface Regular updates with new platform support LANGUAGE SUPPORT : 4KTUBE is available in 35+ popular international languages, including German, French, Spanish, Italian, Dutch, Portuguese, Japanese, Polish, Swedish, Chinese, Russian and more.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-gnome-texteditor",
+    "name": "Text Editor",
+    "summary": "Edit text files",
+    "description": "GNOME Text Editor is a simple text editor focused on a pleasing default experience.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-jeffser-alpaca",
+    "name": "Alpaca",
+    "summary": "Chat with AI models",
+    "description": "A private AI client Features Talk to multiple models in the same conversation Pull and delete models from the app Have multiple conversations Image recognition (Only available with compatible models) Plain text documents recognition Import and export chats Append YouTube transcripts to the prompt Append text from a website to the prompt PDF recognition Disclaimer This project is not affiliated at all with Ollama, I'm not responsible for any damages to your device or software caused by running code given by any models.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-nextcloud-desktopclient-nextcloud",
+    "name": "Nextcloud Desktop Client",
+    "summary": "Sync and collaborate on your desktop or laptop",
+    "description": "The Nextcloud desktop client keeps photos and documents always up to date, enabling you to work like you always did. Any file you add, modify or delete in the synced folders on your desktop or laptop will show up, change or disappear on the server and all other connected devices.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-ktechpit-ultimate-media-downloader",
+    "name": "Ultimate Media Downloader",
+    "summary": "Download YouTube videos and music from 1400+ websites",
+    "description": "Ultimate Media Downloader is a fast and open source YouTube downloader for Linux that saves videos, playlists, channels and music from YouTube and more than 1400 other websites, including Facebook, Instagram, TikTok, X (Twitter), Reddit, Vimeo, SoundCloud, Twitch, Dailymotion, Rumble and Odysee. Paste a link, pick a preset and download. Why choose Ultimate Media Downloader? YouTube video downloader: save videos as MP4, MKV or WEBM in any quality from 144p and 720p HD to 1080p, 4K and 8K YouTube to MP3 and music downloader: extract audio as MP3 at 128 to 320 kbps, M4A, Opus or lossless FLAC Playlist and channel downloader: list an entire playlist in seconds and pick exactly the items you want Batch downloader: queue many links and download them all at once Subtitles and closed captions: download or embed subtitles in the languages a video offers, including auto-generated captions, as SRT, VTT or ASS Sign-in required, private and age-restricted videos: log in once in the built-in browser and download what your account can watch YouTube search built in: find videos and playlists inside the app and play them without ads Custom format selector: choose the exact resolution, codec and bitrate when a preset is not enough Download library, dark theme and an engine (yt-dlp) that updates itself so website changes are handled quickly Works with the video, audio and streaming sites you use every day, on any Linux desktop.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-me-proton-pass",
+    "name": "Proton Pass",
+    "summary": "Encrypted password manager to keep your login credentials safe",
+    "description": "Get the password manager created by the scientists who met at CERN behind Proton Mail, the world’s largest encrypted email provider. Proton Pass is open source, end-to-end encrypted, and protected by Swiss privacy laws. Pass offers more than other free password managers and has no ads or data collection. You can use it for free forever on all your devices to create and store unlimited passwords, autofill logins, generate 2FA codes, create email aliases, secure your notes, and more. How can Proton Pass be free forever? We offer Pass for free because everyone deserves online privacy and security. This is possible thanks to our supportive community on paid plans. If you would like to support our work and get access to premium features, consider upgrading your plan. Protect more than just your passwords. Join over 100 million people who have signed up for Proton’s privacy ecosystem, which includes Proton Mail, Proton Drive, Proton Calendar, Proton VPN, and more. Take back control of your privacy online with our encrypted email, calendar, file storage, and VPN. Protect your logins and their metadata with battle-tested end-to-end encryption While many other password managers only encrypt your password, Proton Pass uses end-to-end encryption on all your stored login details (including your username, the website address, and more). Pass protects your information with the same battle-tested encryption libraries all Proton services use. Audit Pass’s open-source code Like all other Proton services, Pass is open source and built on the principle of trust through transparency. As scientists, we know that transparency and peer review lead to better security. All Proton Pass apps are open source, meaning anyone can verify our security claims for themselves. With Proton Pass, you can: Store and auto-sync unlimited logins on unlimited devices: You can create, store, and manage your credentials from anywhere with our browser extensions and apps for Android and iPhone/iPad. Sign in faster with Proton Pass autofill: You no longer need to copy and paste your username and password. Easily and securely log in with Proton Pass autofill technology. Avoid weak passwords: With our built-in secure password generator, you can easily generate strong, unique, and random passwords based on the security requirements for every website you sign up to. Safely store encrypted notes: You can save private notes in Pass and access them on all your devices. Protect Proton Pass with biometric login access: You can add an extra layer of protection to Proton Pass by using your fingerprint or face to unlock the app. Create unique email addresses with hide-my-email aliases: Proton Pass helps you hide your personal email address with email aliases. Keep spam out of your inbox, avoid being tracked everywhere, and protect yourself from data breaches. Make 2FA easy with our built-in authenticator: With Pass’s integrated 2FA authenticator, using 2FA is finally fast and convenient. Easily add a 2FA code for any website and autofill it when you log in. Easily organize and share your sensitive data with vaults: Manage your logins, secure notes, and email aliases with vaults. Share individual items or an entire vault with your family, friends, or colleagues. Quick offline access to your login data: Access your stored passwords and notes in Pass from wherever you are, even when your phone has no internet connection. Secure your Pass account with additional security measures: Protect all your data with another layer of protection, either with TOTP or U2F/FIDO2 security keys. Get unlimited email forwards: There’s no limit on the number of emails you can have forwarded from your alias to your inbox.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-kde-konsole",
+    "name": "Konsole",
+    "summary": "Use the command line interface",
+    "description": "Konsole is a terminal to run a command shell. It provides a command line interface for directly controlling your computer. Features: Tabs Multiple profiles Silence and Activity monitoring Bookmark support Searching Saving output\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-kde-dolphin",
+    "name": "Dolphin",
+    "summary": "Manage your files",
+    "description": "Dolphin is KDE's file manager that lets you navigate and browse the contents of your hard drives, USB sticks, SD cards, and more. Creating, moving, or deleting files and folders is simple and fast. Dolphin contains plenty of productivity features that will save you time. The multiple tabs and split view features allow navigating multiple folders at the same time, and you can easily drag and drop files between views to move or copy them. Dolphin's right-click menu provides with many quick actions that let you compress, share, and duplicate files, among many other things. You can also add your own custom actions. Dolphin is very lightweight, but at the same time, you can adapt it to your specific needs. This means that you can carry out your file management exactly the way you want to. Dolphin supports three different view modes: a classic grid view of all the files, a more detailed view, and a tree view. You can also configure most of Dolphin's behavior. Dolphin can display files and folders from many Internet cloud services and other remote machines as if they were right there on your desktop. Dolphin also comes with an integrated terminal that allows you to run commands on the current folder. You can extend the capabilities of Dolphin even further with powerful plugins to adapt it to your workflow. You can use the git integration plugin to interact with git repositories, or the Nextcloud plugin to synchronize your files online, and much more.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-io-github-linx-systems-clamui",
+    "name": "ClamUI",
+    "summary": "GUI for ClamAV",
+    "description": "ClamUI is a modern Linux desktop application that provides a user-friendly graphical interface for the ClamAV antivirus command-line tool. Built with GTK4 and libadwaita for a native GNOME appearance. Features: Select files or directories to scan using the native file dialog Background scanning keeps the UI responsive during long scans Clear, readable display of scan results Graceful handling when ClamAV is not installed Modern Adwaita styling with proper GNOME integration\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-kde-isoimagewriter",
+    "name": "ISO Image Writer",
+    "summary": "Write an ISO Image to a USB Disk",
+    "description": "Write an ISO Image to a USB Disk\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-gnome-baobab",
+    "name": "Disk Usage Analyzer",
+    "summary": "Check folder sizes and available disk space",
+    "description": "A simple application to keep your disk usage and available space under control. Disk Usage Analyzer can scan specific folders, storage devices and online accounts. It provides both a tree and a graphical representation showing the size of each folder, making it easy to identify where disk space is wasted.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-microsoft-edge",
+    "name": "Microsoft Edge",
+    "summary": "Introducing the new Microsoft Edge web browser. It’s time to expect more. More privacy. More control. More productivity. More value.",
+    "description": "Browse the web anywhere with one seamless experience from your phone to your computer and other signed-in devices. Microsoft Edge gives you the tools to protect your privacy online with features like tracking prevention, AdBlock Plus, InPrivate browsing and InPrivate search in Microsoft Bing. Organize the web in a way that cuts through the clutter, making it easier to find, view, and manage your content on the go. With world class compatibility, performance, and new features, Microsoft Edge is the only web browser you’ll ever need.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-com-ktechpit-whatsie",
+    "name": "Whatsie",
+    "summary": "Feature-rich WhatsApp Web client for the Linux desktop",
+    "description": "Whatsie is a native Linux desktop client for WhatsApp Web, built on Qt 6 and QtWebEngine. It brings WhatsApp out of the browser tab and into a proper desktop application — lightweight and fast, with system integration, privacy controls, and customization options a plain browser cannot offer. Core features: Light, dark and follow-system themes, kept in step with WhatsApp Web Native desktop notifications with contact avatars System-tray icon with an unread badge, mute and do-not-disturb Voice, video and screen-share calls (Wayland via the desktop portal) Built-in download manager with history; drag-and-drop and paste of attachments Spell check for your system language App lock with a passcode and configurable lock on start, on hide, or after idle Privacy blur to hide message text and media until you hover More controls: Per-site camera, microphone and location permissions HTTP / SOCKS5 network proxy with authentication Autostart at login and start minimized to the tray Single instance with multiple-account profiles Zoom and interface scaling, plus a keyboard-shortcuts sheet One-click bug reporting with diagnostics, no messages included\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-org-torproject-torbrowser-launcher",
+    "name": "Tor Browser Launcher",
+    "summary": "A program to help you download, keep updated, and run Tor Browser",
+    "description": "Tor Browser Launcher is intended to make Tor Browser easier to maintain and use for GNU/Linux users. It downloads the same Tor Browser from torproject.org that everyone else uses, and it doesn't alter it in any way. But it does make it much more usable, and it makes the task of keeping it up-to-date more secure. You install torbrowser-launcher from your distribution's package manager and it handles everything else, including: Downloading the most recent version of Tor Browser for you, in your language and for your architecture Automatically updating (while preserving your bookmarks and preferences) Verifying Tor Browser's GnuPG signature Includes AppArmor profiles to make a Tor Browser compromise not as bad (in some distros) Adding a Tor Browser application launcher to your desktop environment's menu Lets you set Tor Browser as your default browser\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  },
+  {
+    "slug": "flathub-dev-vencord-vesktop",
+    "name": "Vesktop",
+    "summary": "Customizable Discord client",
+    "description": "Vesktop is a customizable and privacy friendly Discord desktop app! Vesktop comes bundled with Venmic, a purpose-built library to provide functioning audio screenshare.\n\nThis listing uses Flathub AppStream metadata. Review the publisher, sandbox permissions and upstream project before installation."
+  }
+]

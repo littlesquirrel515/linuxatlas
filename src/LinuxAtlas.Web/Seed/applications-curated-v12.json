@@ -1,0 +1,90 @@
+[
+  {
+    "slug":"adspower",
+    "name":"AdsPower",
+    "summary":"官方提供 Linux 客户端的多账号浏览器配置隔离工具",
+    "description":"AdsPower 是面向团队和运营工作流的多账号浏览器环境管理工具，可分别保存浏览器配置、代理设置和团队协作权限，避免将不同业务账户混在同一浏览器资料中。官方下载页提供 Windows、macOS 与 Linux 客户端。\n\n多账号工具应只用于拥有授权的账号、测试环境或合规运营。请遵守目标服务的平台规则、当地法律和团队的数据安全要求；不要将“浏览器环境隔离”理解为规避安全机制或从事未授权操作的手段。",
+    "category":"web",
+    "websiteUrl":"https://www.adspower.com/",
+    "iconUrl":"https://www.adspower.com/logo_global.png",
+    "license":"Proprietary commercial service",
+    "channels":[
+      {"name":"AdsPower 官方 Linux 下载","packageType":"official Linux client","version":"latest","sourceUrl":"https://www.adspower.com/download","installCommand":""}
+    ],
+    "metadata":{
+      "sourceUrl":"https://www.adspower.com/download",
+      "checkedAt":"2026-09-19T00:00:00Z",
+      "developer":"AdsPower",
+      "licenseDetail":"Proprietary commercial service; plans, account terms and regional availability are controlled by AdsPower.",
+      "screenshots":["https://img.adspower.net/top-browser/logo/og.jpg"],
+      "supportLevel":"native",
+      "platformNotes":{"zh-CN":"官方下载页明确列出 PC、Mac 与 Linux 客户端。仅将其用于已授权账户、测试或合规运营，并遵守平台条款。","en":"The official download page lists PC, Mac and Linux clients. Use it only for authorized accounts, testing or compliant operations and follow platform terms."}
+    }
+  },
+  {
+    "slug":"multilogin",
+    "name":"Multilogin",
+    "summary":"提供 Linux x86_64 客户端的多浏览器配置与团队协作平台",
+    "description":"Multilogin 让团队为不同业务、客户或测试场景维护相互独立的浏览器资料，并提供配置共享、权限控制和代理设置等管理能力。官方下载页提供 Linux x86_64 ZIP 客户端。\n\n它适合授权的 QA、广告账户运营、市场研究或多项目隔离。每个账户都必须有明确授权，并遵守网站规则、隐私义务和企业内部审批；不要用于欺诈、绕过访问控制或隐藏未授权行为。",
+    "category":"web",
+    "websiteUrl":"https://multilogin.com/",
+    "iconUrl":"https://multilogin.com/favicon.svg",
+    "license":"Proprietary commercial service",
+    "channels":[
+      {"name":"Multilogin 官方 Linux x86_64 下载","packageType":"ZIP / native Linux client","version":"latest","sourceUrl":"https://multilogin.com/download/","installCommand":""}
+    ],
+    "metadata":{
+      "sourceUrl":"https://multilogin.com/download/",
+      "checkedAt":"2026-09-19T00:00:00Z",
+      "developer":"Multilogin",
+      "licenseDetail":"Proprietary commercial service; subscription, account and usage terms are set by Multilogin.",
+      "screenshots":["https://multilogin.com/wp-content/uploads/2026/08/user_login.png"],
+      "supportLevel":"native",
+      "platformNotes":{"zh-CN":"官方下载页列出 Linux x86_64 ZIP 包。使用前应核对当前架构、订阅要求及平台条款。","en":"The official download page lists a Linux x86_64 ZIP package. Verify current architecture, subscription requirements and platform terms before use."}
+    }
+  },
+  {
+    "slug":"gologin",
+    "name":"GoLogin",
+    "summary":"官方提供 Linux 下载的多账号浏览器环境管理工具",
+    "description":"GoLogin 是用于管理独立浏览器资料的商业工具，可将不同项目或已授权账户的浏览数据分开保存，并提供团队协作和代理配置等功能。官方页面提供 Linux 下载入口。\n\n浏览器资料隔离可以减少日常工作混用，但不会赋予绕开站点政策的权限。请仅处理经过授权的账号与数据，并遵守各服务条款、反滥用规则和当地隐私法律。",
+    "category":"web",
+    "websiteUrl":"https://gologin.com/",
+    "iconUrl":"https://gologin.com/wp-content/uploads/favicon.png",
+    "license":"Proprietary commercial service",
+    "channels":[
+      {"name":"GoLogin 官方 Linux 下载","packageType":"official Linux client","version":"latest","sourceUrl":"https://gologin.com/download","installCommand":""}
+    ],
+    "metadata":{
+      "sourceUrl":"https://gologin.com/download",
+      "checkedAt":"2026-09-19T00:00:00Z",
+      "developer":"GoLogin",
+      "licenseDetail":"Proprietary commercial service; account plans and usage terms are governed by GoLogin.",
+      "screenshots":["https://gologin.com/wp-content/uploads/gl-2-2.jpeg"],
+      "supportLevel":"native",
+      "platformNotes":{"zh-CN":"官方下载页提供 Linux 入口；请只在已授权的业务或测试场景中使用。","en":"The official download page provides a Linux option; use it only for authorized business or test scenarios."}
+    }
+  },
+  {
+    "slug":"dolphin-anty",
+    "name":"Dolphin Anty",
+    "summary":"官方列出 Linux 支持的多账号浏览器配置管理工具",
+    "description":"Dolphin Anty 是商业多账号浏览器环境管理产品，可维护独立的浏览器资料并面向团队提供协作管理能力。官方下载安装页明确列出 Windows、macOS 和 Linux。\n\n收录该工具不代表推荐任何违反服务条款的自动化或规避行为。使用者应仅操作经过授权的账户，保护访问凭据和个人数据，并在上线前完成平台与法务合规审查。",
+    "category":"web",
+    "websiteUrl":"https://dolphin-anty.com/",
+    "iconUrl":"https://dolphin-anty.com/wp-content/uploads/2023/11/cropped-shortcut-192x192.png",
+    "license":"Proprietary commercial service",
+    "channels":[
+      {"name":"Dolphin Anty 官方 Linux 下载","packageType":"official Linux client","version":"latest","sourceUrl":"https://dolphin-anty.com/download","installCommand":""}
+    ],
+    "metadata":{
+      "sourceUrl":"https://dolphin-anty.com/download",
+      "checkedAt":"2026-09-19T00:00:00Z",
+      "developer":"Dolphin Anty",
+      "licenseDetail":"Proprietary commercial service; account plans and usage terms are controlled by Dolphin Anty.",
+      "screenshots":[],
+      "supportLevel":"native",
+      "platformNotes":{"zh-CN":"官方下载页明确标注 Windows、macOS 与 Linux 可用。只用于获得授权的工作流，并遵守服务条款。","en":"The official download page explicitly lists Windows, macOS and Linux. Use it only in authorized workflows and follow service terms."}
+    }
+  }
+]

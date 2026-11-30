@@ -1,0 +1,26 @@
+[
+  {
+    "slug":"adspower",
+    "name":"AdsPower",
+    "summary":"Multi-account browser-profile isolation tool with an official Linux client",
+    "description":"AdsPower manages separate browser profiles, proxy settings and team permissions for different business accounts and workflows. Its official download page provides PC, Mac and Linux clients. Use it only for authorized accounts, testing or compliant operations. Profile isolation is not permission to evade security controls, platform rules or legal obligations."
+  },
+  {
+    "slug":"multilogin",
+    "name":"Multilogin",
+    "summary":"Multi-browser-profile and team-workflow platform with a Linux x86_64 client",
+    "description":"Multilogin maintains separate browser profiles for authorized projects, clients and test environments, with sharing, permission and proxy-management features. Its official download page lists a Linux x86_64 ZIP client. Every account must be authorized; do not use it for fraud, access-control evasion or concealing unauthorized activity."
+  },
+  {
+    "slug":"gologin",
+    "name":"GoLogin",
+    "summary":"Browser-profile management tool with an official Linux download",
+    "description":"GoLogin separates browser data for different authorized accounts and projects and provides collaboration and proxy configuration features. The official download page includes a Linux option. Use it only for authorized business or test scenarios and follow each service's terms, anti-abuse rules and privacy obligations."
+  },
+  {
+    "slug":"dolphin-anty",
+    "name":"Dolphin Anty",
+    "summary":"Multi-account browser-profile manager whose official download page lists Linux support",
+    "description":"Dolphin Anty is a commercial browser-environment management product for maintaining separate profiles and team workflows. Its official download page explicitly lists Windows, macOS and Linux. This listing does not endorse automation or evasion that violates service terms; use only authorized accounts and protect credentials and personal data."
+  }
+]

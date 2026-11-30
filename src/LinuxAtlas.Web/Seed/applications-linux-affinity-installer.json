@@ -1,0 +1,28 @@
+[
+  {
+    "slug": "linux-affinity-installer",
+    "name": "AffinityOnLinux · Linux Affinity Installer",
+    "summary": "借助 Wine 安装和配置 Affinity 的社区工具；不是官方原生 Linux 版，维护者已宣布停止后续开发",
+    "description": "Linux Affinity Installer（AffinityOnLinux）是社区维护的安装与配置工具，通过 Wine 在 Linux 上运行 Affinity。它不是 Affinity 官方产品，也不代表 Affinity 已推出原生 Linux 版。\n\n## 用途\n\nPython/PyQt6 图形界面帮助配置 Wine、系统依赖和 Windows 组件，并提供安装、更新及图形加速故障排查入口。适合希望尝试 Affinity 工作流的图像处理、矢量设计与排版用户；实际兼容性取决于应用版本、发行版、显卡和驱动。\n\n## 安装渠道\n\n项目提供社区 AppImage 和 Python 图形安装器。AppImage 发布标签中的 Wine 10.10 是兼容层标识，不是 Affinity 应用版本。请先阅读上游安装指南，检查脚本及依赖；安装器可能通过系统包管理器修改依赖并请求管理员权限。Affinity 本身请通过其官方渠道获取并遵守相应授权条款。\n\n## 维护与限制\n\n截至本次核对，上游 README 已宣布停止后续开发。不要把此工具视为有持续维护保障的生产环境解决方案；先用项目副本验证文件、字体与导出结果。图形加速不保证在所有硬件上可用。安装脚本的标准许可证未确认，Affinity 软件和品牌另有自己的授权条款。\n\n[图形安装指南](https://github.com/ryzendew/Linux-Affinity-Installer/blob/main/Guide/GUI-Installer-Guide.md) · [系统要求](https://github.com/ryzendew/Linux-Affinity-Installer/blob/main/docs/SYSTEM-REQUIREMENTS.md) · [已知问题](https://github.com/ryzendew/Linux-Affinity-Installer/blob/main/docs/Known-issues.md)",
+    "category": "graphics",
+    "websiteUrl": "https://github.com/ryzendew/Linux-Affinity-Installer",
+    "iconUrl": "https://raw.githubusercontent.com/ryzendew/Linux-Affinity-Installer/main/icons/Affinity.png",
+    "license": "Unspecified (installer); Affinity proprietary",
+    "channels": [
+      {"name":"社区 AppImage（Wine 兼容方案）","packageType":"AppImage","version":"Wine 10.10 bundle","sourceUrl":"https://github.com/ryzendew/Linux-Affinity-Installer/releases/tag/Affinity-wine-10.10-Appimage","installCommand":""},
+      {"name":"社区 Python / PyQt6 图形安装器","packageType":"Python script","version":"","sourceUrl":"https://github.com/ryzendew/Linux-Affinity-Installer/blob/main/Guide/GUI-Installer-Guide.md","installCommand":""}
+    ],
+    "metadata": {
+      "sourceUrl":"https://github.com/ryzendew/Linux-Affinity-Installer",
+      "checkedAt":"2026-10-09T00:00:00Z",
+      "developer":"ryzendew and community contributors (not Affinity official)",
+      "licenseDetail":"A standard license for the installer has not been confirmed. Affinity is proprietary and subject to its own current official terms. Upstream-provided brand assets remain the property of their respective owners; inclusion does not imply vendor endorsement.",
+      "supportLevel":"compatibility",
+      "platformNotes":{
+        "zh-CN":"社区 Wine 兼容安装方案，不是 Affinity 官方原生 Linux 支持。上游宣布停止后续开发；请先验证发行版、显卡与项目文件兼容性。",
+        "en":"Community Wine compatibility setup, not official native Affinity support. Upstream has announced an end to future development; verify distribution, GPU and project-file compatibility first."
+      },
+      "screenshots":["https://raw.githubusercontent.com/ryzendew/Linux-Affinity-Installer/main/aol-screenshot.png"]
+    }
+  }
+]

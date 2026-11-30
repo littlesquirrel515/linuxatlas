@@ -1,0 +1,55 @@
+# Project state
+
+Verified snapshot: 2026-10-09. Current milestone: **v0.13 — user toolbox, sharing and moderated community**, with incremental catalogue additions.
+
+## Completed
+
+- .NET 10 modular monolith, Npgsql/PostgreSQL, bilingual static front end, authenticated administration, CSRF, audit and revision checks.
+- Catalogue/category/install-channel/media management; official support labels, carousel, related software, category sidebar and light/dark theme.
+- Editorial news, guides, distributions, desktop galleries, contact/join pages, contributor applications/invitations and submissions.
+- Review-first RSS news collection and deterministic software update monitoring with optional AI assistance.
+- **New:** browser-local favourites for software/news/guides/distros/desktops, shareable lists and recipient import; public `/saved` and `/community` navigation.
+- **New:** anonymous topics/replies with pending/published/rejected review workflow, paginated localized lists, private pending content, admin review UI, audit/version checks and parent-topic visibility enforcement.
+- Migration 17 applied to the configured remote database. Temporary API-test accounts/posts were removed after verification.
+- Source tree moved into the current workspace `C:\Users\Administrator\Documents\ChatGPT\Linux Atlas`. Git exists on `master` but has no commits yet. `.env`, keys and generated artifacts are ignored.
+
+## Verified operational data
+
+| Item | Value |
+| --- | --- |
+| Schema | 17 |
+| Published software | 356 |
+| Enabled news feeds | 17 |
+| Pending news candidates | 133 |
+| Desktop environments | 8, each with 20 visuals |
+| Join page | Present |
+| Public email / WeChat / Telegram / Knowledge Planet | All unconfigured |
+
+## Validation
+
+- 2026-10-09: Linux Affinity Installer (AffinityOnLinux) added to graphics, with bilingual descriptions, two community installation channels and one upstream screenshot reference. Explicitly classified as Wine compatibility, not official native Affinity support; upstream future-development halt and unconfirmed installer license are disclosed. Seed added one application; both public locales and operations count (356) verified. Image rendering remains unverified: local GitHub HTTPS requests failed with Schannel credentials/TLS errors.
+
+- 2026-10-09: PhotoCraft added to graphics with bilingual text, MIT OR Apache-2.0 license, native Linux support, five v0.5.0 installation channels and nine upstream screenshots. Its early-alpha status and Wayland drag/drop limitation are explicit. Weekly RSS monitoring added; updates still require review. Seed reported one new application; public API verified both locales, channels and screenshots.
+
+- Community API: 18 checks passed, including admin review browser flow, anonymous denial, CSRF, pending visibility, publication, stale review, replies, unpublishing and hidden-parent rejection; only temporary self-created rows were changed and cleaned up.
+- Browser: 12 checks passed for persistence, actual shared-list URL generation, recipient import, invalid list types, English community, HTML escaping, mobile layout and runtime errors. Mobile screenshot inspected.
+- Existing desktop-gallery/join regression: 11 checks passed.
+- Build compiled successfully. NuGet vulnerability metadata could not be fetched from `api.nuget.org` (NU1900); compilation is verified but dependency advisory lookup remains incomplete.
+- Docker Engine is not running in this session. Container execution has not been verified; local .NET development host was used.
+
+## Remaining work / limits
+
+- Owner must configure a real public contact channel; the working site feedback form and public community submission remain available meanwhile.
+- No public user accounts, cloud favourites, email notifications, submission-status lookup, anonymous edits, verified contributor identity, payment or analytics system.
+- Collections are shareable URL lists; no server-stored public profile or permanent collection ownership yet.
+- Community starts empty; no fabricated engagement or moderator identity was seeded. Owner should post true experience topics and review/reply routinely.
+- 133 news candidates need editorial selection. External media/source accuracy and attribution remain continuing work.
+- Existing historical `VERIFICATION.md` sections and growth-roadmap proposals are not claims that all features shipped.
+- Development uses the owner-authorized shared remote database; TLS/least-privilege/backup and mutation-test separation need review before public launch.
+
+## Next stage
+
+1. Configure public email/WeChat/Telegram in admin “社群与加入”.
+2. Start the daily review cadence and publish 3—5 real starter topics; publish a weekly shareable toolbox and news digest.
+3. Observe repeated questions, useful answers and backlog rather than claim unimplemented retention analytics.
+4. Choose one follow-up from structured install reports, feedback handling closure or confirmed-identity moderator answers; see `COMMUNITY_OPERATIONS.md`.

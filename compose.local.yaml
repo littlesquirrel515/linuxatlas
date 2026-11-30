@@ -1,0 +1,24 @@
+name: linux-atlas-local
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:${ATLAS_HTTP_PORT:-5080}:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_HTTP_PORTS: "8080"
+      ConnectionStrings__Atlas: ${ATLAS_CONNECTION_STRING:?Set ATLAS_CONNECTION_STRING in .env}
+      AllowedHosts: "localhost;127.0.0.1"
+      NewsCollection__Enabled: "true"
+      NewsCollection__RunOnStartup: "false"
+      DataProtection__Path: /app/keys
+    volumes:
+      - linux-atlas-local-keys:/app/keys
+    restart: unless-stopped
+
+volumes:
+  linux-atlas-local-keys:
+

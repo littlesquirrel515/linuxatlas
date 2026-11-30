@@ -1,0 +1,322 @@
+[
+  [
+    "firefox",
+    "org.mozilla.firefox",
+    "Firefox",
+    "web",
+    "注重隐私控制的网页浏览器",
+    "日常浏览、扩展插件和跨设备同步。适合希望管理跟踪保护与浏览器设置的用户。"
+  ],
+  [
+    "chromium",
+    "org.chromium.Chromium",
+    "Chromium",
+    "web",
+    "开源 Chromium 浏览器",
+    "适合测试 Chromium 内核网页和使用基于 Web 的应用。与 Google Chrome 的品牌、服务集成和发行方式不同。"
+  ],
+  [
+    "libreoffice",
+    "org.libreoffice.LibreOffice",
+    "LibreOffice",
+    "office",
+    "文档、电子表格与演示文稿办公套件",
+    "包含 Writer、Calc 和 Impress 等组件。适合离线办公与开放文档格式；复杂的 Microsoft Office 文件建议先检查排版和宏兼容性。"
+  ],
+  [
+    "onlyoffice",
+    "org.onlyoffice.desktopeditors",
+    "ONLYOFFICE Desktop Editors",
+    "office",
+    "桌面文档、表格与演示编辑器",
+    "适合需要处理常见办公文件和连接协作服务的用户。桌面编辑器与服务器协作产品的功能、部署及许可应分别查看。"
+  ],
+  [
+    "obsidian",
+    "md.obsidian.Obsidian",
+    "Obsidian",
+    "productivity",
+    "基于本地 Markdown 文件的知识管理工具",
+    "使用链接和图谱组织笔记，适合个人知识库和写作。插件与同步服务需要单独评估；同步、发布等服务的条件以官网为准。"
+  ],
+  [
+    "joplin",
+    "net.cozic.joplin_desktop",
+    "Joplin",
+    "productivity",
+    "支持 Markdown 和同步的笔记应用",
+    "适合整理笔记、待办事项和附件。可选择不同同步方式；配置同步和加密前应保留本地备份。"
+  ],
+  [
+    "calibre",
+    "com.calibre_ebook.calibre",
+    "calibre",
+    "education",
+    "电子书管理、阅读与格式转换工具",
+    "集中整理电子书书库、元数据及阅读设备。格式转换结果受源文件影响；使用时应遵守电子书的授权条件。"
+  ],
+  [
+    "gimp",
+    "org.gimp.GIMP",
+    "GIMP",
+    "graphics",
+    "用于照片处理和图像合成的编辑器",
+    "支持图层、选区、修饰及可扩展的图像处理工作流。适合照片编辑与位图设计，专业交换文件需要确认格式支持。"
+  ],
+  [
+    "krita",
+    "org.kde.krita",
+    "Krita",
+    "graphics",
+    "面向插画与数字绘画的创作工具",
+    "提供笔刷、图层及动画相关工具，适合概念设计、漫画和绘画。数位板压力感应等体验需结合设备与桌面环境验证。"
+  ],
+  [
+    "inkscape",
+    "org.inkscape.Inkscape",
+    "Inkscape",
+    "graphics",
+    "以 SVG 为核心的矢量绘图工具",
+    "适合图标、标志、插画和信息图制作。支持路径与文本编辑；交付印刷文件前应检查字体、颜色及导出格式。"
+  ],
+  [
+    "blender",
+    "org.blender.Blender",
+    "Blender",
+    "graphics",
+    "集建模、动画和渲染于一体的 3D 创作套件",
+    "适合三维建模、动画、合成和可视化。大型场景与 GPU 渲染对显卡、驱动和内存有要求，请参考官方硬件说明。"
+  ],
+  [
+    "darktable",
+    "org.darktable.Darktable",
+    "darktable",
+    "graphics",
+    "面向摄影的 RAW 工作流工具",
+    "通过照片管理和非破坏性处理组织摄影工作流。适合 RAW 显影；相机格式支持和色彩管理应查阅项目说明。"
+  ],
+  [
+    "vlc",
+    "org.videolan.VLC",
+    "VLC",
+    "multimedia",
+    "支持多种媒体格式的播放器",
+    "适合播放本地音视频、光盘及网络媒体。具体编解码和硬件加速能力会受到发行包及系统环境影响。"
+  ],
+  [
+    "mpv",
+    "io.mpv.Mpv",
+    "mpv",
+    "multimedia",
+    "轻量且可配置的音视频播放器",
+    "界面简洁，支持命令行参数、配置文件和脚本扩展。适合希望精细调整播放行为的用户。"
+  ],
+  [
+    "kdenlive",
+    "org.kde.kdenlive",
+    "Kdenlive",
+    "multimedia",
+    "多轨非线性视频编辑器",
+    "支持剪辑、转场、字幕和代理工作流，适合桌面视频创作。大型项目建议先整理素材并测试导出设置。"
+  ],
+  [
+    "obs-studio",
+    "com.obsproject.Studio",
+    "OBS Studio",
+    "multimedia",
+    "用于录屏和直播的场景制作工具",
+    "将窗口、显示器和音频组合成场景，适合课程录制与直播。Wayland 捕获、硬件编码和音频路由应按官方说明配置。"
+  ],
+  [
+    "audacity",
+    "org.audacityteam.Audacity",
+    "Audacity",
+    "multimedia",
+    "用于录音和音频编辑的工具",
+    "适合配音、播客和基础音频处理。工作流可包含多轨编辑与效果处理，导出前请检查采样率和目标格式。"
+  ],
+  [
+    "vscode",
+    "com.visualstudio.code",
+    "Visual Studio Code",
+    "development",
+    "支持扩展的代码编辑器",
+    "适合代码编写、调试和远程开发。微软发行版与开源代码的许可不同；扩展及第三方软件包的维护者需分别核对。"
+  ],
+  [
+    "vscodium",
+    "com.vscodium.codium",
+    "VSCodium",
+    "development",
+    "基于 VS Code 开源代码构建的编辑器发行版",
+    "适合希望使用社区构建编辑器的开发者。扩展市场和部分微软服务的兼容性应按项目说明确认。"
+  ],
+  [
+    "geany",
+    "org.geany.Geany",
+    "Geany",
+    "development",
+    "轻量级代码编辑器与开发环境",
+    "提供语法高亮、项目管理和构建命令集成。适合偏好轻量工具的开发者，编译器和语言工具链需另外安装。"
+  ],
+  [
+    "godot",
+    "org.godotengine.Godot",
+    "Godot",
+    "development",
+    "用于 2D 和 3D 游戏开发的引擎",
+    "集成场景编辑、脚本和资源管理。适合学习游戏开发及独立创作；使用 C# 时要选择支持 .NET 的对应发行包。"
+  ],
+  [
+    "steam",
+    "com.valvesoftware.Steam",
+    "Steam",
+    "games",
+    "游戏购买、安装与管理平台",
+    "提供游戏库与社区功能。Linux 原生游戏和兼容层运行体验不同，反作弊、显卡驱动和具体游戏支持需逐项确认。"
+  ],
+  [
+    "lutris",
+    "net.lutris.Lutris",
+    "Lutris",
+    "games",
+    "集中管理 Linux 游戏与运行环境",
+    "组织来自不同来源的游戏和运行器。安装脚本与运行环境可能由社区维护，使用前应查看对应项目说明。"
+  ],
+  [
+    "bottles",
+    "com.usebottles.bottles",
+    "Bottles",
+    "games",
+    "管理 Wine 应用运行环境的图形工具",
+    "为不同 Windows 应用配置独立环境、依赖和运行器。兼容性依应用而异，不保证所有 Windows 软件均可运行。"
+  ],
+  [
+    "filezilla",
+    "org.filezillaproject.Filezilla",
+    "FileZilla",
+    "network",
+    "FTP、FTPS 与 SFTP 文件传输客户端",
+    "适合管理服务器文件和传输队列。连接远程服务器时优先使用支持加密的协议，并核对服务器身份。"
+  ],
+  [
+    "qbittorrent",
+    "org.qbittorrent.qBittorrent",
+    "qBittorrent",
+    "network",
+    "用于 BitTorrent 下载的桌面客户端",
+    "支持种子任务、队列及带宽管理。适合下载开放发行的镜像与文件，请确认内容授权及来源。"
+  ],
+  [
+    "transmission",
+    "com.transmissionbt.Transmission",
+    "Transmission",
+    "network",
+    "界面简洁的 BitTorrent 客户端",
+    "适合管理常见种子下载任务。启用远程访问功能时应配置认证，避免暴露未保护的控制接口。"
+  ],
+  [
+    "thunderbird",
+    "org.mozilla.Thunderbird",
+    "Thunderbird",
+    "communication",
+    "邮件、日历和通讯录客户端",
+    "适合集中管理多个邮件账号和日程。账号认证方式、服务器设置与同步能力由邮件服务提供方决定。"
+  ],
+  [
+    "telegram",
+    "org.telegram.desktop",
+    "Telegram Desktop",
+    "communication",
+    "Telegram 的桌面消息客户端",
+    "用于访问 Telegram 消息、群组和频道。账号、通信功能及隐私特性由服务本身决定，应按官方说明理解加密范围。"
+  ],
+  [
+    "element",
+    "im.riot.Riot",
+    "Element",
+    "communication",
+    "基于 Matrix 的通信客户端",
+    "用于访问 Matrix 聊天和协作空间。选择可信服务器，并按官方流程保存加密恢复信息。"
+  ],
+  [
+    "keepassxc",
+    "org.keepassxc.KeePassXC",
+    "KeePassXC",
+    "security",
+    "基于本地数据库的密码管理器",
+    "使用加密数据库集中管理凭据。适合自行控制密码库文件的用户，主密码、密钥文件和备份需要妥善保管。"
+  ],
+  [
+    "bitwarden",
+    "com.bitwarden.desktop",
+    "Bitwarden",
+    "security",
+    "支持多设备使用的密码管理器",
+    "管理密码及其他敏感条目，可结合浏览器扩展使用。服务套餐、自托管和恢复方式应参考官方说明。"
+  ],
+  [
+    "deja-dup",
+    "org.gnome.DejaDup",
+    "Déjà Dup",
+    "system",
+    "为个人文件提供备份的图形工具",
+    "帮助建立常规文件备份和恢复流程。备份范围与保存位置需要自行选择，并建议定期验证恢复。"
+  ],
+  [
+    "flatseal",
+    "com.github.tchx84.Flatseal",
+    "Flatseal",
+    "system",
+    "查看与调整 Flatpak 应用权限",
+    "适合排查 Flatpak 文件访问和设备权限问题。调整权限会改变隔离范围，应按具体需求逐项修改。"
+  ],
+  [
+    "resources",
+    "net.nokyan.Resources",
+    "Resources",
+    "system",
+    "图形化查看系统与应用资源使用情况",
+    "查看进程和硬件资源的使用信息，适合日常排查性能问题。可见指标取决于硬件与系统支持。"
+  ],
+  [
+    "stellarium",
+    "org.stellarium.Stellarium",
+    "Stellarium",
+    "education",
+    "用于观察与学习星空的天文软件",
+    "按地点和时间展示星空，适合天文入门与观测规划。配置观测地点后，再核对相关星体与时间信息。"
+  ],
+  [
+    "freecad",
+    "org.freecad.FreeCAD",
+    "FreeCAD",
+    "science",
+    "参数化 3D 建模和 CAD 工具",
+    "适合机械设计、模型构建与工程学习。不同工作台和交换格式各有适用范围，生产用途应验证输出结果。"
+  ],
+  [
+    "octave",
+    "org.octave.Octave",
+    "GNU Octave",
+    "science",
+    "面向数值计算的编程环境",
+    "适合矩阵运算、数值实验及教学。与其他数值软件的兼容程度受函数和工具箱影响。"
+  ],
+  [
+    "okular",
+    "org.kde.okular",
+    "Okular",
+    "office",
+    "支持 PDF 等格式的文档阅读器",
+    "适合阅读文档、添加批注和查看多种文档格式。签名及其他高级功能取决于相应后端与系统配置。"
+  ],
+  [
+    "flatpak-builder",
+    "org.gnome.Builder",
+    "GNOME Builder",
+    "development",
+    "面向 GNOME 应用的集成开发环境",
+    "集成编辑、构建与调试工作流，适合学习和开发 GNOME 应用。具体语言、SDK和构建系统支持请参考官方资料。"
+  ]
+]

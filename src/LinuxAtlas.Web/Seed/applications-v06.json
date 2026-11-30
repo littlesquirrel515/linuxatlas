@@ -1,0 +1,3185 @@
+[
+  {
+    "slug": "flathub-com-google-androidstudio",
+    "name": "Android Studio",
+    "summary": "Android Studio，面向软件开发、调试、代码管理或接口测试。",
+    "description": "Android Studio 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：IDE for Android app development。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://developer.android.com/studio/",
+    "iconUrl": "https://dl.flathub.org/media/com/google/AndroidStudio/827b7abf3ee3ea524e7f4fa812957346/icons/128x128/com.google.AndroidStudio.png",
+    "license": "LicenseRef-proprietary",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "2026.1.4.7",
+        "sourceUrl": "https://flathub.org/apps/com.google.AndroidStudio",
+        "installCommand": "flatpak install flathub com.google.AndroidStudio"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.google.AndroidStudio",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Android Open Source Project",
+      "licenseDetail": "LicenseRef-proprietary",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/google/AndroidStudio/827b7abf3ee3ea524e7f4fa812957346/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/com/google/AndroidStudio/827b7abf3ee3ea524e7f4fa812957346/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/com/google/AndroidStudio/827b7abf3ee3ea524e7f4fa812957346/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/com/google/AndroidStudio/827b7abf3ee3ea524e7f4fa812957346/screenshots/image-4_orig.png",
+        "https://dl.flathub.org/media/com/google/AndroidStudio/827b7abf3ee3ea524e7f4fa812957346/screenshots/image-5_orig.png",
+        "https://dl.flathub.org/media/com/google/AndroidStudio/827b7abf3ee3ea524e7f4fa812957346/screenshots/image-6_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-cc-arduino-ide2",
+    "name": "Arduino IDE v2",
+    "summary": "Arduino IDE v2，面向软件开发、调试、代码管理或接口测试。",
+    "description": "Arduino IDE v2 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Open-source electronics prototyping platform。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://www.arduino.cc/",
+    "iconUrl": "https://dl.flathub.org/media/cc/arduino/IDE2/fe4d50b76cbf481416980fe380a8b8fa/icons/128x128/cc.arduino.IDE2.png",
+    "license": "AGPL-3.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "2.3.10",
+        "sourceUrl": "https://flathub.org/apps/cc.arduino.IDE2",
+        "installCommand": "flatpak install flathub cc.arduino.IDE2"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/cc.arduino.IDE2",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Arduino SA",
+      "licenseDetail": "AGPL-3.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/cc/arduino/IDE2/fe4d50b76cbf481416980fe380a8b8fa/screenshots/image-1_1248x979@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-io-podman-desktop-podmandesktop",
+    "name": "Podman Desktop",
+    "summary": "Podman Desktop，面向软件开发、调试、代码管理或接口测试。",
+    "description": "Podman Desktop 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Manage Podman and other container engines from a single UI。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://podman-desktop.io/",
+    "iconUrl": "https://dl.flathub.org/media/io/podman_desktop/PodmanDesktop/69e4e3a7694c7bf0df6889cc391c7a0d/icons/128x128/io.podman_desktop.PodmanDesktop.png",
+    "license": "Apache-2.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.29.3",
+        "sourceUrl": "https://flathub.org/apps/io.podman_desktop.PodmanDesktop",
+        "installCommand": "flatpak install flathub io.podman_desktop.PodmanDesktop"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/io.podman_desktop.PodmanDesktop",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Red Hat, Inc.",
+      "licenseDetail": "Apache-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/io/podman_desktop/PodmanDesktop/69e4e3a7694c7bf0df6889cc391c7a0d/screenshots/image-1_1248x832@1.png",
+        "https://dl.flathub.org/media/io/podman_desktop/PodmanDesktop/69e4e3a7694c7bf0df6889cc391c7a0d/screenshots/image-2_1248x834@1.png",
+        "https://dl.flathub.org/media/io/podman_desktop/PodmanDesktop/69e4e3a7694c7bf0df6889cc391c7a0d/screenshots/image-3_1248x832@1.png",
+        "https://dl.flathub.org/media/io/podman_desktop/PodmanDesktop/69e4e3a7694c7bf0df6889cc391c7a0d/screenshots/image-4_1248x834@1.png",
+        "https://dl.flathub.org/media/io/podman_desktop/PodmanDesktop/69e4e3a7694c7bf0df6889cc391c7a0d/screenshots/image-5_1248x832@1.png",
+        "https://dl.flathub.org/media/io/podman_desktop/PodmanDesktop/69e4e3a7694c7bf0df6889cc391c7a0d/screenshots/image-6_1248x834@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-getpostman-postman",
+    "name": "Postman",
+    "summary": "Postman，面向软件开发、调试、代码管理或接口测试。",
+    "description": "Postman 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Platform for building and using APIs。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://www.postman.com",
+    "iconUrl": "https://dl.flathub.org/media/com/getpostman/Postman/a725465379eb0b12b4083109f982aeaf/icons/128x128/com.getpostman.Postman.png",
+    "license": "LicenseRef-proprietary",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "12.27.2",
+        "sourceUrl": "https://flathub.org/apps/com.getpostman.Postman",
+        "installCommand": "flatpak install flathub com.getpostman.Postman"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.getpostman.Postman",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Postman Inc.",
+      "licenseDetail": "LicenseRef-proprietary",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/getpostman/Postman/a725465379eb0b12b4083109f982aeaf/screenshots/image-1_1248x780@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-io-github-shiftey-desktop",
+    "name": "GitHub Desktop",
+    "summary": "GitHub Desktop，面向软件开发、调试、代码管理或接口测试。",
+    "description": "GitHub Desktop 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Simple collaboration from your desktop。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://github.com/shiftkey/desktop#readme",
+    "iconUrl": "https://dl.flathub.org/media/io/github/shiftey.Desktop/8d98948ef8d3ac80c55f4ef46a38d2d9/icons/128x128/io.github.shiftey.Desktop.png",
+    "license": "MIT",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "3.4.13-linux1",
+        "sourceUrl": "https://flathub.org/apps/io.github.shiftey.Desktop",
+        "installCommand": "flatpak install flathub io.github.shiftey.Desktop"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/io.github.shiftey.Desktop",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "shiftkey",
+      "licenseDetail": "MIT",
+      "screenshots": [
+        "https://dl.flathub.org/media/io/github/shiftey.Desktop/8d98948ef8d3ac80c55f4ef46a38d2d9/screenshots/image-1_1248x898@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-io-dbeaver-dbeavercommunity",
+    "name": "DBeaver Community",
+    "summary": "DBeaver Community，面向软件开发、调试、代码管理或接口测试。",
+    "description": "DBeaver Community 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Free Universal Database Tool。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://dbeaver.io",
+    "iconUrl": "https://dl.flathub.org/media/io/dbeaver/DBeaverCommunity/b50f95a11c14fb03972ca60bfb3475bb/icons/128x128/io.dbeaver.DBeaverCommunity.png",
+    "license": "Apache-2.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "26.1.5",
+        "sourceUrl": "https://flathub.org/apps/io.dbeaver.DBeaverCommunity",
+        "installCommand": "flatpak install flathub io.dbeaver.DBeaverCommunity"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/io.dbeaver.DBeaverCommunity",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "DBeaver Corporation",
+      "licenseDetail": "Apache-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/io/dbeaver/DBeaverCommunity/b50f95a11c14fb03972ca60bfb3475bb/screenshots/image-1_1248x674@1.png",
+        "https://dl.flathub.org/media/io/dbeaver/DBeaverCommunity/b50f95a11c14fb03972ca60bfb3475bb/screenshots/image-2_1248x669@1.png",
+        "https://dl.flathub.org/media/io/dbeaver/DBeaverCommunity/b50f95a11c14fb03972ca60bfb3475bb/screenshots/image-3_1248x668@1.png",
+        "https://dl.flathub.org/media/io/dbeaver/DBeaverCommunity/b50f95a11c14fb03972ca60bfb3475bb/screenshots/image-4_1248x669@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-edu-mit-scratch",
+    "name": "Scratch",
+    "summary": "Scratch，面向软件开发、调试、代码管理或接口测试。",
+    "description": "With Scratch, you can program your own interactive stories, games, and animations — and share your creations with others in the online community. Scratch helps young people learn to think creatively, reason systematically, and work collaboratively — essential skills for life in the 21st century. Scratch is a project of the Lifelong Kindergarten Group at the MIT Media Lab. It is provided free of charge. NOTE: This wrapper is not verified by, affiliated with, or supported by the MIT Media Lab.",
+    "category": "development",
+    "websiteUrl": "https://scratch.mit.edu",
+    "iconUrl": "https://dl.flathub.org/media/icons/128x128/edu.mit.Scratch.png",
+    "license": "BSD-3-Clause",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "3.10.1",
+        "sourceUrl": "https://flathub.org/apps/edu.mit.Scratch",
+        "installCommand": "flatpak install flathub edu.mit.Scratch"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/edu.mit.Scratch",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Lifelong Kindergarten Group at the MIT Media Lab",
+      "licenseDetail": "BSD-3-Clause",
+      "screenshots": [
+        "https://dl.flathub.org/media/edu.mit.Scratch-stable/1248x702/edu.mit.Scratch-3a88f251ba0ac06111135d5bd052af22.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-dev-zed-zed",
+    "name": "Zed",
+    "summary": "Zed，面向软件开发、调试、代码管理或接口测试。",
+    "description": "Zed 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：High-performance code editor。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://zed.dev",
+    "iconUrl": "https://dl.flathub.org/media/dev/zed/Zed/7bf00639513a6881b2a319fde286aba0/icons/128x128/dev.zed.Zed.png",
+    "license": "AGPL-3.0-or-later and Apache-2.0 and GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "v1.19.2",
+        "sourceUrl": "https://flathub.org/apps/dev.zed.Zed",
+        "installCommand": "flatpak install flathub dev.zed.Zed"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/dev.zed.Zed",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Zed Industries, Inc.",
+      "licenseDetail": "AGPL-3.0-or-later and Apache-2.0 and GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/dev/zed/Zed/7bf00639513a6881b2a319fde286aba0/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/dev/zed/Zed/7bf00639513a6881b2a319fde286aba0/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/dev/zed/Zed/7bf00639513a6881b2a319fde286aba0/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/dev/zed/Zed/7bf00639513a6881b2a319fde286aba0/screenshots/image-4_orig.png",
+        "https://dl.flathub.org/media/dev/zed/Zed/7bf00639513a6881b2a319fde286aba0/screenshots/image-5_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-kde-kate",
+    "name": "Kate",
+    "summary": "Kate，面向软件开发、调试、代码管理或接口测试。",
+    "description": "Kate 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Advanced text editor。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://kate-editor.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/kde/kate.desktop/1b02a095b526381010dd92d6c64b1911/icons/128x128/org.kde.kate.desktop.png",
+    "license": "LGPL-2.1+",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "26.04.2",
+        "sourceUrl": "https://flathub.org/apps/org.kde.kate",
+        "installCommand": "flatpak install flathub org.kde.kate"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.kde.kate",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "KDE",
+      "licenseDetail": "LGPL-2.1+",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/kde/kate.desktop/1b02a095b526381010dd92d6c64b1911/screenshots/image-1_1248x926@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-jetbrains-intellij-idea-community",
+    "name": "IntelliJ IDEA Open",
+    "summary": "IntelliJ IDEA Open，面向软件开发、调试、代码管理或接口测试。",
+    "description": "IntelliJ IDEA Open 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Leading Java and Kotlin editor。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://www.jetbrains.com/idea/",
+    "iconUrl": "https://dl.flathub.org/media/com/jetbrains/IntelliJ-IDEA-Community/e07ee33d43eb28d5220f6c361931a3e8/icons/128x128/com.jetbrains.IntelliJ-IDEA-Community.png",
+    "license": "Apache-2.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "2026.2.1",
+        "sourceUrl": "https://flathub.org/apps/com.jetbrains.IntelliJ-IDEA-Community",
+        "installCommand": "flatpak install flathub com.jetbrains.IntelliJ-IDEA-Community"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.jetbrains.IntelliJ-IDEA-Community",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "JetBrains s.r.o.",
+      "licenseDetail": "Apache-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/jetbrains/IntelliJ-IDEA-Community/e07ee33d43eb28d5220f6c361931a3e8/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/com/jetbrains/IntelliJ-IDEA-Community/e07ee33d43eb28d5220f6c361931a3e8/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/com/jetbrains/IntelliJ-IDEA-Community/e07ee33d43eb28d5220f6c361931a3e8/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/com/jetbrains/IntelliJ-IDEA-Community/e07ee33d43eb28d5220f6c361931a3e8/screenshots/image-4_orig.png",
+        "https://dl.flathub.org/media/com/jetbrains/IntelliJ-IDEA-Community/e07ee33d43eb28d5220f6c361931a3e8/screenshots/image-5_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-usebruno-bruno",
+    "name": "Bruno",
+    "summary": "Bruno，面向软件开发、调试、代码管理或接口测试。",
+    "description": "Bruno 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Fast and Git-Friendly API Client。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://www.usebruno.com/",
+    "iconUrl": "https://dl.flathub.org/media/com/usebruno/Bruno/005384051ce4e5abf07d953c0babd642/icons/128x128/com.usebruno.Bruno.png",
+    "license": "LicenseRef-proprietary",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "v4.1.0",
+        "sourceUrl": "https://flathub.org/apps/com.usebruno.Bruno",
+        "installCommand": "flatpak install flathub com.usebruno.Bruno"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.usebruno.Bruno",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Bruno",
+      "licenseDetail": "LicenseRef-proprietary",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/usebruno/Bruno/005384051ce4e5abf07d953c0babd642/screenshots/image-1_1248x793@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-unity-unityhub",
+    "name": "Unity Hub",
+    "summary": "Unity Hub，面向软件开发、调试、代码管理或接口测试。",
+    "description": "Unity Hub 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Manage game engine installations。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://unity3d.com",
+    "iconUrl": "https://dl.flathub.org/media/com/unity/UnityHub/b26bd75134a957ac369b008f831e04cd/icons/128x128/com.unity.UnityHub.png",
+    "license": "LicenseRef-proprietary",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "3.21.1",
+        "sourceUrl": "https://flathub.org/apps/com.unity.UnityHub",
+        "installCommand": "flatpak install flathub com.unity.UnityHub"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.unity.UnityHub",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Unity Technologies",
+      "licenseDetail": "LicenseRef-proprietary",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/unity/UnityHub/b26bd75134a957ac369b008f831e04cd/screenshots/image-1_1248x787@1.png",
+        "https://dl.flathub.org/media/com/unity/UnityHub/b26bd75134a957ac369b008f831e04cd/screenshots/image-2_1248x787@1.png",
+        "https://dl.flathub.org/media/com/unity/UnityHub/b26bd75134a957ac369b008f831e04cd/screenshots/image-3_1248x787@1.png",
+        "https://dl.flathub.org/media/com/unity/UnityHub/b26bd75134a957ac369b008f831e04cd/screenshots/image-4_1248x787@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-godotengine-godot",
+    "name": "Godot Engine",
+    "summary": "Godot Engine，面向软件开发、调试、代码管理或接口测试。",
+    "description": "Godot Engine 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Easily create 2D and 3D games。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://godotengine.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/godotengine/Godot.desktop/7d0473583b3a7a60927f7e289669a20c/icons/128x128/org.godotengine.Godot.desktop.png",
+    "license": "MIT",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "4.7.2",
+        "sourceUrl": "https://flathub.org/apps/org.godotengine.Godot",
+        "installCommand": "flatpak install flathub org.godotengine.Godot"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.godotengine.Godot",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "The Godot Engine Community",
+      "licenseDetail": "MIT",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/godotengine/Godot.desktop/7d0473583b3a7a60927f7e289669a20c/screenshots/image-1_1248x717@1.png",
+        "https://dl.flathub.org/media/org/godotengine/Godot.desktop/7d0473583b3a7a60927f7e289669a20c/screenshots/image-2_1248x702@1.png",
+        "https://dl.flathub.org/media/org/godotengine/Godot.desktop/7d0473583b3a7a60927f7e289669a20c/screenshots/image-3_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-apache-netbeans",
+    "name": "NetBeans",
+    "summary": "NetBeans，面向软件开发、调试、代码管理或接口测试。",
+    "description": "NetBeans 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：NetBeans - Apache Java IDE. Fits the Pieces Together。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://netbeans.apache.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/apache/netbeans.desktop/c8ad73e7eaac4afc8906e1f9049007dc/icons/128x128/org.apache.netbeans.desktop.png",
+    "license": "Apache-2.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "31",
+        "sourceUrl": "https://flathub.org/apps/org.apache.netbeans",
+        "installCommand": "flatpak install flathub org.apache.netbeans"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.apache.netbeans",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Apache Software Foundation",
+      "licenseDetail": "Apache-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/apache/netbeans.desktop/c8ad73e7eaac4afc8906e1f9049007dc/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/apache/netbeans.desktop/c8ad73e7eaac4afc8906e1f9049007dc/screenshots/image-2_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-ai-opencode-opencode",
+    "name": "OpenCode",
+    "summary": "OpenCode，面向软件开发、调试、代码管理或接口测试。",
+    "description": "OpenCode 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Open source AI coding agent。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://opencode.ai",
+    "iconUrl": "https://dl.flathub.org/media/ai/opencode/opencode/a593e8db95f8188e70a87943c69f9897/icons/128x128/ai.opencode.opencode.png",
+    "license": "MIT",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.18.8",
+        "sourceUrl": "https://flathub.org/apps/ai.opencode.opencode",
+        "installCommand": "flatpak install flathub ai.opencode.opencode"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/ai.opencode.opencode",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Anomaly Innovations Inc.",
+      "licenseDetail": "MIT",
+      "screenshots": [
+        "https://dl.flathub.org/media/ai/opencode/opencode/a593e8db95f8188e70a87943c69f9897/screenshots/image-1_1248x1018@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-eclipse-java",
+    "name": "Eclipse IDE for Java Developers",
+    "summary": "Eclipse IDE for Java Developers，面向软件开发、调试、代码管理或接口测试。",
+    "description": "Eclipse IDE for Java Developers 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：The essential tools for any Java developer, including a Java IDE, a Git client, XML Editor, Maven and Gradle integration。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://eclipseide.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/eclipse/Java/8f8df428be390961929e06c99920d786/icons/128x128/org.eclipse.Java.png",
+    "license": "EPL-2.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "4.41",
+        "sourceUrl": "https://flathub.org/apps/org.eclipse.Java",
+        "installCommand": "flatpak install flathub org.eclipse.Java"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.eclipse.Java",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Eclipse Foundation",
+      "licenseDetail": "EPL-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/eclipse/Java/8f8df428be390961929e06c99920d786/screenshots/image-1_1248x702@1.png",
+        "https://dl.flathub.org/media/org/eclipse/Java/8f8df428be390961929e06c99920d786/screenshots/image-2_1248x702@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-turbowarp-turbowarp",
+    "name": "TurboWarp",
+    "summary": "TurboWarp，面向软件开发、调试、代码管理或接口测试。",
+    "description": "TurboWarp 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Make games, animations, and stories。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://desktop.turbowarp.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/turbowarp/TurboWarp/bf1787f24f323822b83ef2d1ad7e8a0d/icons/128x128/org.turbowarp.TurboWarp.png",
+    "license": "GPL-3.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.16.0",
+        "sourceUrl": "https://flathub.org/apps/org.turbowarp.TurboWarp",
+        "installCommand": "flatpak install flathub org.turbowarp.TurboWarp"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.turbowarp.TurboWarp",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Thomas Weber",
+      "licenseDetail": "GPL-3.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/turbowarp/TurboWarp/bf1787f24f323822b83ef2d1ad7e8a0d/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/turbowarp/TurboWarp/bf1787f24f323822b83ef2d1ad7e8a0d/screenshots/image-2_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-github-jeromerobert-pdfarranger",
+    "name": "PDF Arranger",
+    "summary": "PDF Arranger，用于文档、任务、笔记、财务或日常办公。",
+    "description": "PDF Arranger 用于文档、任务、笔记、财务或日常办公。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Merge, shuffle, and crop PDFs。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "office",
+    "websiteUrl": "https://github.com/pdfarranger/pdfarranger",
+    "iconUrl": "https://dl.flathub.org/media/com/github/jeromerobert.pdfarranger/e4ca6b0caccb8aa65fb40f5c22a3752c/icons/128x128/com.github.jeromerobert.pdfarranger.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.14.0",
+        "sourceUrl": "https://flathub.org/apps/com.github.jeromerobert.pdfarranger",
+        "installCommand": "flatpak install flathub com.github.jeromerobert.pdfarranger"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.github.jeromerobert.pdfarranger",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "The PDF Arranger team",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/github/jeromerobert.pdfarranger/e4ca6b0caccb8aa65fb40f5c22a3752c/screenshots/image-1_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-sublimehq-sublimetext",
+    "name": "Sublime Text",
+    "summary": "Sublime Text，面向软件开发、调试、代码管理或接口测试。",
+    "description": "Sublime Text 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Text Editing, Done Right。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://www.sublimetext.com/",
+    "iconUrl": "https://dl.flathub.org/media/com/sublimehq/SublimeText/036b88a4f331c0ecf673f7c340907388/icons/128x128/com.sublimehq.SublimeText.png",
+    "license": "LicenseRef-proprietary=https://www.sublimetext.com/eula",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "4200",
+        "sourceUrl": "https://flathub.org/apps/com.sublimehq.SublimeText",
+        "installCommand": "flatpak install flathub com.sublimehq.SublimeText"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.sublimehq.SublimeText",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Sublime HQ Pty Ltd",
+      "licenseDetail": "LicenseRef-proprietary=https://www.sublimetext.com/eula",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/sublimehq/SublimeText/036b88a4f331c0ecf673f7c340907388/screenshots/image-1_1248x875@1.png",
+        "https://dl.flathub.org/media/com/sublimehq/SublimeText/036b88a4f331c0ecf673f7c340907388/screenshots/image-2_1248x875@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-jetbrains-pycharm-professional",
+    "name": "PyCharm-Professional",
+    "summary": "PyCharm-Professional，面向软件开发、调试、代码管理或接口测试。",
+    "description": "PyCharm-Professional 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：The most intelligent Python IDE。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "http://www.jetbrains.com/pycharm/",
+    "iconUrl": "https://dl.flathub.org/media/com/jetbrains/PyCharm-Professional/1200ae6ebb6538bd0520654168d06066/icons/128x128/com.jetbrains.PyCharm-Professional.png",
+    "license": "LicenseRef-proprietary",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "2026.1.2",
+        "sourceUrl": "https://flathub.org/apps/com.jetbrains.PyCharm-Professional",
+        "installCommand": "flatpak install flathub com.jetbrains.PyCharm-Professional"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.jetbrains.PyCharm-Professional",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "JetBrains s.r.o.",
+      "licenseDetail": "LicenseRef-proprietary",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/jetbrains/PyCharm-Professional/1200ae6ebb6538bd0520654168d06066/screenshots/image-1_1248x847@1.png",
+        "https://dl.flathub.org/media/com/jetbrains/PyCharm-Professional/1200ae6ebb6538bd0520654168d06066/screenshots/image-2_1248x830@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-github-xournalpp-xournalpp",
+    "name": "Xournal++",
+    "summary": "Xournal++，用于文档、任务、笔记、财务或日常办公。",
+    "description": "Xournal++ 用于文档、任务、笔记、财务或日常办公。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Take handwritten notes。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "office",
+    "websiteUrl": "https://xournalpp.github.io/",
+    "iconUrl": "https://dl.flathub.org/media/com/github/xournalpp.xournalpp/463600d2fc4254002128da858c06d626/icons/128x128/com.github.xournalpp.xournalpp.png",
+    "license": "GPL-2.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.3.7",
+        "sourceUrl": "https://flathub.org/apps/com.github.xournalpp.xournalpp",
+        "installCommand": "flatpak install flathub com.github.xournalpp.xournalpp"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.github.xournalpp.xournalpp",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Xournalpp Developers",
+      "licenseDetail": "GPL-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/github/xournalpp.xournalpp/463600d2fc4254002128da858c06d626/screenshots/image-1_1248x657@1.png",
+        "https://dl.flathub.org/media/com/github/xournalpp.xournalpp/463600d2fc4254002128da858c06d626/screenshots/image-2_1248x657@1.png",
+        "https://dl.flathub.org/media/com/github/xournalpp.xournalpp/463600d2fc4254002128da858c06d626/screenshots/image-3_1248x657@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-logseq-logseq",
+    "name": "Logseq",
+    "summary": "Logseq，用于文档、任务、笔记、财务或日常办公。",
+    "description": "Logseq 用于文档、任务、笔记、财务或日常办公。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Connect your notes and knowledge。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "office",
+    "websiteUrl": "https://logseq.com",
+    "iconUrl": "https://dl.flathub.org/media/com/logseq/Logseq/e9fd7754757f106ceb422f684122ed63/icons/128x128/com.logseq.Logseq.png",
+    "license": "AGPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "0.10.15",
+        "sourceUrl": "https://flathub.org/apps/com.logseq.Logseq",
+        "installCommand": "flatpak install flathub com.logseq.Logseq"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.logseq.Logseq",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Logseq, Inc.",
+      "licenseDetail": "AGPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/logseq/Logseq/e9fd7754757f106ceb422f684122ed63/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/com/logseq/Logseq/e9fd7754757f106ceb422f684122ed63/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/com/logseq/Logseq/e9fd7754757f106ceb422f684122ed63/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/com/logseq/Logseq/e9fd7754757f106ceb422f684122ed63/screenshots/image-4_orig.png",
+        "https://dl.flathub.org/media/com/logseq/Logseq/e9fd7754757f106ceb422f684122ed63/screenshots/image-5_orig.png",
+        "https://dl.flathub.org/media/com/logseq/Logseq/e9fd7754757f106ceb422f684122ed63/screenshots/image-6_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-github-johnfactotum-foliate",
+    "name": "Foliate",
+    "summary": "Foliate，用于文档、任务、笔记、财务或日常办公。",
+    "description": "Foliate 用于文档、任务、笔记、财务或日常办公。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Read e-books in style。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "office",
+    "websiteUrl": "https://johnfactotum.github.io/foliate/",
+    "iconUrl": "https://dl.flathub.org/media/com/github/johnfactotum.Foliate/50c58d8da7fe3fa08d1fbf5174369d7d/icons/128x128/com.github.johnfactotum.Foliate.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "3.3.0",
+        "sourceUrl": "https://flathub.org/apps/com.github.johnfactotum.Foliate",
+        "installCommand": "flatpak install flathub com.github.johnfactotum.Foliate"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.github.johnfactotum.Foliate",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "John Factotum",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/github/johnfactotum.Foliate/50c58d8da7fe3fa08d1fbf5174369d7d/screenshots/image-1_1248x794@1.png",
+        "https://dl.flathub.org/media/com/github/johnfactotum.Foliate/50c58d8da7fe3fa08d1fbf5174369d7d/screenshots/image-2_1248x794@1.png",
+        "https://dl.flathub.org/media/com/github/johnfactotum.Foliate/50c58d8da7fe3fa08d1fbf5174369d7d/screenshots/image-3_1248x794@1.png",
+        "https://dl.flathub.org/media/com/github/johnfactotum.Foliate/50c58d8da7fe3fa08d1fbf5174369d7d/screenshots/image-4_1248x794@1.png",
+        "https://dl.flathub.org/media/com/github/johnfactotum.Foliate/50c58d8da7fe3fa08d1fbf5174369d7d/screenshots/image-5_1248x794@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-me-iepure-devtoolbox",
+    "name": "Dev Toolbox",
+    "summary": "Dev Toolbox，面向软件开发、调试、代码管理或接口测试。",
+    "description": "Dev Toolbox 面向软件开发、调试、代码管理或接口测试。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Dev tools at your fingertips。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "development",
+    "websiteUrl": "https://github.com/aleiepure/devtoolbox",
+    "iconUrl": "https://dl.flathub.org/media/me/iepure/devtoolbox/640a058cc8ec23f49c5b63ac55b669d0/icons/128x128/me.iepure.devtoolbox.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.3.1",
+        "sourceUrl": "https://flathub.org/apps/me.iepure.devtoolbox",
+        "installCommand": "flatpak install flathub me.iepure.devtoolbox"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/me.iepure.devtoolbox",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Alessandro Iepure",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/me/iepure/devtoolbox/640a058cc8ec23f49c5b63ac55b669d0/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/me/iepure/devtoolbox/640a058cc8ec23f49c5b63ac55b669d0/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/me/iepure/devtoolbox/640a058cc8ec23f49c5b63ac55b669d0/screenshots/image-3_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-gnome-calendar",
+    "name": "Calendar",
+    "summary": "Calendar，用于文档、任务、笔记、财务或日常办公。",
+    "description": "Calendar 用于文档、任务、笔记、财务或日常办公。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Manage your schedule。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "office",
+    "websiteUrl": "https://apps.gnome.org/Calendar/",
+    "iconUrl": "https://dl.flathub.org/media/org/gnome/Calendar/9728ecf53ebf3b52f387fd4403694abc/icons/128x128/org.gnome.Calendar.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "50.0",
+        "sourceUrl": "https://flathub.org/apps/org.gnome.Calendar",
+        "installCommand": "flatpak install flathub org.gnome.Calendar"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.gnome.Calendar",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "The GNOME Project",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/gnome/Calendar/9728ecf53ebf3b52f387fd4403694abc/screenshots/image-1_1248x811@1.png",
+        "https://dl.flathub.org/media/org/gnome/Calendar/9728ecf53ebf3b52f387fd4403694abc/screenshots/image-2_1248x811@1.png",
+        "https://dl.flathub.org/media/org/gnome/Calendar/9728ecf53ebf3b52f387fd4403694abc/screenshots/image-3_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-adobe-reader",
+    "name": "Adobe Reader",
+    "summary": "Adobe Reader，用于文档、任务、笔记、财务或日常办公。",
+    "description": "Adobe Reader 用于文档、任务、笔记、财务或日常办公。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：PDF viewer。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "office",
+    "websiteUrl": "http://www.adobe.com/products/reader.html",
+    "iconUrl": "https://dl.flathub.org/media/com/adobe/Reader/e21f4e705d8c01276e914574724f2edc/icons/128x128/com.adobe.Reader.png",
+    "license": "Multiple licenses; see AppStream metadata",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "9.5.5",
+        "sourceUrl": "https://flathub.org/apps/com.adobe.Reader",
+        "installCommand": "flatpak install flathub com.adobe.Reader"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.adobe.Reader",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Adobe Inc.",
+      "licenseDetail": "Multiple licenses; see AppStream metadata",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/adobe/Reader/e21f4e705d8c01276e914574724f2edc/screenshots/image-1_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-collaboraoffice-office",
+    "name": "Collabora Office",
+    "summary": "Collabora Office，用于文档、任务、笔记、财务或日常办公。",
+    "description": "Collabora Office 用于文档、任务、笔记、财务或日常办公。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：The Collabora Office productivity suite。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "office",
+    "websiteUrl": "https://collaboraoffice.com",
+    "iconUrl": "https://dl.flathub.org/media/com/collaboraoffice/Office/8aa4334a950248d5e95246b1895f7ea0/icons/128x128/com.collaboraoffice.Office.png",
+    "license": "MPL-2.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "26.04.2.4-2",
+        "sourceUrl": "https://flathub.org/apps/com.collaboraoffice.Office",
+        "installCommand": "flatpak install flathub com.collaboraoffice.Office"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.collaboraoffice.Office",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Collabora Productivity Limited",
+      "licenseDetail": "MPL-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/collaboraoffice/Office/8aa4334a950248d5e95246b1895f7ea0/screenshots/image-1_1248x702@1.png",
+        "https://dl.flathub.org/media/com/collaboraoffice/Office/8aa4334a950248d5e95246b1895f7ea0/screenshots/image-2_1248x756@1.png",
+        "https://dl.flathub.org/media/com/collaboraoffice/Office/8aa4334a950248d5e95246b1895f7ea0/screenshots/image-3_1248x702@1.png",
+        "https://dl.flathub.org/media/com/collaboraoffice/Office/8aa4334a950248d5e95246b1895f7ea0/screenshots/image-4_1248x702@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-net-code-industry-masterpdfeditor",
+    "name": "Master PDF Editor",
+    "summary": "Master PDF Editor，用于文档、任务、笔记、财务或日常办公。",
+    "description": "Master PDF Editor 用于文档、任务、笔记、财务或日常办公。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Master PDF Editor is a full solution for work with PDF documents。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "office",
+    "websiteUrl": "https://code-industry.net/masterpdfeditor/",
+    "iconUrl": "https://dl.flathub.org/media/net/code_industry/MasterPDFEditor/616f16bb843d3809a20e0a2cb1cb62e7/icons/128x128/net.code_industry.MasterPDFEditor.png",
+    "license": "LicenseRef-proprietary",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "5.9.99",
+        "sourceUrl": "https://flathub.org/apps/net.code_industry.MasterPDFEditor",
+        "installCommand": "flatpak install flathub net.code_industry.MasterPDFEditor"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/net.code_industry.MasterPDFEditor",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Code Industry",
+      "licenseDetail": "LicenseRef-proprietary",
+      "screenshots": [
+        "https://dl.flathub.org/media/net/code_industry/MasterPDFEditor/616f16bb843d3809a20e0a2cb1cb62e7/screenshots/image-1_1248x709@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-gnome-papers",
+    "name": "Document Viewer",
+    "summary": "Document Viewer，用于文档、任务、笔记、财务或日常办公。",
+    "description": "Document Viewer 用于文档、任务、笔记、财务或日常办公。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Read documents。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "office",
+    "websiteUrl": "https://apps.gnome.org/Papers",
+    "iconUrl": "https://dl.flathub.org/media/org/gnome/Papers/3e10b3b348cfe27c9d38a09aedc5db0f/icons/128x128/org.gnome.Papers.png",
+    "license": "GPL-2.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "50.2",
+        "sourceUrl": "https://flathub.org/apps/org.gnome.Papers",
+        "installCommand": "flatpak install flathub org.gnome.Papers"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.gnome.Papers",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "The GNOME Project",
+      "licenseDetail": "GPL-2.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/gnome/Papers/3e10b3b348cfe27c9d38a09aedc5db0f/screenshots/image-1_1248x850@1.png",
+        "https://dl.flathub.org/media/org/gnome/Papers/3e10b3b348cfe27c9d38a09aedc5db0f/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/org/gnome/Papers/3e10b3b348cfe27c9d38a09aedc5db0f/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/org/gnome/Papers/3e10b3b348cfe27c9d38a09aedc5db0f/screenshots/image-4_1248x810@1.png",
+        "https://dl.flathub.org/media/org/gnome/Papers/3e10b3b348cfe27c9d38a09aedc5db0f/screenshots/image-5_1248x810@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-zotero-zotero",
+    "name": "Zotero",
+    "summary": "Zotero，用于文档、任务、笔记、财务或日常办公。",
+    "description": "Zotero 用于文档、任务、笔记、财务或日常办公。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Collect, organize and cite research。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "office",
+    "websiteUrl": "https://www.zotero.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/zotero/Zotero/e1fdcc961ff53d9722d36f5ca380924d/icons/128x128/org.zotero.Zotero.png",
+    "license": "AGPL-3.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "10.0.2",
+        "sourceUrl": "https://flathub.org/apps/org.zotero.Zotero",
+        "installCommand": "flatpak install flathub org.zotero.Zotero"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.zotero.Zotero",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Corporation for Digital Scholarship",
+      "licenseDetail": "AGPL-3.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/zotero/Zotero/e1fdcc961ff53d9722d36f5ca380924d/screenshots/image-1_1248x795@1.png",
+        "https://dl.flathub.org/media/org/zotero/Zotero/e1fdcc961ff53d9722d36f5ca380924d/screenshots/image-2_1248x795@1.png",
+        "https://dl.flathub.org/media/org/zotero/Zotero/e1fdcc961ff53d9722d36f5ca380924d/screenshots/image-3_1248x795@1.png",
+        "https://dl.flathub.org/media/org/zotero/Zotero/e1fdcc961ff53d9722d36f5ca380924d/screenshots/image-4_1248x795@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-vinegarhq-sober",
+    "name": "Sober",
+    "summary": "Sober，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Sober 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Play, chat & explore on Roblox。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://sober.vinegarhq.org",
+    "iconUrl": "https://dl.flathub.org/media/org/vinegarhq/Sober/53a35f34cedfbd06c961a0f84bfb076f/icons/128x128/org.vinegarhq.Sober.png",
+    "license": "LicenseRef-proprietary=https://sober.vinegarhq.org/notice.txt",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.7.1",
+        "sourceUrl": "https://flathub.org/apps/org.vinegarhq.Sober",
+        "installCommand": "flatpak install flathub org.vinegarhq.Sober"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.vinegarhq.Sober",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "VinegarHQ & Sober contributors",
+      "licenseDetail": "LicenseRef-proprietary=https://sober.vinegarhq.org/notice.txt",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/vinegarhq/Sober/53a35f34cedfbd06c961a0f84bfb076f/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/vinegarhq/Sober/53a35f34cedfbd06c961a0f84bfb076f/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/org/vinegarhq/Sober/53a35f34cedfbd06c961a0f84bfb076f/screenshots/image-3_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-heroicgameslauncher-hgl",
+    "name": "Heroic",
+    "summary": "Heroic，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Heroic 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Play Epic, GOG and Amazon Games。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://heroicgameslauncher.com",
+    "iconUrl": "https://dl.flathub.org/media/com/heroicgameslauncher/hgl/7c9401fb986461cf52a549d0514c83b9/icons/128x128/com.heroicgameslauncher.hgl.png",
+    "license": "GPL-3.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "v2.22.1",
+        "sourceUrl": "https://flathub.org/apps/com.heroicgameslauncher.hgl",
+        "installCommand": "flatpak install flathub com.heroicgameslauncher.hgl"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.heroicgameslauncher.hgl",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Heroic Games Launcher",
+      "licenseDetail": "GPL-3.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/heroicgameslauncher/hgl/7c9401fb986461cf52a549d0514c83b9/screenshots/image-1_1248x873@1.png",
+        "https://dl.flathub.org/media/com/heroicgameslauncher/hgl/7c9401fb986461cf52a549d0514c83b9/screenshots/image-2_1248x873@1.png",
+        "https://dl.flathub.org/media/com/heroicgameslauncher/hgl/7c9401fb986461cf52a549d0514c83b9/screenshots/image-3_1248x873@1.png",
+        "https://dl.flathub.org/media/com/heroicgameslauncher/hgl/7c9401fb986461cf52a549d0514c83b9/screenshots/image-4_1248x873@1.png",
+        "https://dl.flathub.org/media/com/heroicgameslauncher/hgl/7c9401fb986461cf52a549d0514c83b9/screenshots/image-5_1248x873@1.png",
+        "https://dl.flathub.org/media/com/heroicgameslauncher/hgl/7c9401fb986461cf52a549d0514c83b9/screenshots/image-6_1248x873@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-net-davidotek-pupgui2",
+    "name": "ProtonUp-Qt",
+    "summary": "ProtonUp-Qt，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "ProtonUp-Qt 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Install Wine- and Proton-based compatibility tools。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://davidotek.github.io/protonup-qt",
+    "iconUrl": "https://dl.flathub.org/media/net/davidotek/pupgui2/0b76438e92ef510678852b8b540ecc67/icons/128x128/net.davidotek.pupgui2.png",
+    "license": "GPL-3.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "2.15.1",
+        "sourceUrl": "https://flathub.org/apps/net.davidotek.pupgui2",
+        "installCommand": "flatpak install flathub net.davidotek.pupgui2"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/net.davidotek.pupgui2",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "DavidoTek",
+      "licenseDetail": "GPL-3.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/net/davidotek/pupgui2/0b76438e92ef510678852b8b540ecc67/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/net/davidotek/pupgui2/0b76438e92ef510678852b8b540ecc67/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/net/davidotek/pupgui2/0b76438e92ef510678852b8b540ecc67/screenshots/image-3_1248x702@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-prismlauncher-prismlauncher",
+    "name": "Prism Launcher",
+    "summary": "Prism Launcher，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Prism Launcher 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Custom Minecraft Launcher to easily manage multiple Minecraft installations at once。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://prismlauncher.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/prismlauncher/PrismLauncher/eee17233b6a13761758f1159edee869a/icons/128x128/org.prismlauncher.PrismLauncher.png",
+    "license": "GPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "11.1.0",
+        "sourceUrl": "https://flathub.org/apps/org.prismlauncher.PrismLauncher",
+        "installCommand": "flatpak install flathub org.prismlauncher.PrismLauncher"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.prismlauncher.PrismLauncher",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Prism Launcher Contributors",
+      "licenseDetail": "GPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/prismlauncher/PrismLauncher/eee17233b6a13761758f1159edee869a/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/prismlauncher/PrismLauncher/eee17233b6a13761758f1159edee869a/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/org/prismlauncher/PrismLauncher/eee17233b6a13761758f1159edee869a/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/org/prismlauncher/PrismLauncher/eee17233b6a13761758f1159edee869a/screenshots/image-4_orig.png",
+        "https://dl.flathub.org/media/org/prismlauncher/PrismLauncher/eee17233b6a13761758f1159edee869a/screenshots/image-5_orig.png",
+        "https://dl.flathub.org/media/org/prismlauncher/PrismLauncher/eee17233b6a13761758f1159edee869a/screenshots/image-6_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-ppsspp-ppsspp",
+    "name": "PPSSPP",
+    "summary": "PPSSPP，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "PPSSPP 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：A PlayStation Portable emulator。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://www.ppsspp.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/ppsspp/PPSSPP/38b2798efcaad131e5a694a9edbccf53/icons/128x128/org.ppsspp.PPSSPP.png",
+    "license": "GPL-2.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.20.4",
+        "sourceUrl": "https://flathub.org/apps/org.ppsspp.PPSSPP",
+        "installCommand": "flatpak install flathub org.ppsspp.PPSSPP"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.ppsspp.PPSSPP",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Henrik Rydgård",
+      "licenseDetail": "GPL-2.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/ppsspp/PPSSPP/38b2798efcaad131e5a694a9edbccf53/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/ppsspp/PPSSPP/38b2798efcaad131e5a694a9edbccf53/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/org/ppsspp/PPSSPP/38b2798efcaad131e5a694a9edbccf53/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/org/ppsspp/PPSSPP/38b2798efcaad131e5a694a9edbccf53/screenshots/image-4_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-dolphinemu-dolphin-emu",
+    "name": "Dolphin Emulator",
+    "summary": "Dolphin Emulator，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Dolphin Emulator 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：GameCube / Wii / Triforce Emulator。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://dolphin-emu.org",
+    "iconUrl": "https://dl.flathub.org/media/org/dolphinemu/dolphin-emu/04b084eb314d529332a126349ab1791c/icons/128x128/org.DolphinEmu.dolphin-emu.png",
+    "license": "GPL-2.0+",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "2606a",
+        "sourceUrl": "https://flathub.org/apps/org.DolphinEmu.dolphin-emu",
+        "installCommand": "flatpak install flathub org.DolphinEmu.dolphin-emu"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.DolphinEmu.dolphin-emu",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Dolphin Emulator Project",
+      "licenseDetail": "GPL-2.0+",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/dolphinemu/dolphin-emu/04b084eb314d529332a126349ab1791c/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/dolphinemu/dolphin-emu/04b084eb314d529332a126349ab1791c/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/org/dolphinemu/dolphin-emu/04b084eb314d529332a126349ab1791c/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/org/dolphinemu/dolphin-emu/04b084eb314d529332a126349ab1791c/screenshots/image-4_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-net-kuribo64-melonds",
+    "name": "melonDS",
+    "summary": "melonDS，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "melonDS 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Nintendo DS and DSi emulator。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://melonds.kuribo64.net/",
+    "iconUrl": "https://dl.flathub.org/media/net/kuribo64/melonDS/81b115ecef228fbc787c03d4808282f4/icons/128x128/net.kuribo64.melonDS.png",
+    "license": "GPL-3.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.1",
+        "sourceUrl": "https://flathub.org/apps/net.kuribo64.melonDS",
+        "installCommand": "flatpak install flathub net.kuribo64.melonDS"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/net.kuribo64.melonDS",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Arisotura",
+      "licenseDetail": "GPL-3.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/net/kuribo64/melonDS/81b115ecef228fbc787c03d4808282f4/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/net/kuribo64/melonDS/81b115ecef228fbc787c03d4808282f4/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/net/kuribo64/melonDS/81b115ecef228fbc787c03d4808282f4/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/net/kuribo64/melonDS/81b115ecef228fbc787c03d4808282f4/screenshots/image-4_1248x681@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-vysp3r-protonplus",
+    "name": "ProtonPlus",
+    "summary": "ProtonPlus，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "ProtonPlus 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Manage Proton, Wine, DXVK, and VKD3D tools for Linux game launchers。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://protonplus.vysp3r.com/",
+    "iconUrl": "https://dl.flathub.org/media/com/vysp3r/ProtonPlus/ca2297c15a0c91b83606daeb022520f3/icons/128x128/com.vysp3r.ProtonPlus.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "0.6.7",
+        "sourceUrl": "https://flathub.org/apps/com.vysp3r.ProtonPlus",
+        "installCommand": "flatpak install flathub com.vysp3r.ProtonPlus"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.vysp3r.ProtonPlus",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Vysp3r",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/vysp3r/ProtonPlus/ca2297c15a0c91b83606daeb022520f3/screenshots/image-1_1248x862@1.png",
+        "https://dl.flathub.org/media/com/vysp3r/ProtonPlus/ca2297c15a0c91b83606daeb022520f3/screenshots/image-2_1248x862@1.png",
+        "https://dl.flathub.org/media/com/vysp3r/ProtonPlus/ca2297c15a0c91b83606daeb022520f3/screenshots/image-3_1248x862@1.png",
+        "https://dl.flathub.org/media/com/vysp3r/ProtonPlus/ca2297c15a0c91b83606daeb022520f3/screenshots/image-4_1248x862@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-libretro-retroarch",
+    "name": "RetroArch",
+    "summary": "RetroArch，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "RetroArch 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Frontend for emulators, game engines and media players。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://www.retroarch.com",
+    "iconUrl": "https://dl.flathub.org/media/org/libretro/RetroArch/0f9e059f4695b7116bab0d3d1cae1936/icons/128x128/org.libretro.RetroArch.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.22.2",
+        "sourceUrl": "https://flathub.org/apps/org.libretro.RetroArch",
+        "installCommand": "flatpak install flathub org.libretro.RetroArch"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.libretro.RetroArch",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "libretro",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/libretro/RetroArch/0f9e059f4695b7116bab0d3d1cae1936/screenshots/image-1_1248x686@1.png",
+        "https://dl.flathub.org/media/org/libretro/RetroArch/0f9e059f4695b7116bab0d3d1cae1936/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/org/libretro/RetroArch/0f9e059f4695b7116bab0d3d1cae1936/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/org/libretro/RetroArch/0f9e059f4695b7116bab0d3d1cae1936/screenshots/image-4_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-app-xemu-xemu",
+    "name": "xemu",
+    "summary": "xemu，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "xemu 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Original Xbox Emulator。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://xemu.app",
+    "iconUrl": "https://dl.flathub.org/media/app/xemu/xemu/6f30e1c4e52473b1418f6e5174e7a82b/icons/128x128/app.xemu.xemu.png",
+    "license": "GPL-2.0-only",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "0.8.136",
+        "sourceUrl": "https://flathub.org/apps/app.xemu.xemu",
+        "installCommand": "flatpak install flathub app.xemu.xemu"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/app.xemu.xemu",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "xemu project",
+      "licenseDetail": "GPL-2.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/app/xemu/xemu/6f30e1c4e52473b1418f6e5174e7a82b/screenshots/image-1_1248x936@1.png",
+        "https://dl.flathub.org/media/app/xemu/xemu/6f30e1c4e52473b1418f6e5174e7a82b/screenshots/image-2_1248x936@1.png",
+        "https://dl.flathub.org/media/app/xemu/xemu/6f30e1c4e52473b1418f6e5174e7a82b/screenshots/image-3_1248x936@1.png",
+        "https://dl.flathub.org/media/app/xemu/xemu/6f30e1c4e52473b1418f6e5174e7a82b/screenshots/image-4_1248x936@1.png",
+        "https://dl.flathub.org/media/app/xemu/xemu/6f30e1c4e52473b1418f6e5174e7a82b/screenshots/image-5_1248x936@1.png",
+        "https://dl.flathub.org/media/app/xemu/xemu/6f30e1c4e52473b1418f6e5174e7a82b/screenshots/image-6_1248x936@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-scummvm-scummvm",
+    "name": "ScummVM",
+    "summary": "ScummVM，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "ScummVM 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Interpreter for numerous adventure games and role-playing games。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://www.scummvm.org",
+    "iconUrl": "https://dl.flathub.org/media/org/scummvm/ScummVM/01f8ee11f45f2b7c8348c99c598fca36/icons/128x128/org.scummvm.ScummVM.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "2026.3.0",
+        "sourceUrl": "https://flathub.org/apps/org.scummvm.ScummVM",
+        "installCommand": "flatpak install flathub org.scummvm.ScummVM"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.scummvm.ScummVM",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "The ScummVM Team",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/scummvm/ScummVM/01f8ee11f45f2b7c8348c99c598fca36/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/scummvm/ScummVM/01f8ee11f45f2b7c8348c99c598fca36/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/org/scummvm/ScummVM/01f8ee11f45f2b7c8348c99c598fca36/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/org/scummvm/ScummVM/01f8ee11f45f2b7c8348c99c598fca36/screenshots/image-4_orig.png",
+        "https://dl.flathub.org/media/org/scummvm/ScummVM/01f8ee11f45f2b7c8348c99c598fca36/screenshots/image-5_1248x790@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-io-mrarm-mcpelauncher",
+    "name": "Minecraft Bedrock Launcher",
+    "summary": "Minecraft Bedrock Launcher，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Minecraft Bedrock Launcher 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Download and play Minecraft Bedrock Edition on GNU/Linux。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://minecraft-linux.github.io",
+    "iconUrl": "https://dl.flathub.org/media/io/mrarm/mcpelauncher/d6c4ae6fbc1a3b87dc6b89a80f29b0c0/icons/128x128/io.mrarm.mcpelauncher.png",
+    "license": "GPL-3.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "v1.7.6",
+        "sourceUrl": "https://flathub.org/apps/io.mrarm.mcpelauncher",
+        "installCommand": "flatpak install flathub io.mrarm.mcpelauncher"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/io.mrarm.mcpelauncher",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "minecraft-linux",
+      "licenseDetail": "GPL-3.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/io/mrarm/mcpelauncher/d6c4ae6fbc1a3b87dc6b89a80f29b0c0/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/io/mrarm/mcpelauncher/d6c4ae6fbc1a3b87dc6b89a80f29b0c0/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/io/mrarm/mcpelauncher/d6c4ae6fbc1a3b87dc6b89a80f29b0c0/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/io/mrarm/mcpelauncher/d6c4ae6fbc1a3b87dc6b89a80f29b0c0/screenshots/image-4_orig.png",
+        "https://dl.flathub.org/media/io/mrarm/mcpelauncher/d6c4ae6fbc1a3b87dc6b89a80f29b0c0/screenshots/image-5_orig.png",
+        "https://dl.flathub.org/media/io/mrarm/mcpelauncher/d6c4ae6fbc1a3b87dc6b89a80f29b0c0/screenshots/image-6_1248x702@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-supermodel3-supermodel",
+    "name": "Supermodel",
+    "summary": "Supermodel，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Supermodel 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：A Sega Model 3 Arcade Emulator。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://www.supermodel3.com",
+    "iconUrl": "https://dl.flathub.org/media/com/supermodel3/Supermodel/7fef40ec8b005a6a3bb87df350b5a68e/icons/128x128/com.supermodel3.Supermodel.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "0.3a-20260528-git-77d28ee",
+        "sourceUrl": "https://flathub.org/apps/com.supermodel3.Supermodel",
+        "installCommand": "flatpak install flathub com.supermodel3.Supermodel"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.supermodel3.Supermodel",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "The Supermodel Team",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/supermodel3/Supermodel/7fef40ec8b005a6a3bb87df350b5a68e/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/com/supermodel3/Supermodel/7fef40ec8b005a6a3bb87df350b5a68e/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/com/supermodel3/Supermodel/7fef40ec8b005a6a3bb87df350b5a68e/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/com/supermodel3/Supermodel/7fef40ec8b005a6a3bb87df350b5a68e/screenshots/image-4_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-net-pcsx2-pcsx2",
+    "name": "PCSX2",
+    "summary": "PCSX2，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "PCSX2 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：PlayStation 2 emulator。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://pcsx2.net/",
+    "iconUrl": "https://dl.flathub.org/media/net/pcsx2/PCSX2/374d48f39b8b90c9f400fdfe2d0b0595/icons/128x128/net.pcsx2.PCSX2.png",
+    "license": "GPL-3.0+",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "v2.8.2",
+        "sourceUrl": "https://flathub.org/apps/net.pcsx2.PCSX2",
+        "installCommand": "flatpak install flathub net.pcsx2.PCSX2"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/net.pcsx2.PCSX2",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "PCSX2 Team",
+      "licenseDetail": "GPL-3.0+",
+      "screenshots": [
+        "https://dl.flathub.org/media/net/pcsx2/PCSX2/374d48f39b8b90c9f400fdfe2d0b0595/screenshots/image-1_1248x953@1.png",
+        "https://dl.flathub.org/media/net/pcsx2/PCSX2/374d48f39b8b90c9f400fdfe2d0b0595/screenshots/image-2_1248x953@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-moonlight-stream-moonlight",
+    "name": "Moonlight",
+    "summary": "Moonlight，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Moonlight 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Stream games and other applications from another PC running Sunshine or GeForce Experience。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://moonlight-stream.org",
+    "iconUrl": "https://dl.flathub.org/media/com/moonlight_stream/Moonlight/f8be001ec73b9d6ffd16ff8382a82de3/icons/128x128/com.moonlight_stream.Moonlight.png",
+    "license": "GPL-3.0+",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "6.1.0",
+        "sourceUrl": "https://flathub.org/apps/com.moonlight_stream.Moonlight",
+        "installCommand": "flatpak install flathub com.moonlight_stream.Moonlight"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.moonlight_stream.Moonlight",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Moonlight Game Streaming Team",
+      "licenseDetail": "GPL-3.0+",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/moonlight_stream/Moonlight/f8be001ec73b9d6ffd16ff8382a82de3/screenshots/image-1_1248x702@1.png",
+        "https://dl.flathub.org/media/com/moonlight_stream/Moonlight/f8be001ec73b9d6ffd16ff8382a82de3/screenshots/image-2_1248x702@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-io-github-shiiion-primehack",
+    "name": "PrimeHack",
+    "summary": "PrimeHack，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "PrimeHack 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Dolphin Emu fork for various Metroid Prime mods。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://github.com/shiiion/dolphin",
+    "iconUrl": "https://dl.flathub.org/media/io/github/shiiion.primehack/228ebb798795e052dab61f4e1db8c469/icons/128x128/io.github.shiiion.primehack.png",
+    "license": "GPL-2.0+",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.0.9",
+        "sourceUrl": "https://flathub.org/apps/io.github.shiiion.primehack",
+        "installCommand": "flatpak install flathub io.github.shiiion.primehack"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/io.github.shiiion.primehack",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Shiiion, SirMangler",
+      "licenseDetail": "GPL-2.0+",
+      "screenshots": [
+        "https://dl.flathub.org/media/io/github/shiiion.primehack/228ebb798795e052dab61f4e1db8c469/screenshots/image-1_1248x702@1.png",
+        "https://dl.flathub.org/media/io/github/shiiion.primehack/228ebb798795e052dab61f4e1db8c469/screenshots/image-2_1248x884@1.png",
+        "https://dl.flathub.org/media/io/github/shiiion.primehack/228ebb798795e052dab61f4e1db8c469/screenshots/image-3_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-mojang-minecraft",
+    "name": "Minecraft Launcher",
+    "summary": "Minecraft Launcher，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Minecraft Launcher 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Create your own world in one of the most popular video games。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://minecraft.net",
+    "iconUrl": "https://dl.flathub.org/media/com/mojang/Minecraft/f54a9afb730dbc6b4d9827e274101545/icons/128x128/com.mojang.Minecraft.png",
+    "license": "LicenseRef-proprietary",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "2.1.3",
+        "sourceUrl": "https://flathub.org/apps/com.mojang.Minecraft",
+        "installCommand": "flatpak install flathub com.mojang.Minecraft"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.mojang.Minecraft",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Mojang AB",
+      "licenseDetail": "LicenseRef-proprietary",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/mojang/Minecraft/f54a9afb730dbc6b4d9827e274101545/screenshots/image-1_1248x761@1.png",
+        "https://dl.flathub.org/media/com/mojang/Minecraft/f54a9afb730dbc6b4d9827e274101545/screenshots/image-2_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-ru-linux-gaming-portproton",
+    "name": "PortProton",
+    "summary": "PortProton，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "PortProton 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Run Windows games on Linux easily。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://linux-gaming.ru",
+    "iconUrl": "https://dl.flathub.org/media/ru/linux_gaming/PortProton/974f55168f808e33ee65a81299e5c5fc/icons/128x128/ru.linux_gaming.PortProton.png",
+    "license": "MIT",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.7.5",
+        "sourceUrl": "https://flathub.org/apps/ru.linux_gaming.PortProton",
+        "installCommand": "flatpak install flathub ru.linux_gaming.PortProton"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/ru.linux_gaming.PortProton",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Mikhail Tergoev",
+      "licenseDetail": "MIT",
+      "screenshots": [
+        "https://dl.flathub.org/media/ru/linux_gaming/PortProton/974f55168f808e33ee65a81299e5c5fc/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/ru/linux_gaming/PortProton/974f55168f808e33ee65a81299e5c5fc/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/ru/linux_gaming/PortProton/974f55168f808e33ee65a81299e5c5fc/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/ru/linux_gaming/PortProton/974f55168f808e33ee65a81299e5c5fc/screenshots/image-4_orig.png",
+        "https://dl.flathub.org/media/ru/linux_gaming/PortProton/974f55168f808e33ee65a81299e5c5fc/screenshots/image-5_orig.png",
+        "https://dl.flathub.org/media/ru/linux_gaming/PortProton/974f55168f808e33ee65a81299e5c5fc/screenshots/image-6_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-vinegarhq-vinegar",
+    "name": "Vinegar",
+    "summary": "Vinegar，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Vinegar 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Run Roblox Studio on Linux。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://vinegarhq.org",
+    "iconUrl": "https://dl.flathub.org/media/org/vinegarhq/Vinegar/ac69fa41904f66c0c811d38e0b2aad1f/icons/128x128/org.vinegarhq.Vinegar.png",
+    "license": "GPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.9.4",
+        "sourceUrl": "https://flathub.org/apps/org.vinegarhq.Vinegar",
+        "installCommand": "flatpak install flathub org.vinegarhq.Vinegar"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.vinegarhq.Vinegar",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "VinegarHQ",
+      "licenseDetail": "GPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/vinegarhq/Vinegar/ac69fa41904f66c0c811d38e0b2aad1f/screenshots/image-1_1248x681@1.png",
+        "https://dl.flathub.org/media/org/vinegarhq/Vinegar/ac69fa41904f66c0c811d38e0b2aad1f/screenshots/image-2_1248x681@1.png",
+        "https://dl.flathub.org/media/org/vinegarhq/Vinegar/ac69fa41904f66c0c811d38e0b2aad1f/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/org/vinegarhq/Vinegar/ac69fa41904f66c0c811d38e0b2aad1f/screenshots/image-4_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-modrinth-modrinthapp",
+    "name": "Modrinth App",
+    "summary": "Modrinth App，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Modrinth App 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Modrinth's game launcher。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://modrinth.com",
+    "iconUrl": "https://dl.flathub.org/media/com/modrinth/ModrinthApp/d51b5c4a9f1a00a0ac73b81f55d5edcb/icons/128x128/com.modrinth.ModrinthApp.png",
+    "license": "GPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "0.20.0",
+        "sourceUrl": "https://flathub.org/apps/com.modrinth.ModrinthApp",
+        "installCommand": "flatpak install flathub com.modrinth.ModrinthApp"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.modrinth.ModrinthApp",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Rinth, Inc",
+      "licenseDetail": "GPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/modrinth/ModrinthApp/d51b5c4a9f1a00a0ac73b81f55d5edcb/screenshots/image-1_1248x762@1.png",
+        "https://dl.flathub.org/media/com/modrinth/ModrinthApp/d51b5c4a9f1a00a0ac73b81f55d5edcb/screenshots/image-2_1248x762@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-space-bigrat-mocktail",
+    "name": "Mocktail",
+    "summary": "Mocktail，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Mocktail 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Play Roblox on Linux。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://github.com/komaruworld/mocktail",
+    "iconUrl": "https://dl.flathub.org/media/s/sp/space.bigrat.mocktail/404fa6ae03deef88025ffd2fbd688446/icons/128x128/space.bigrat.mocktail.png",
+    "license": "Apache-2.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.0.3",
+        "sourceUrl": "https://flathub.org/apps/space.bigrat.mocktail",
+        "installCommand": "flatpak install flathub space.bigrat.mocktail"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/space.bigrat.mocktail",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Mocktail Project Authors",
+      "licenseDetail": "Apache-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/s/sp/space.bigrat.mocktail/404fa6ae03deef88025ffd2fbd688446/screenshots/image-1_1248x792@1.png",
+        "https://dl.flathub.org/media/s/sp/space.bigrat.mocktail/404fa6ae03deef88025ffd2fbd688446/screenshots/image-2_1248x792@1.png",
+        "https://dl.flathub.org/media/s/sp/space.bigrat.mocktail/404fa6ae03deef88025ffd2fbd688446/screenshots/image-3_1248x792@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-net-retrodeck-retrodeck",
+    "name": "RetroDECK",
+    "summary": "RetroDECK，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "RetroDECK 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：All-in-one Retro Gaming Platform。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://retrodeck.net",
+    "iconUrl": "https://dl.flathub.org/media/net/retrodeck/retrodeck/d5f8583637c89e1b539b959d21e03647/icons/128x128/net.retrodeck.retrodeck.png",
+    "license": "GPL-3.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "0.10.9b",
+        "sourceUrl": "https://flathub.org/apps/net.retrodeck.retrodeck",
+        "installCommand": "flatpak install flathub net.retrodeck.retrodeck"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/net.retrodeck.retrodeck",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "RetroDECK Team",
+      "licenseDetail": "GPL-3.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/net/retrodeck/retrodeck/d5f8583637c89e1b539b959d21e03647/screenshots/image-2_1248x702@1.png",
+        "https://dl.flathub.org/media/net/retrodeck/retrodeck/d5f8583637c89e1b539b959d21e03647/screenshots/image-3_1248x702@1.png",
+        "https://dl.flathub.org/media/net/retrodeck/retrodeck/d5f8583637c89e1b539b959d21e03647/screenshots/image-4_1248x702@1.png",
+        "https://dl.flathub.org/media/net/retrodeck/retrodeck/d5f8583637c89e1b539b959d21e03647/screenshots/image-5_1248x702@1.png",
+        "https://dl.flathub.org/media/net/retrodeck/retrodeck/d5f8583637c89e1b539b959d21e03647/screenshots/image-6_1248x702@1.png",
+        "https://dl.flathub.org/media/net/retrodeck/retrodeck/d5f8583637c89e1b539b959d21e03647/screenshots/image-7_1248x702@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-net-rpcs3-rpcs3",
+    "name": "RPCS3",
+    "summary": "RPCS3，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "RPCS3 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Open-source Sony PlayStation 3 Emulator。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://rpcs3.net",
+    "iconUrl": "https://dl.flathub.org/media/net/rpcs3/RPCS3/5940f06468a9f0504161812c8599cd36/icons/128x128/net.rpcs3.RPCS3.png",
+    "license": "GPL-2.0-only",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "0.0.42-19926-e6235886",
+        "sourceUrl": "https://flathub.org/apps/net.rpcs3.RPCS3",
+        "installCommand": "flatpak install flathub net.rpcs3.RPCS3"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/net.rpcs3.RPCS3",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "RPCS3 Developers",
+      "licenseDetail": "GPL-2.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/net/rpcs3/RPCS3/5940f06468a9f0504161812c8599cd36/screenshots/image-1_1248x648@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-github-rosalie241-rmg",
+    "name": "Rosalie's Mupen GUI",
+    "summary": "Rosalie's Mupen GUI，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Rosalie's Mupen GUI 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Play Nintendo 64 games easily。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://github.com/Rosalie241/RMG",
+    "iconUrl": "https://dl.flathub.org/media/com/github/Rosalie241.RMG/19a8ba849a28bcc92bbd19d8c791188f/icons/128x128/com.github.Rosalie241.RMG.png",
+    "license": "GPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "v0.9.0",
+        "sourceUrl": "https://flathub.org/apps/com.github.Rosalie241.RMG",
+        "installCommand": "flatpak install flathub com.github.Rosalie241.RMG"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.github.Rosalie241.RMG",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Rosalie",
+      "licenseDetail": "GPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/github/Rosalie241.RMG/19a8ba849a28bcc92bbd19d8c791188f/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/com/github/Rosalie241.RMG/19a8ba849a28bcc92bbd19d8c791188f/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/com/github/Rosalie241.RMG/19a8ba849a28bcc92bbd19d8c791188f/screenshots/image-3_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-io-github-faugus-faugus-launcher",
+    "name": "Faugus",
+    "summary": "Faugus，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Faugus 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：A simple and lightweight app for running games using UMU-Launcher。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://github.com/Faugus/faugus-launcher",
+    "iconUrl": "https://dl.flathub.org/media/io/github/Faugus.faugus-launcher/633e385bc1ef76607d989f7e9f5e8e4d/icons/128x128/io.github.Faugus.faugus-launcher.png",
+    "license": "MIT",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "2.2.2-1",
+        "sourceUrl": "https://flathub.org/apps/io.github.Faugus.faugus-launcher",
+        "installCommand": "flatpak install flathub io.github.Faugus.faugus-launcher"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/io.github.Faugus.faugus-launcher",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Faugus",
+      "licenseDetail": "MIT",
+      "screenshots": [
+        "https://dl.flathub.org/media/io/github/Faugus.faugus-launcher/633e385bc1ef76607d989f7e9f5e8e4d/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/io/github/Faugus.faugus-launcher/633e385bc1ef76607d989f7e9f5e8e4d/screenshots/image-2_1248x882@1.png",
+        "https://dl.flathub.org/media/io/github/Faugus.faugus-launcher/633e385bc1ef76607d989f7e9f5e8e4d/screenshots/image-3_1248x665@1.png",
+        "https://dl.flathub.org/media/io/github/Faugus.faugus-launcher/633e385bc1ef76607d989f7e9f5e8e4d/screenshots/image-4_1248x665@1.png",
+        "https://dl.flathub.org/media/io/github/Faugus.faugus-launcher/633e385bc1ef76607d989f7e9f5e8e4d/screenshots/image-5_orig.png",
+        "https://dl.flathub.org/media/io/github/Faugus.faugus-launcher/633e385bc1ef76607d989f7e9f5e8e4d/screenshots/image-6_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-flycast-flycast",
+    "name": "Flycast",
+    "summary": "Flycast，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Flycast 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Sega Dreamcast, Naomi and Atomiswave emulator。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://github.com/flyinghead/flycast#readme",
+    "iconUrl": "https://dl.flathub.org/media/org/flycast/Flycast/171b80a8c8f3219d43482fa37e4596be/icons/128x128/org.flycast.Flycast.png",
+    "license": "GPL-2.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "v2.7",
+        "sourceUrl": "https://flathub.org/apps/org.flycast.Flycast",
+        "installCommand": "flatpak install flathub org.flycast.Flycast"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.flycast.Flycast",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Flyinghead",
+      "licenseDetail": "GPL-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/flycast/Flycast/171b80a8c8f3219d43482fa37e4596be/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/flycast/Flycast/171b80a8c8f3219d43482fa37e4596be/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/org/flycast/Flycast/171b80a8c8f3219d43482fa37e4596be/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/org/flycast/Flycast/171b80a8c8f3219d43482fa37e4596be/screenshots/image-4_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-azahar-emu-azahar",
+    "name": "Azahar",
+    "summary": "Azahar，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Azahar 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Open-source 3DS emulator project based on Citra.。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://azahar-emu.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/azahar_emu/Azahar/47ed06637836ecda998356639fa38a3f/icons/128x128/org.azahar_emu.Azahar.png",
+    "license": "GPL-2.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "2126.0",
+        "sourceUrl": "https://flathub.org/apps/org.azahar_emu.Azahar",
+        "installCommand": "flatpak install flathub org.azahar_emu.Azahar"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.azahar_emu.Azahar",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Azahar Emulator Developers",
+      "licenseDetail": "GPL-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/azahar_emu/Azahar/47ed06637836ecda998356639fa38a3f/screenshots/image-1_1248x748@1.png",
+        "https://dl.flathub.org/media/org/azahar_emu/Azahar/47ed06637836ecda998356639fa38a3f/screenshots/image-2_1248x748@1.png",
+        "https://dl.flathub.org/media/org/azahar_emu/Azahar/47ed06637836ecda998356639fa38a3f/screenshots/image-3_1248x748@1.png",
+        "https://dl.flathub.org/media/org/azahar_emu/Azahar/47ed06637836ecda998356639fa38a3f/screenshots/image-4_1248x748@1.png",
+        "https://dl.flathub.org/media/org/azahar_emu/Azahar/47ed06637836ecda998356639fa38a3f/screenshots/image-5_1248x748@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-io-github-streetpea-chiaki4deck",
+    "name": "chiaki-ng",
+    "summary": "chiaki-ng，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "chiaki-ng 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Free and Open Source Client for PlayStation Remote Play。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://streetpea.github.io/chiaki-ng",
+    "iconUrl": "https://dl.flathub.org/media/io/github/streetpea.Chiaki4deck/2fe7226c5e12e88e3292b17832669572/icons/128x128/io.github.streetpea.Chiaki4deck.png",
+    "license": "AGPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.10.0",
+        "sourceUrl": "https://flathub.org/apps/io.github.streetpea.Chiaki4deck",
+        "installCommand": "flatpak install flathub io.github.streetpea.Chiaki4deck"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/io.github.streetpea.Chiaki4deck",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Street Pea",
+      "licenseDetail": "AGPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/io/github/streetpea.Chiaki4deck/2fe7226c5e12e88e3292b17832669572/screenshots/image-1_1248x731@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-io-github-ryubing-ryujinx",
+    "name": "Ryujinx (Ryubing)",
+    "summary": "Ryujinx (Ryubing)，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Ryujinx (Ryubing) 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Nintendo Switch emulator。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://ryujinx.app",
+    "iconUrl": "https://dl.flathub.org/media/io/github/ryubing.Ryujinx/96633a0efb58a5753b5714835ab91ee1/icons/128x128/io.github.ryubing.Ryujinx.png",
+    "license": "MIT",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.3.3",
+        "sourceUrl": "https://flathub.org/apps/io.github.ryubing.Ryujinx",
+        "installCommand": "flatpak install flathub io.github.ryubing.Ryujinx"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/io.github.ryubing.Ryujinx",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Ryubing",
+      "licenseDetail": "MIT",
+      "screenshots": [
+        "https://dl.flathub.org/media/io/github/ryubing.Ryujinx/96633a0efb58a5753b5714835ab91ee1/screenshots/image-1_1248x794@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "这是 Flathub 社区分发的软件包，不等同于上游开发者官方维护；安装前请检查发布者与权限。",
+        "en": "This is a community-distributed Flathub package and may not be maintained by the upstream developer; review publisher and permissions."
+      }
+    }
+  },
+  {
+    "slug": "flathub-io-github-benjamimgois-goverlay",
+    "name": "Goverlay",
+    "summary": "Goverlay，面向 Linux 游戏、模拟器或游戏管理。",
+    "description": "Goverlay 面向 Linux 游戏、模拟器或游戏管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Easily configure MangoHud, vkBasalt and OptiScaler。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "games",
+    "websiteUrl": "https://github.com/benjamimgois/goverlay",
+    "iconUrl": "https://dl.flathub.org/media/io/github/benjamimgois.goverlay/7f117dda67323422996a9b4a4d68a8c1/icons/128x128/io.github.benjamimgois.goverlay.png",
+    "license": "GPL-3.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.8.10",
+        "sourceUrl": "https://flathub.org/apps/io.github.benjamimgois.goverlay",
+        "installCommand": "flatpak install flathub io.github.benjamimgois.goverlay"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/io.github.benjamimgois.goverlay",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Benjamim Gois",
+      "licenseDetail": "GPL-3.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/io/github/benjamimgois.goverlay/7f117dda67323422996a9b4a4d68a8c1/screenshots/image-1_1248x893@1.png",
+        "https://dl.flathub.org/media/io/github/benjamimgois.goverlay/7f117dda67323422996a9b4a4d68a8c1/screenshots/image-2_1248x893@1.png",
+        "https://dl.flathub.org/media/io/github/benjamimgois.goverlay/7f117dda67323422996a9b4a4d68a8c1/screenshots/image-3_1248x893@1.png",
+        "https://dl.flathub.org/media/io/github/benjamimgois.goverlay/7f117dda67323422996a9b4a4d68a8c1/screenshots/image-4_1248x893@1.png",
+        "https://dl.flathub.org/media/io/github/benjamimgois.goverlay/7f117dda67323422996a9b4a4d68a8c1/screenshots/image-5_1248x893@1.png",
+        "https://dl.flathub.org/media/io/github/benjamimgois.goverlay/7f117dda67323422996a9b4a4d68a8c1/screenshots/image-6_1248x893@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-gimp-gimp",
+    "name": "GNU Image Manipulation Program",
+    "summary": "GNU Image Manipulation Program，用于绘图、图像处理、摄影或设计。",
+    "description": "GNU Image Manipulation Program 用于绘图、图像处理、摄影或设计。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：High-end image creation and manipulation。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "graphics",
+    "websiteUrl": "https://www.gimp.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/gimp/GIMP/ab48223ba11e3bad9493fcda45e9ac04/icons/128x128/org.gimp.GIMP.png",
+    "license": "GPL-3.0+ AND LGPL-3.0+",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "3.2.4",
+        "sourceUrl": "https://flathub.org/apps/org.gimp.GIMP",
+        "installCommand": "flatpak install flathub org.gimp.GIMP"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.gimp.GIMP",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "The GIMP team",
+      "licenseDetail": "GPL-3.0+ AND LGPL-3.0+",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/gimp/GIMP/ab48223ba11e3bad9493fcda45e9ac04/screenshots/image-1_1248x702@1.png",
+        "https://dl.flathub.org/media/org/gimp/GIMP/ab48223ba11e3bad9493fcda45e9ac04/screenshots/image-2_1248x681@1.png",
+        "https://dl.flathub.org/media/org/gimp/GIMP/ab48223ba11e3bad9493fcda45e9ac04/screenshots/image-3_1248x681@1.png",
+        "https://dl.flathub.org/media/org/gimp/GIMP/ab48223ba11e3bad9493fcda45e9ac04/screenshots/image-4_1248x702@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-bambulab-bambustudio",
+    "name": "Bambu Studio",
+    "summary": "Bambu Studio，用于绘图、图像处理、摄影或设计。",
+    "description": "Bambu Studio 用于绘图、图像处理、摄影或设计。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Get perfect 3D prints!。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "graphics",
+    "websiteUrl": "https://bambulab.com/en/download/studio",
+    "iconUrl": "https://dl.flathub.org/media/com/bambulab/BambuStudio/f6acf2649e1e7890f4171a52b86415a3/icons/128x128/com.bambulab.BambuStudio.png",
+    "license": "AGPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "2.8.2.61 Public Release",
+        "sourceUrl": "https://flathub.org/apps/com.bambulab.BambuStudio",
+        "installCommand": "flatpak install flathub com.bambulab.BambuStudio"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.bambulab.BambuStudio",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Bambu Lab",
+      "licenseDetail": "AGPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/bambulab/BambuStudio/f6acf2649e1e7890f4171a52b86415a3/screenshots/image-1_1248x824@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-orcaslicer-orcaslicer",
+    "name": "OrcaSlicer",
+    "summary": "OrcaSlicer，用于绘图、图像处理、摄影或设计。",
+    "description": "OrcaSlicer 用于绘图、图像处理、摄影或设计。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Get even more perfect prints!。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "graphics",
+    "websiteUrl": "https://www.orcaslicer.com",
+    "iconUrl": "https://dl.flathub.org/media/com/orcaslicer/OrcaSlicer/18f6b453452d01e38e6a6865977d0ff0/icons/128x128/com.orcaslicer.OrcaSlicer.png",
+    "license": "AGPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "2.4.2",
+        "sourceUrl": "https://flathub.org/apps/com.orcaslicer.OrcaSlicer",
+        "installCommand": "flatpak install flathub com.orcaslicer.OrcaSlicer"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.orcaslicer.OrcaSlicer",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "SoftFever",
+      "licenseDetail": "AGPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/orcaslicer/OrcaSlicer/18f6b453452d01e38e6a6865977d0ff0/screenshots/image-1_1248x695@1.png",
+        "https://dl.flathub.org/media/com/orcaslicer/OrcaSlicer/18f6b453452d01e38e6a6865977d0ff0/screenshots/image-2_1248x686@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-github-pintaproject-pinta",
+    "name": "Pinta",
+    "summary": "Pinta，用于绘图、图像处理、摄影或设计。",
+    "description": "Pinta 用于绘图、图像处理、摄影或设计。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Edit images and paint digitally。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "graphics",
+    "websiteUrl": "https://www.pinta-project.com",
+    "iconUrl": "https://dl.flathub.org/media/com/github/PintaProject.Pinta/6036b596f8f5a6ce7c2dc8a7d9c0565f/icons/128x128/com.github.PintaProject.Pinta.png",
+    "license": "MIT",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "3.1.2",
+        "sourceUrl": "https://flathub.org/apps/com.github.PintaProject.Pinta",
+        "installCommand": "flatpak install flathub com.github.PintaProject.Pinta"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.github.PintaProject.Pinta",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Jonathan Pobst",
+      "licenseDetail": "MIT",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/github/PintaProject.Pinta/6036b596f8f5a6ce7c2dc8a7d9c0565f/screenshots/image-1_1248x804@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-gnome-loupe",
+    "name": "Image Viewer",
+    "summary": "Image Viewer，用于绘图、图像处理、摄影或设计。",
+    "description": "Image Viewer 用于绘图、图像处理、摄影或设计。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：View and edit images。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "graphics",
+    "websiteUrl": "https://apps.gnome.org/Loupe/",
+    "iconUrl": "https://dl.flathub.org/media/org/gnome/Loupe/646f72de12b3bfa49f01fc44b15b45eb/icons/128x128/org.gnome.Loupe.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "50.0",
+        "sourceUrl": "https://flathub.org/apps/org.gnome.Loupe",
+        "installCommand": "flatpak install flathub org.gnome.Loupe"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.gnome.Loupe",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "The GNOME Project",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/gnome/Loupe/646f72de12b3bfa49f01fc44b15b45eb/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/gnome/Loupe/646f72de12b3bfa49f01fc44b15b45eb/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/org/gnome/Loupe/646f72de12b3bfa49f01fc44b15b45eb/screenshots/image-3_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-io-freetubeapp-freetube",
+    "name": "FreeTube",
+    "summary": "FreeTube，用于音频、视频、录制或媒体管理。",
+    "description": "FreeTube 用于音频、视频、录制或媒体管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Watch YouTube privately。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "multimedia",
+    "websiteUrl": "https://freetubeapp.io/",
+    "iconUrl": "https://dl.flathub.org/media/io/freetubeapp/FreeTube/aa55a516bb9ede7b1eff56ada345d909/icons/128x128/io.freetubeapp.FreeTube.png",
+    "license": "AGPL-3.0+",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "v0.25.3-beta",
+        "sourceUrl": "https://flathub.org/apps/io.freetubeapp.FreeTube",
+        "installCommand": "flatpak install flathub io.freetubeapp.FreeTube"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/io.freetubeapp.FreeTube",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "FreeTube Team",
+      "licenseDetail": "AGPL-3.0+",
+      "screenshots": [
+        "https://dl.flathub.org/media/io/freetubeapp/FreeTube/aa55a516bb9ede7b1eff56ada345d909/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/io/freetubeapp/FreeTube/aa55a516bb9ede7b1eff56ada345d909/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/io/freetubeapp/FreeTube/aa55a516bb9ede7b1eff56ada345d909/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/io/freetubeapp/FreeTube/aa55a516bb9ede7b1eff56ada345d909/screenshots/image-4_orig.png",
+        "https://dl.flathub.org/media/io/freetubeapp/FreeTube/aa55a516bb9ede7b1eff56ada345d909/screenshots/image-5_orig.png",
+        "https://dl.flathub.org/media/io/freetubeapp/FreeTube/aa55a516bb9ede7b1eff56ada345d909/screenshots/image-6_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-github-wwmm-easyeffects",
+    "name": "Easy Effects",
+    "summary": "Easy Effects，用于音频、视频、录制或媒体管理。",
+    "description": "Easy Effects 用于音频、视频、录制或媒体管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Simple audio effects。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "multimedia",
+    "websiteUrl": "https://github.com/wwmm/easyeffects",
+    "iconUrl": "https://dl.flathub.org/media/com/github/wwmm.easyeffects.desktop/5b1b91f0d0f382208c840c3d1e135dba/icons/128x128/com.github.wwmm.easyeffects.desktop.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "8.2.9",
+        "sourceUrl": "https://flathub.org/apps/com.github.wwmm.easyeffects",
+        "installCommand": "flatpak install flathub com.github.wwmm.easyeffects"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.github.wwmm.easyeffects",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Wellington Wallace",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/github/wwmm.easyeffects.desktop/5b1b91f0d0f382208c840c3d1e135dba/screenshots/image-1_1248x782@1.png",
+        "https://dl.flathub.org/media/com/github/wwmm.easyeffects.desktop/5b1b91f0d0f382208c840c3d1e135dba/screenshots/image-2_1248x782@1.png",
+        "https://dl.flathub.org/media/com/github/wwmm.easyeffects.desktop/5b1b91f0d0f382208c840c3d1e135dba/screenshots/image-3_1248x782@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-fr-handbrake-ghb",
+    "name": "HandBrake",
+    "summary": "HandBrake，用于音频、视频、录制或媒体管理。",
+    "description": "HandBrake 用于音频、视频、录制或媒体管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Video Transcoder。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "multimedia",
+    "websiteUrl": "https://handbrake.fr/",
+    "iconUrl": "https://dl.flathub.org/media/fr/handbrake/ghb/ba64e7a37b2b3270d6065fdca313dfa3/icons/128x128/fr.handbrake.ghb.png",
+    "license": "GPL-2.0-only",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.11.2",
+        "sourceUrl": "https://flathub.org/apps/fr.handbrake.ghb",
+        "installCommand": "flatpak install flathub fr.handbrake.ghb"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/fr.handbrake.ghb",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "HandBrake Team",
+      "licenseDetail": "GPL-2.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/fr/handbrake/ghb/ba64e7a37b2b3270d6065fdca313dfa3/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/fr/handbrake/ghb/ba64e7a37b2b3270d6065fdca313dfa3/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/fr/handbrake/ghb/ba64e7a37b2b3270d6065fdca313dfa3/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/fr/handbrake/ghb/ba64e7a37b2b3270d6065fdca313dfa3/screenshots/image-4_orig.png",
+        "https://dl.flathub.org/media/fr/handbrake/ghb/ba64e7a37b2b3270d6065fdca313dfa3/screenshots/image-5_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-jellyfin-jellyfindesktop",
+    "name": "Jellyfin Desktop",
+    "summary": "Jellyfin Desktop，用于音频、视频、录制或媒体管理。",
+    "description": "Jellyfin Desktop 用于音频、视频、录制或媒体管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Jellyfin desktop client。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "multimedia",
+    "websiteUrl": "https://github.com/jellyfin/jellyfin-desktop",
+    "iconUrl": "https://dl.flathub.org/media/org/jellyfin/JellyfinDesktop/c3487ec3c30bbf6a28e252c9d83aeefe/icons/128x128/org.jellyfin.JellyfinDesktop.png",
+    "license": "GPL-2.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "2.0.0",
+        "sourceUrl": "https://flathub.org/apps/org.jellyfin.JellyfinDesktop",
+        "installCommand": "flatpak install flathub org.jellyfin.JellyfinDesktop"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.jellyfin.JellyfinDesktop",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Jellyfin",
+      "licenseDetail": "GPL-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/jellyfin/JellyfinDesktop/c3487ec3c30bbf6a28e252c9d83aeefe/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/jellyfin/JellyfinDesktop/c3487ec3c30bbf6a28e252c9d83aeefe/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/org/jellyfin/JellyfinDesktop/c3487ec3c30bbf6a28e252c9d83aeefe/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/org/jellyfin/JellyfinDesktop/c3487ec3c30bbf6a28e252c9d83aeefe/screenshots/image-4_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-de-haeckerfelix-shortwave",
+    "name": "Shortwave",
+    "summary": "Shortwave，用于音频、视频、录制或媒体管理。",
+    "description": "Shortwave 用于音频、视频、录制或媒体管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Listen to internet radio。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "multimedia",
+    "websiteUrl": "https://apps.gnome.org/Shortwave/",
+    "iconUrl": "https://dl.flathub.org/media/de/haeckerfelix/Shortwave/57e51d0b06c9f8331965986ea910b4ed/icons/128x128/de.haeckerfelix.Shortwave.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "5.1.0",
+        "sourceUrl": "https://flathub.org/apps/de.haeckerfelix.Shortwave",
+        "installCommand": "flatpak install flathub de.haeckerfelix.Shortwave"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/de.haeckerfelix.Shortwave",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Felix Häcker",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/de/haeckerfelix/Shortwave/57e51d0b06c9f8331965986ea910b4ed/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/de/haeckerfelix/Shortwave/57e51d0b06c9f8331965986ea910b4ed/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/de/haeckerfelix/Shortwave/57e51d0b06c9f8331965986ea910b4ed/screenshots/image-3_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-tv-kodi-kodi",
+    "name": "Kodi",
+    "summary": "Kodi，用于音频、视频、录制或媒体管理。",
+    "description": "Kodi 用于音频、视频、录制或媒体管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Ultimate entertainment center。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "multimedia",
+    "websiteUrl": "https://kodi.tv/",
+    "iconUrl": "https://dl.flathub.org/media/tv/kodi/Kodi/b9c24819d687121f4644a116d2da4d16/icons/128x128/tv.kodi.Kodi.png",
+    "license": "GPL-2.0-only GPL-2.0-or-later LGPL-2.1-or-later MIT BSD-3-Clause BSD-4-Clause",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "21.3-Omega",
+        "sourceUrl": "https://flathub.org/apps/tv.kodi.Kodi",
+        "installCommand": "flatpak install flathub tv.kodi.Kodi"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/tv.kodi.Kodi",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Team Kodi",
+      "licenseDetail": "GPL-2.0-only GPL-2.0-or-later LGPL-2.1-or-later MIT BSD-3-Clause BSD-4-Clause",
+      "screenshots": [
+        "https://dl.flathub.org/media/tv/kodi/Kodi/b9c24819d687121f4644a116d2da4d16/screenshots/image-1_1248x702@1.png",
+        "https://dl.flathub.org/media/tv/kodi/Kodi/b9c24819d687121f4644a116d2da4d16/screenshots/image-2_1248x702@1.png",
+        "https://dl.flathub.org/media/tv/kodi/Kodi/b9c24819d687121f4644a116d2da4d16/screenshots/image-3_1248x702@1.png",
+        "https://dl.flathub.org/media/tv/kodi/Kodi/b9c24819d687121f4644a116d2da4d16/screenshots/image-4_1248x702@1.png",
+        "https://dl.flathub.org/media/tv/kodi/Kodi/b9c24819d687121f4644a116d2da4d16/screenshots/image-5_1248x702@1.png",
+        "https://dl.flathub.org/media/tv/kodi/Kodi/b9c24819d687121f4644a116d2da4d16/screenshots/image-6_1248x702@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-nickvision-tubeconverter",
+    "name": "Parabolic",
+    "summary": "Parabolic，用于音频、视频、录制或媒体管理。",
+    "description": "Parabolic 用于音频、视频、录制或媒体管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Download web video and audio。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "multimedia",
+    "websiteUrl": "https://nickvision.org/parabolic.html",
+    "iconUrl": "https://dl.flathub.org/media/org/nickvision/tubeconverter/f526236e97441b42028566e48c76d56b/icons/128x128/org.nickvision.tubeconverter.png",
+    "license": "MIT",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "2026.5.0",
+        "sourceUrl": "https://flathub.org/apps/org.nickvision.tubeconverter",
+        "installCommand": "flatpak install flathub org.nickvision.tubeconverter"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.nickvision.tubeconverter",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Nickvision",
+      "licenseDetail": "MIT",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/nickvision/tubeconverter/f526236e97441b42028566e48c76d56b/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/nickvision/tubeconverter/f526236e97441b42028566e48c76d56b/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/org/nickvision/tubeconverter/f526236e97441b42028566e48c76d56b/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/org/nickvision/tubeconverter/f526236e97441b42028566e48c76d56b/screenshots/image-4_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-dec05eba-gpu-screen-recorder",
+    "name": "GPU Screen Recorder",
+    "summary": "GPU Screen Recorder，用于音频、视频、录制或媒体管理。",
+    "description": "GPU Screen Recorder 用于音频、视频、录制或媒体管理。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：A shadowplay-like screen recorder for Linux. The fastest screen recorder for Linux。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "multimedia",
+    "websiteUrl": "https://git.dec05eba.com/gpu-screen-recorder/about/",
+    "iconUrl": "https://dl.flathub.org/media/com/dec05eba/gpu_screen_recorder/9e244968e5a39b4b418c2a8f34c42fc2/icons/128x128/com.dec05eba.gpu_screen_recorder.png",
+    "license": "GPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "6.1.1",
+        "sourceUrl": "https://flathub.org/apps/com.dec05eba.gpu_screen_recorder",
+        "installCommand": "flatpak install flathub com.dec05eba.gpu_screen_recorder"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.dec05eba.gpu_screen_recorder",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "dec05eba",
+      "licenseDetail": "GPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/dec05eba/gpu_screen_recorder/9e244968e5a39b4b418c2a8f34c42fc2/screenshots/image-1_1248x702@1.png",
+        "https://dl.flathub.org/media/com/dec05eba/gpu_screen_recorder/9e244968e5a39b4b418c2a8f34c42fc2/screenshots/image-2_1248x702@1.png",
+        "https://dl.flathub.org/media/com/dec05eba/gpu_screen_recorder/9e244968e5a39b4b418c2a8f34c42fc2/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/com/dec05eba/gpu_screen_recorder/9e244968e5a39b4b418c2a8f34c42fc2/screenshots/image-4_orig.png",
+        "https://dl.flathub.org/media/com/dec05eba/gpu_screen_recorder/9e244968e5a39b4b418c2a8f34c42fc2/screenshots/image-5_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-localsend-localsend-app",
+    "name": "LocalSend",
+    "summary": "LocalSend，帮助完成桌面效率和日常工具任务。",
+    "description": "LocalSend 帮助完成桌面效率和日常工具任务。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Share files to nearby devices。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "utilities",
+    "websiteUrl": "https://localsend.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/localsend/localsend_app/e1bb6e9a29b498c0a48de1a5683c652a/icons/128x128/org.localsend.localsend_app.png",
+    "license": "Apache-2.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.18.2",
+        "sourceUrl": "https://flathub.org/apps/org.localsend.localsend_app",
+        "installCommand": "flatpak install flathub org.localsend.localsend_app"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.localsend.localsend_app",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Tien Do Nam",
+      "licenseDetail": "Apache-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/localsend/localsend_app/e1bb6e9a29b498c0a48de1a5683c652a/screenshots/image-1_1248x915@1.png",
+        "https://dl.flathub.org/media/org/localsend/localsend_app/e1bb6e9a29b498c0a48de1a5683c652a/screenshots/image-2_1248x915@1.png",
+        "https://dl.flathub.org/media/org/localsend/localsend_app/e1bb6e9a29b498c0a48de1a5683c652a/screenshots/image-3_1248x915@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-mattjakeman-extensionmanager",
+    "name": "Extension Manager",
+    "summary": "Extension Manager，帮助完成桌面效率和日常工具任务。",
+    "description": "Extension Manager 帮助完成桌面效率和日常工具任务。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Install GNOME Extensions。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "utilities",
+    "websiteUrl": "https://mattjakeman.com/apps/extension-manager",
+    "iconUrl": "https://dl.flathub.org/media/com/mattjakeman/ExtensionManager/325202b426bf0272893528da55c472e4/icons/128x128/com.mattjakeman.ExtensionManager.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "0.6.5",
+        "sourceUrl": "https://flathub.org/apps/com.mattjakeman.ExtensionManager",
+        "installCommand": "flatpak install flathub com.mattjakeman.ExtensionManager"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.mattjakeman.ExtensionManager",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Matthew Jakeman",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/mattjakeman/ExtensionManager/325202b426bf0272893528da55c472e4/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/com/mattjakeman/ExtensionManager/325202b426bf0272893528da55c472e4/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/com/mattjakeman/ExtensionManager/325202b426bf0272893528da55c472e4/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/com/mattjakeman/ExtensionManager/325202b426bf0272893528da55c472e4/screenshots/image-4_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-it-mijorus-gearlever",
+    "name": "Gear Lever",
+    "summary": "Gear Lever，帮助完成桌面效率和日常工具任务。",
+    "description": "Gear Lever 帮助完成桌面效率和日常工具任务。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Manage AppImages。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "utilities",
+    "websiteUrl": "https://gearlever.mijorus.it",
+    "iconUrl": "https://dl.flathub.org/media/it/mijorus/gearlever/b62a60074be3bc956df4f9ab3e5bdadd/icons/128x128/it.mijorus.gearlever.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "4.6.2",
+        "sourceUrl": "https://flathub.org/apps/it.mijorus.gearlever",
+        "installCommand": "flatpak install flathub it.mijorus.gearlever"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/it.mijorus.gearlever",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Lorenzo Paderi",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/it/mijorus/gearlever/b62a60074be3bc956df4f9ab3e5bdadd/screenshots/image-1_1248x1248@1.png",
+        "https://dl.flathub.org/media/it/mijorus/gearlever/b62a60074be3bc956df4f9ab3e5bdadd/screenshots/image-2_1248x1248@1.png",
+        "https://dl.flathub.org/media/it/mijorus/gearlever/b62a60074be3bc956df4f9ab3e5bdadd/screenshots/image-3_1248x1482@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-stremio-stremio",
+    "name": "Stremio",
+    "summary": "Stremio，帮助完成桌面效率和日常工具任务。",
+    "description": "Stremio 帮助完成桌面效率和日常工具任务。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Freedom to Stream。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "utilities",
+    "websiteUrl": "https://github.com/Stremio/stremio-linux-shell",
+    "iconUrl": "https://dl.flathub.org/media/com/stremio/Stremio/f25cd2ed7073916f92188ec676477e38/icons/128x128/com.stremio.Stremio.png",
+    "license": "GPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.2.0",
+        "sourceUrl": "https://flathub.org/apps/com.stremio.Stremio",
+        "installCommand": "flatpak install flathub com.stremio.Stremio"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.stremio.Stremio",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Stremio",
+      "licenseDetail": "GPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/stremio/Stremio/f25cd2ed7073916f92188ec676477e38/screenshots/image-1_1248x802@1.png",
+        "https://dl.flathub.org/media/com/stremio/Stremio/f25cd2ed7073916f92188ec676477e38/screenshots/image-2_1248x802@1.png",
+        "https://dl.flathub.org/media/com/stremio/Stremio/f25cd2ed7073916f92188ec676477e38/screenshots/image-3_1248x802@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-github-matoking-protontricks",
+    "name": "Protontricks",
+    "summary": "Protontricks，帮助完成桌面效率和日常工具任务。",
+    "description": "Protontricks 帮助完成桌面效率和日常工具任务。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Apps and fixes for Proton games。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "utilities",
+    "websiteUrl": "https://github.com/Matoking/protontricks",
+    "iconUrl": "https://dl.flathub.org/media/com/github/Matoking.protontricks/de151c535c74cfb2d2a84804e4b869e3/icons/128x128/com.github.Matoking.protontricks.png",
+    "license": "GPL-3.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.14.1",
+        "sourceUrl": "https://flathub.org/apps/com.github.Matoking.protontricks",
+        "installCommand": "flatpak install flathub com.github.Matoking.protontricks"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.github.Matoking.protontricks",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Janne Pulkkinen",
+      "licenseDetail": "GPL-3.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/github/Matoking.protontricks/de151c535c74cfb2d2a84804e4b869e3/screenshots/image-1_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-rustdesk-rustdesk",
+    "name": "RustDesk",
+    "summary": "RustDesk，帮助完成桌面效率和日常工具任务。",
+    "description": "RustDesk 帮助完成桌面效率和日常工具任务。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Secure remote desktop access。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "utilities",
+    "websiteUrl": "https://rustdesk.com",
+    "iconUrl": "https://dl.flathub.org/media/com/rustdesk/RustDesk/bc3e33550fed4eb3439e67021ce7fe37/icons/128x128/com.rustdesk.RustDesk.png",
+    "license": "AGPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.4.9",
+        "sourceUrl": "https://flathub.org/apps/com.rustdesk.RustDesk",
+        "installCommand": "flatpak install flathub com.rustdesk.RustDesk"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.rustdesk.RustDesk",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "RustDesk",
+      "licenseDetail": "AGPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/rustdesk/RustDesk/bc3e33550fed4eb3439e67021ce7fe37/screenshots/image-1_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-io-github-kolunmi-bazaar",
+    "name": "Bazaar",
+    "summary": "Bazaar，帮助完成桌面效率和日常工具任务。",
+    "description": "Bazaar 帮助完成桌面效率和日常工具任务。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Discover and install apps。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "utilities",
+    "websiteUrl": "https://usebazaar.org/",
+    "iconUrl": "https://dl.flathub.org/media/io/github/kolunmi.Bazaar/03ba9682d9060a9338991fe186c95ff5/icons/128x128/io.github.kolunmi.Bazaar.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "0.9.5",
+        "sourceUrl": "https://flathub.org/apps/io.github.kolunmi.Bazaar",
+        "installCommand": "flatpak install flathub io.github.kolunmi.Bazaar"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/io.github.kolunmi.Bazaar",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "The Bazaar Contributors",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/io/github/kolunmi.Bazaar/03ba9682d9060a9338991fe186c95ff5/screenshots/image-1_1248x813@1.png",
+        "https://dl.flathub.org/media/io/github/kolunmi.Bazaar/03ba9682d9060a9338991fe186c95ff5/screenshots/image-2_1248x1061@1.png",
+        "https://dl.flathub.org/media/io/github/kolunmi.Bazaar/03ba9682d9060a9338991fe186c95ff5/screenshots/image-3_1248x922@1.png",
+        "https://dl.flathub.org/media/io/github/kolunmi.Bazaar/03ba9682d9060a9338991fe186c95ff5/screenshots/image-4_1248x922@1.png",
+        "https://dl.flathub.org/media/io/github/kolunmi.Bazaar/03ba9682d9060a9338991fe186c95ff5/screenshots/image-5_1248x986@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-io-github-peazip-peazip",
+    "name": "PeaZip",
+    "summary": "PeaZip，帮助完成桌面效率和日常工具任务。",
+    "description": "PeaZip 帮助完成桌面效率和日常工具任务。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Free file archiver utility。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "utilities",
+    "websiteUrl": "https://peazip.github.io/",
+    "iconUrl": "https://dl.flathub.org/media/io/github/peazip.PeaZip/2e38be7fb4f192eb0ee048af52f55d4e/icons/128x128/io.github.peazip.PeaZip.png",
+    "license": "LGPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "11.2.0",
+        "sourceUrl": "https://flathub.org/apps/io.github.peazip.PeaZip",
+        "installCommand": "flatpak install flathub io.github.peazip.PeaZip"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/io.github.peazip.PeaZip",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Giorgio Tani",
+      "licenseDetail": "LGPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/io/github/peazip.PeaZip/2e38be7fb4f192eb0ee048af52f55d4e/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/io/github/peazip.PeaZip/2e38be7fb4f192eb0ee048af52f55d4e/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/io/github/peazip.PeaZip/2e38be7fb4f192eb0ee048af52f55d4e/screenshots/image-3_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-ranfdev-distroshelf",
+    "name": "DistroShelf",
+    "summary": "DistroShelf，帮助完成桌面效率和日常工具任务。",
+    "description": "DistroShelf 帮助完成桌面效率和日常工具任务。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Graphical interface for managing Distrobox containers。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "utilities",
+    "websiteUrl": "https://github.com/ranfdev/DistroShelf",
+    "iconUrl": "https://dl.flathub.org/media/com/ranfdev/DistroShelf/a795d9521e32f6b32b6e226d368a25c1/icons/128x128/com.ranfdev.DistroShelf.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.5.2",
+        "sourceUrl": "https://flathub.org/apps/com.ranfdev.DistroShelf",
+        "installCommand": "flatpak install flathub com.ranfdev.DistroShelf"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.ranfdev.DistroShelf",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Lorenzo Miglietta",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/ranfdev/DistroShelf/a795d9521e32f6b32b6e226d368a25c1/screenshots/image-1_1248x1011@1.png",
+        "https://dl.flathub.org/media/com/ranfdev/DistroShelf/a795d9521e32f6b32b6e226d368a25c1/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/com/ranfdev/DistroShelf/a795d9521e32f6b32b6e226d368a25c1/screenshots/image-3_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-gnome-weather",
+    "name": "Weather",
+    "summary": "Weather，帮助完成桌面效率和日常工具任务。",
+    "description": "Weather 帮助完成桌面效率和日常工具任务。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Show weather conditions and forecast。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "utilities",
+    "websiteUrl": "https://apps.gnome.org/Weather/",
+    "iconUrl": "https://dl.flathub.org/media/org/gnome/Weather/e718a6da7f664cb622c882e538821ae6/icons/128x128/org.gnome.Weather.png",
+    "license": "GPL-2.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "50.0",
+        "sourceUrl": "https://flathub.org/apps/org.gnome.Weather",
+        "installCommand": "flatpak install flathub org.gnome.Weather"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.gnome.Weather",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "The GNOME Project",
+      "licenseDetail": "GPL-2.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/gnome/Weather/e718a6da7f664cb622c882e538821ae6/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/gnome/Weather/e718a6da7f664cb622c882e538821ae6/screenshots/image-2_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-fedoraproject-mediawriter",
+    "name": "Fedora Media Writer",
+    "summary": "Fedora Media Writer，用于系统查看、配置、维护或备份。",
+    "description": "Fedora Media Writer 用于系统查看、配置、维护或备份。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Create a Fedora live USB drive。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "system",
+    "websiteUrl": "https://github.com/FedoraQt/MediaWriter",
+    "iconUrl": "https://dl.flathub.org/media/org/fedoraproject/MediaWriter.desktop/c3cef017f3027dbf4d6b42ce15dfc311/icons/128x128/org.fedoraproject.MediaWriter.desktop.png",
+    "license": "GPL-2.0+",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "5.3.2",
+        "sourceUrl": "https://flathub.org/apps/org.fedoraproject.MediaWriter",
+        "installCommand": "flatpak install flathub org.fedoraproject.MediaWriter"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.fedoraproject.MediaWriter",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Jan Grulich",
+      "licenseDetail": "GPL-2.0+",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/fedoraproject/MediaWriter.desktop/c3cef017f3027dbf4d6b42ce15dfc311/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/org/fedoraproject/MediaWriter.desktop/c3cef017f3027dbf4d6b42ce15dfc311/screenshots/image-2_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-io-missioncenter-missioncenter",
+    "name": "Mission Center",
+    "summary": "Mission Center，用于系统查看、配置、维护或备份。",
+    "description": "Mission Center 用于系统查看、配置、维护或备份。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Monitor system resource usage。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "system",
+    "websiteUrl": "https://missioncenter.io",
+    "iconUrl": "https://dl.flathub.org/media/io/missioncenter/MissionCenter/7794bb57afc07c0aeeaf1a88f93f0f62/icons/128x128/io.missioncenter.MissionCenter.png",
+    "license": "GPL-3.0-or-later",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.2.0",
+        "sourceUrl": "https://flathub.org/apps/io.missioncenter.MissionCenter",
+        "installCommand": "flatpak install flathub io.missioncenter.MissionCenter"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/io.missioncenter.MissionCenter",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Mission Center Developers",
+      "licenseDetail": "GPL-3.0-or-later",
+      "screenshots": [
+        "https://dl.flathub.org/media/io/missioncenter/MissionCenter/7794bb57afc07c0aeeaf1a88f93f0f62/screenshots/image-1_1248x857@1.png",
+        "https://dl.flathub.org/media/io/missioncenter/MissionCenter/7794bb57afc07c0aeeaf1a88f93f0f62/screenshots/image-2_1248x857@1.png",
+        "https://dl.flathub.org/media/io/missioncenter/MissionCenter/7794bb57afc07c0aeeaf1a88f93f0f62/screenshots/image-3_1248x857@1.png",
+        "https://dl.flathub.org/media/io/missioncenter/MissionCenter/7794bb57afc07c0aeeaf1a88f93f0f62/screenshots/image-4_1248x810@1.png",
+        "https://dl.flathub.org/media/io/missioncenter/MissionCenter/7794bb57afc07c0aeeaf1a88f93f0f62/screenshots/image-5_1248x857@1.png",
+        "https://dl.flathub.org/media/io/missioncenter/MissionCenter/7794bb57afc07c0aeeaf1a88f93f0f62/screenshots/image-6_1248x857@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-io-github-flattool-warehouse",
+    "name": "Warehouse",
+    "summary": "Warehouse，用于系统查看、配置、维护或备份。",
+    "description": "Warehouse 用于系统查看、配置、维护或备份。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Manage all things Flatpak。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "system",
+    "websiteUrl": "https://github.com/flattool/warehouse",
+    "iconUrl": "https://dl.flathub.org/media/io/github/flattool.Warehouse.desktop/e0c756d408a1a2aa2653a7f78004e6b4/icons/128x128/io.github.flattool.Warehouse.desktop.png",
+    "license": "GPL-3.0-only",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "2.2.0",
+        "sourceUrl": "https://flathub.org/apps/io.github.flattool.Warehouse",
+        "installCommand": "flatpak install flathub io.github.flattool.Warehouse"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/io.github.flattool.Warehouse",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Heliguy",
+      "licenseDetail": "GPL-3.0-only",
+      "screenshots": [
+        "https://dl.flathub.org/media/io/github/flattool.Warehouse.desktop/e0c756d408a1a2aa2653a7f78004e6b4/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/io/github/flattool.Warehouse.desktop/e0c756d408a1a2aa2653a7f78004e6b4/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/io/github/flattool.Warehouse.desktop/e0c756d408a1a2aa2653a7f78004e6b4/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/io/github/flattool.Warehouse.desktop/e0c756d408a1a2aa2653a7f78004e6b4/screenshots/image-4_orig.png",
+        "https://dl.flathub.org/media/io/github/flattool.Warehouse.desktop/e0c756d408a1a2aa2653a7f78004e6b4/screenshots/image-5_orig.png",
+        "https://dl.flathub.org/media/io/github/flattool.Warehouse.desktop/e0c756d408a1a2aa2653a7f78004e6b4/screenshots/image-6_orig.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-io-github-ilya-zlobintsev-lact",
+    "name": "LACT",
+    "summary": "LACT，用于系统查看、配置、维护或备份。",
+    "description": "LACT 用于系统查看、配置、维护或备份。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Control your graphics cards。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "system",
+    "websiteUrl": "https://github.com/ilya-zlobintsev/LACT",
+    "iconUrl": "https://dl.flathub.org/media/io/github/ilya_zlobintsev.LACT/dd8395e616ee23884ac69a90e13ae958/icons/128x128/io.github.ilya_zlobintsev.LACT.png",
+    "license": "MIT",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "0.10.1",
+        "sourceUrl": "https://flathub.org/apps/io.github.ilya_zlobintsev.LACT",
+        "installCommand": "flatpak install flathub io.github.ilya_zlobintsev.LACT"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/io.github.ilya_zlobintsev.LACT",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Ilya Zlobintsev",
+      "licenseDetail": "MIT",
+      "screenshots": [
+        "https://dl.flathub.org/media/io/github/ilya_zlobintsev.LACT/dd8395e616ee23884ac69a90e13ae958/screenshots/image-1_orig.png",
+        "https://dl.flathub.org/media/io/github/ilya_zlobintsev.LACT/dd8395e616ee23884ac69a90e13ae958/screenshots/image-2_orig.png",
+        "https://dl.flathub.org/media/io/github/ilya_zlobintsev.LACT/dd8395e616ee23884ac69a90e13ae958/screenshots/image-3_orig.png",
+        "https://dl.flathub.org/media/io/github/ilya_zlobintsev.LACT/dd8395e616ee23884ac69a90e13ae958/screenshots/image-4_1248x748@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-com-brave-browser",
+    "name": "Brave",
+    "summary": "Brave，用于网络、远程连接或文件传输。",
+    "description": "Brave 用于网络、远程连接或文件传输。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Fast Internet, AI, Adblock。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "network",
+    "websiteUrl": "https://brave.com",
+    "iconUrl": "https://dl.flathub.org/media/com/brave/Browser/0a789bdd7956816daec54987a0539216/icons/128x128/com.brave.Browser.png",
+    "license": "MPL-2.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.94.121",
+        "sourceUrl": "https://flathub.org/apps/com.brave.Browser",
+        "installCommand": "flatpak install flathub com.brave.Browser"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/com.brave.Browser",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Brave Software",
+      "licenseDetail": "MPL-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/com/brave/Browser/0a789bdd7956816daec54987a0539216/screenshots/image-1_1248x877@1.png",
+        "https://dl.flathub.org/media/com/brave/Browser/0a789bdd7956816daec54987a0539216/screenshots/image-2_1248x789@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-org-telegram-desktop",
+    "name": "Telegram",
+    "summary": "Telegram，用于网络、远程连接或文件传输。",
+    "description": "Telegram 用于网络、远程连接或文件传输。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：New era of messaging。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "network",
+    "websiteUrl": "https://desktop.telegram.org/",
+    "iconUrl": "https://dl.flathub.org/media/org/telegram/desktop/6de0c57224464a5e26eb7d0c4632b5d5/icons/128x128/org.telegram.desktop.png",
+    "license": "GPL-3.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "7.1.5",
+        "sourceUrl": "https://flathub.org/apps/org.telegram.desktop",
+        "installCommand": "flatpak install flathub org.telegram.desktop"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/org.telegram.desktop",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Telegram FZ-LLC",
+      "licenseDetail": "GPL-3.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/org/telegram/desktop/6de0c57224464a5e26eb7d0c4632b5d5/screenshots/image-1_1248x862@1.png",
+        "https://dl.flathub.org/media/org/telegram/desktop/6de0c57224464a5e26eb7d0c4632b5d5/screenshots/image-2_1248x780@1.png",
+        "https://dl.flathub.org/media/org/telegram/desktop/6de0c57224464a5e26eb7d0c4632b5d5/screenshots/image-3_1248x780@1.png",
+        "https://dl.flathub.org/media/org/telegram/desktop/6de0c57224464a5e26eb7d0c4632b5d5/screenshots/image-4_1248x780@1.png",
+        "https://dl.flathub.org/media/org/telegram/desktop/6de0c57224464a5e26eb7d0c4632b5d5/screenshots/image-5_1248x780@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  },
+  {
+    "slug": "flathub-app-zen-browser-zen",
+    "name": "Zen",
+    "summary": "Zen，用于网络、远程连接或文件传输。",
+    "description": "Zen 用于网络、远程连接或文件传输。可通过 Flathub 在支持 Flatpak 的 Linux 发行版上安装。\n\nFlathub 条目用途摘要：Stay focused, browse faster。安装前请核对开发者、权限、数据保存位置与项目主页；功能、界面和版本以项目及 AppStream 元数据为准。",
+    "category": "network",
+    "websiteUrl": "https://zen-browser.app",
+    "iconUrl": "https://dl.flathub.org/media/app/zen_browser/zen/d3959dbbd3ec01a2875c559919f6fcf5/icons/128x128/app.zen_browser.zen.png",
+    "license": "MPL-2.0",
+    "channels": [
+      {
+        "name": "Flathub",
+        "packageType": "Flatpak",
+        "version": "1.22b",
+        "sourceUrl": "https://flathub.org/apps/app.zen_browser.zen",
+        "installCommand": "flatpak install flathub app.zen_browser.zen"
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://flathub.org/apps/app.zen_browser.zen",
+      "checkedAt": "2026-09-10T00:00:00Z",
+      "developer": "Zen Team",
+      "licenseDetail": "MPL-2.0",
+      "screenshots": [
+        "https://dl.flathub.org/media/app/zen_browser/zen/d3959dbbd3ec01a2875c559919f6fcf5/screenshots/image-1_1248x861@1.png"
+      ],
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "Flathub 标记该发布者已验证；仍请在安装前检查权限与来源。",
+        "en": "Flathub marks the publisher as verified; still review permissions and sources before installation."
+      }
+    }
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "slug": "qq",
+    "iconUrl": "/media/apps/qq-official.png",
+    "screenshots": [
+      "/media/apps/qq-6.png"
+    ]
+  },
+  {
+    "slug": "wechat",
+    "iconUrl": "/media/apps/wechat-official.png",
+    "screenshots": [
+      "https://res.wx.qq.com/a/wx_fed/assets/res/OTE0YTAw.png"
+    ]
+  },
+  {
+    "slug": "wechat-devtools",
+    "iconUrl": "/media/apps/wechat-official.png",
+    "screenshots": []
+  },
+  {
+    "slug": "wps-office",
+    "iconUrl": "/media/apps/wps-office-official.svg",
+    "screenshots": [
+      "/media/apps/wps-office-1.png"
+    ]
+  },
+  {
+    "slug": "dingtalk",
+    "iconUrl": "/media/apps/dingtalk-official.png",
+    "screenshots": [
+      "https://img.alicdn.com/imgextra/i2/O1CN01s79szN1caddZJYriN_!!6000000003617-2-tps-1330-880.png",
+      "https://img.alicdn.com/imgextra/i1/O1CN01Y1aLEv1S2c4bpNAsT_!!6000000002189-2-tps-1300-880.png",
+      "https://img.alicdn.com/imgextra/i2/O1CN013pFRTi1PPZ4SdN15u_!!6000000001833-2-tps-1330-880.png",
+      "https://img.alicdn.com/imgextra/i3/O1CN01NgRnEA1QpV1Y68R46_!!6000000002025-2-tps-1330-880.png"
+    ]
+  },
+  {
+    "slug": "feishu",
+    "iconUrl": "/media/apps/feishu-official.png",
+    "screenshots": []
+  },
+  {
+    "slug": "netease-cloud-music",
+    "iconUrl": "/media/apps/netease-cloud-music-official.png",
+    "screenshots": []
+  },
+  {
+    "slug": "baidu-netdisk",
+    "iconUrl": "/media/apps/baidu-netdisk-official.png",
+    "screenshots": []
+  },
+  {
+    "slug": "signal",
+    "iconUrl": "/media/apps/signal-official.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/signal/Signal/efbd43086cc0614aeb79af419452eb9a/screenshots/image-1_orig.png"
+    ]
+  },
+  {
+    "slug": "google-chrome",
+    "iconUrl": "/media/apps/google-chrome-official.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/google/Chrome/e9625920e8ddd8b60e06fd7100b8d3bb/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/com/google/Chrome/e9625920e8ddd8b60e06fd7100b8d3bb/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/com/google/Chrome/e9625920e8ddd8b60e06fd7100b8d3bb/screenshots/image-3_orig.png"
+    ]
+  },
+  {
+    "slug": "docker-desktop",
+    "iconUrl": "/media/apps/docker-desktop-official.png",
+    "screenshots": [
+      "https://docs.docker.com/images/thumbnail.webp"
+    ]
+  },
+  {
+    "slug": "proton-vpn",
+    "iconUrl": "/media/apps/proton-vpn-official.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/protonvpn/www/902c2e5d8d5302e7fea1b29016fc7757/screenshots/image-1_orig.png"
+    ]
+  },
+  {
+    "slug": "spotify",
+    "iconUrl": "/media/apps/spotify-official.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/spotify/Client/2be38d678bbcc0e04cec0c19c60a80fe/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/com/spotify/Client/2be38d678bbcc0e04cec0c19c60a80fe/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/com/spotify/Client/2be38d678bbcc0e04cec0c19c60a80fe/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/com/spotify/Client/2be38d678bbcc0e04cec0c19c60a80fe/screenshots/image-4_orig.png"
+    ]
+  },
+  {
+    "slug": "discord",
+    "iconUrl": "/media/apps/discord-official.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/discordapp/Discord/bf53f3a5ea595d82659f2ef73fbd51f7/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/com/discordapp/Discord/bf53f3a5ea595d82659f2ef73fbd51f7/screenshots/image-2_orig.png"
+    ]
+  },
+  {
+    "slug": "slack",
+    "iconUrl": "/media/apps/slack-official.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/slack/Slack/eeada769fada577a5ccd323f891cae71/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/com/slack/Slack/eeada769fada577a5ccd323f891cae71/screenshots/image-2_orig.png"
+    ]
+  },
+  {
+    "slug": "jetbrains-ides",
+    "iconUrl": "/media/apps/jetbrains-ides-official.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/jetbrains/IntelliJ-IDEA-Community/e07ee33d43eb28d5220f6c361931a3e8/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/com/jetbrains/IntelliJ-IDEA-Community/e07ee33d43eb28d5220f6c361931a3e8/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/com/jetbrains/IntelliJ-IDEA-Community/e07ee33d43eb28d5220f6c361931a3e8/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/com/jetbrains/IntelliJ-IDEA-Community/e07ee33d43eb28d5220f6c361931a3e8/screenshots/image-4_orig.png",
+      "https://dl.flathub.org/media/com/jetbrains/IntelliJ-IDEA-Community/e07ee33d43eb28d5220f6c361931a3e8/screenshots/image-5_orig.png"
+    ]
+  },
+  {
+    "slug": "zoom",
+    "iconUrl": "/media/apps/zoom-official.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/us/zoom/Zoom/bad8e8668f794234d21019662f46a305/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/us/zoom/Zoom/bad8e8668f794234d21019662f46a305/screenshots/image-2_orig.png"
+    ]
+  },
+  {
+    "slug": "teamviewer",
+    "iconUrl": "/media/apps/teamviewer-official.png",
+    "screenshots": [
+      "https://teamviewer.scene7.com/is/image/teamviewergmbh/product-teamviewer-remote-support-banner?fmt=png-alpha&dpr=off"
+    ]
+  },
+  {
+    "slug": "anydesk",
+    "iconUrl": "/media/apps/anydesk-official.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/anydesk/Anydesk.desktop/54dd5bdde68faa95e8e0d769e1bc9c68/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/com/anydesk/Anydesk.desktop/54dd5bdde68faa95e8e0d769e1bc9c68/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/com/anydesk/Anydesk.desktop/54dd5bdde68faa95e8e0d769e1bc9c68/screenshots/image-3_orig.png"
+    ]
+  },
+  {
+    "slug": "dropbox",
+    "iconUrl": "/media/apps/dropbox-official.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/dropbox/Client.desktop/f98962bd89d689cb237ebec7ae77d8af/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/com/dropbox/Client.desktop/f98962bd89d689cb237ebec7ae77d8af/screenshots/image-2_orig.png"
+    ]
+  },
+  {
+    "slug": "chatgpt-desktop",
+    "iconUrl": "/media/apps/chatgpt-desktop-official.png",
+    "screenshots": []
+  },
+  {
+    "slug": "qoder",
+    "iconUrl": "",
+    "screenshots": [
+      "https://img.alicdn.com/imgextra/i3/O1CN01wVhf76tJE1I4s7RM_!!6000000005066-0-tps-2400-1260.jpg",
+      "https://img.alicdn.com/imgextra/i1/O1CN010vyJYe95doH2V5OS_!!6000000001987-2-tps-1232-344.png",
+      "https://img.alicdn.com/imgextra/i2/O1CN01ujLij0k3MQH2V5OS_!!6000000000850-2-tps-1232-344.png"
+    ]
+  },
+  {
+    "slug": "workbuddy",
+    "iconUrl": "",
+    "screenshots": []
+  },
+  {
+    "slug": "tencent-meeting",
+    "iconUrl": "/media/apps/tencent-meeting-official.png",
+    "screenshots": [
+      "https://cdn.meeting.tencent.com/pro/396cd875016bbca98c7ea3e2e4e64873.png",
+      "https://cdn.meeting.tencent.com/pro/MzE3OGE1MjUtNDRjNi00ZjAyLTgxODYtOGEyM2I3M2IzNDcw.png",
+      "https://cdn.meeting.tencent.com/pro/eac77744c5f6af668717396e87bd2a39.png",
+      "https://cdn.meeting.tencent.com/pro/158fe6e13afc7552cb3c4012ecde9c96.jpg"
+    ]
+  },
+  {
+    "slug": "youdao-note",
+    "iconUrl": "/media/apps/youdao-note-official.png",
+    "screenshots": [
+      "https://note.youdao.com/_nuxt/img/download-2.c8523d3.png",
+      "https://note.youdao.com/_nuxt/img/ai1.303dc96.png",
+      "https://note.youdao.com/_nuxt/img/ai2.a6d5645.png",
+      "https://note.youdao.com/_nuxt/img/ai3.a2666c6.png"
+    ]
+  },
+  {
+    "slug": "youdao-dictionary",
+    "iconUrl": "/media/apps/youdao-dictionary-official.png",
+    "screenshots": [
+      "https://ydlunacommon-cdn.nosdn.127.net/80e7122dbd50411d49c53cd60e3e0136.png"
+    ]
+  },
+  {
+    "slug": "sogou-input",
+    "iconUrl": "/media/apps/sogou-input-official.png",
+    "screenshots": []
+  },
+  {
+    "slug": "tauon-music-box",
+    "iconUrl": "https://tauonmusicbox.rocks/_astro/tauon.BZHSL_vZ.svg",
+    "screenshots": [
+      "https://tauonmusicbox.rocks/_astro/scr.C0AQBHoy_ZkxhJy.webp",
+      "https://tauonmusicbox.rocks/_astro/vul.C7pFDUpv_1pJw7U.webp",
+      "https://tauonmusicbox.rocks/_astro/cgal.Ghj_oXwz_IqToe.webp"
+    ]
+  }
+]

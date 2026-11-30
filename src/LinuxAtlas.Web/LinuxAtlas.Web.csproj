@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup><TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><UserSecretsId>linuxatlas-local-20260907</UserSecretsId></PropertyGroup>
+  <ItemGroup><PackageReference Include="Npgsql" Version="10.0.0" /></ItemGroup>
+  <ItemGroup><Content Include="Infrastructure/*.sql" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" /></ItemGroup>
+  <ItemGroup><Content Update="Seed/*.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" /></ItemGroup>
+  <ItemGroup><Content Update="keys/**" CopyToPublishDirectory="Never" /><None Update="key-*.xml" CopyToPublishDirectory="Never" /></ItemGroup>
+</Project>

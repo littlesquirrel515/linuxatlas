@@ -1,0 +1,8 @@
+[
+  {
+    "slug":"linux-affinity-installer",
+    "name":"AffinityOnLinux · Linux Affinity Installer",
+    "summary":"Community Wine setup for Affinity, not an official native Linux release; future development has been halted",
+    "description":"Linux Affinity Installer (AffinityOnLinux) is a community setup tool for running Affinity through Wine. It is not an official Affinity product or a native Linux port.\n\n## Installation and compatibility\n\nThe Python/PyQt6 interface assists with dependencies, Wine configuration, installation and troubleshooting. Upstream also provides an AppImage. Wine 10.10 in the release label identifies the compatibility bundle, not the Affinity application version. Read the upstream guide and inspect scripts before running them: setup can modify system dependencies and request administrator permissions. Obtain Affinity through official channels under its applicable terms.\n\n## Maintenance\n\nAt this check, the upstream README announces that future development has been stopped. GPU acceleration and application compatibility vary; test project copies, fonts and exports before relying on it. A standard installer license has not been confirmed; Affinity remains subject to its own proprietary terms.\n\n[GUI guide](https://github.com/ryzendew/Linux-Affinity-Installer/blob/main/Guide/GUI-Installer-Guide.md) · [System requirements](https://github.com/ryzendew/Linux-Affinity-Installer/blob/main/docs/SYSTEM-REQUIREMENTS.md) · [Known issues](https://github.com/ryzendew/Linux-Affinity-Installer/blob/main/docs/Known-issues.md)"
+  }
+]

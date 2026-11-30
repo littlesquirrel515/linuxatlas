@@ -1,0 +1,511 @@
+[
+  {
+    "kind": "page",
+    "slug": "about",
+    "title": "关于 Linux Atlas",
+    "summary": "让 Linux 软件、资讯和入门资料更容易找到。",
+    "body": "Linux Atlas 是一个独立的 Linux 软件目录与资讯项目。我们按用途整理软件，说明安装来源，并为入门用户连接到项目与发行版官方文档。\n\n收录一款软件并不表示我们是其开发者、官方合作伙伴或安全认证机构。站内同时可能包含开源和专有软件，具体许可、价格与服务条件以原项目说明为准。\n\n我们的目标是维护有来源、可纠错的信息。你可以通过联系页面提交软件建议、失效链接或资料纠正。",
+    "topic": "",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [
+      {
+        "label": "浏览软件目录",
+        "url": "https://flathub.org/"
+      }
+    ],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "page",
+    "slug": "contact",
+    "title": "联系我们",
+    "summary": "软件收录、资料纠错、内容建议与合作咨询。",
+    "body": "可以通过本页反馈表单联系项目维护者。消息会保存到管理后台，不会公开展示；若希望收到回复，请填写可联系的邮箱。\n\n提交软件请附项目官网、Linux 安装入口及用途说明；报告错误请附本站页面地址和可核对的原始来源。请勿提交密码、访问令牌或其他敏感凭据。\n\n我们会在人工查看后处理反馈，目前不承诺固定回复时限。",
+    "topic": "",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "page",
+    "slug": "privacy",
+    "title": "隐私说明",
+    "summary": "说明当前版本实际收集和使用的信息。",
+    "body": "浏览软件与资讯无需注册。管理员和投稿账号登录使用必要的会话 Cookie，提交表单时使用防跨站请求伪造的安全 Cookie。当前版本未接入广告追踪、第三方流量分析或营销订阅。\n\n联系表单保存你填写的称呼、可选邮箱、主题、消息和提交时间，仅供管理员处理反馈。投稿申请保存称呼、邮箱、申请角色、可选作品链接、申请说明及审核结果；获批账号保存用户名、显示名称、邮箱、角色和密码哈希。投稿记录保存作者、内容标识、状态、审核意见和时间。请勿填写不必要的个人信息；本版没有自动到期删除机制。\n\n密码只保存哈希，不保存明文。一次性邀请只保存令牌摘要，使用后失效，并在7天后过期。应用记录必要的错误和操作审计信息；实际部署的服务器或反向代理可能产生运行日志，具体保存周期由运营者配置。\n\n部分软件媒体由本站静态提供，其他外部图片与链接可能联系相应提供者。本网站设置不发送图片请求的来源页面信息。访问外部文档、官网和新闻原文后，适用目标站点的隐私规则。\n\n你可以通过联系页面提出反馈、投稿申请或账号信息的查询、更正或删除请求。隐私说明将随功能和部署方式变化更新。",
+    "topic": "",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "page",
+    "slug": "terms",
+    "title": "使用说明与免责声明",
+    "summary": "了解资料用途、外部链接和软件安装边界。",
+    "body": "本站提供软件资料、原创简短导读及外部来源导航。软件由各自开发者或发行渠道提供，本网站不托管安装包，也不远程操作你的设备。\n\n条目可能随上游更新而变化。安装前请核对发行版版本、硬件架构、维护者与下载来源，重要操作前做好备份。页面展示的安装命令由使用者自行决定是否执行。\n\n软件名称、图标及相关商标属于相应权利人，引用用于识别对应项目。站点收录不代表官方授权、合作关系或质量保证。\n\n如发现错误、失效链接或权利问题，请使用联系页面提交具体页面、问题说明和相关依据。",
+    "topic": "",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "page",
+    "slug": "editorial",
+    "title": "编辑与来源规范",
+    "summary": "坚持来源可追溯，区分资讯、导读和资料。",
+    "body": "资讯优先引用项目公告、官方发布说明和发行版博客。每篇资讯标注来源、原文日期和本站收录日期，读者可以直接访问原文核对。\n\n本站编写简短摘要及面向 Linux 用户的提示，不以整篇搬运替代原站内容。开发计划、测试版本与正式发布需要明确区分；原文发布时间不等于你所用发行版已经提供更新。\n\n初始资讯是有日期的历史收录，网站不会自动把旧文章改成今天的新消息。日常更新由管理员在后台编辑、核对并发布；当前没有无人值守的自动新闻采集。\n\n软件图标、截图和元数据保留来源标识。赞助或商业合作内容如日后引入，应明确标注，避免与独立编辑推荐混淆。",
+    "topic": "",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "page",
+    "slug": "submission",
+    "title": "软件收录与纠错",
+    "summary": "帮助我们维护准确、有用的软件目录。",
+    "body": "建议收录时，请提供软件名称、官网、Linux 安装来源、主要用途及许可证说明。可附截图来源与官方文档入口，但不要上传他人的私密信息。\n\n我们优先整理面向用户的软件。发行版、包格式与应用本身分开记录；同一个应用可以有多个安装来源。录入来源时应说明维护者，不将社区打包直接写成上游官方维护。\n\n纠错请指出具体页面和字段，并提供可核验的原始链接。维护者审核后更新；提交反馈不等于自动收录或发布。",
+    "topic": "",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "distro",
+    "slug": "ubuntu",
+    "title": "Ubuntu",
+    "summary": "从官方桌面指南开始，按已安装版本查找设置和软件管理说明。",
+    "body": "适合先熟悉图形桌面、软件中心和系统设置。查找说明时先确认自己使用的 Ubuntu 版本，升级系统前查看对应版本的发布说明。",
+    "topic": "发行版文档",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [
+      {
+        "label": "官方文档",
+        "url": "https://help.ubuntu.com/"
+      },
+      {
+        "label": "安装与移除软件",
+        "url": "https://help.ubuntu.com/stable/ubuntu-help/addremove.html.en"
+      },
+      {
+        "label": "下载入口",
+        "url": "https://ubuntu.com/download/desktop"
+      }
+    ],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "distro",
+    "slug": "fedora",
+    "title": "Fedora",
+    "summary": "先确认使用 Workstation、KDE 或 Atomic 等哪种版本。",
+    "body": "Fedora 不同版本的系统维护方式可能不同。先从官方文档找到对应版本，再查安装、更新与 Flatpak 说明；不要把传统包管理步骤直接套到所有 Atomic 系统上。",
+    "topic": "发行版文档",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [
+      {
+        "label": "官方文档入口",
+        "url": "https://docs.fedoraproject.org/"
+      },
+      {
+        "label": "官方桌面下载",
+        "url": "https://fedoraproject.org/workstation/"
+      }
+    ],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "distro",
+    "slug": "linux-mint",
+    "title": "Linux Mint",
+    "summary": "安装、驱动、语言和系统快照都有集中的官方入门入口。",
+    "body": "先阅读安装指南中的版本选择和镜像校验。首次进入桌面后，按指南检查硬件驱动与语言支持，并了解系统快照的范围。",
+    "topic": "发行版文档",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [
+      {
+        "label": "官方安装指南",
+        "url": "https://linuxmint-installation-guide.readthedocs.io/en/latest/"
+      },
+      {
+        "label": "硬件驱动",
+        "url": "https://linuxmint-installation-guide.readthedocs.io/en/latest/drivers.html"
+      },
+      {
+        "label": "系统快照",
+        "url": "https://linuxmint-installation-guide.readthedocs.io/en/latest/timeshift.html"
+      }
+    ],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "distro",
+    "slug": "debian",
+    "title": "Debian",
+    "summary": "从安装指南、FAQ和 Debian Reference 逐步了解系统。",
+    "body": "Debian 文档入口区分安装、参考手册和版本发布说明。安装时核对目标硬件架构；需要升级时先查看对应版本的升级注意事项。",
+    "topic": "发行版文档",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [
+      {
+        "label": "官方文档",
+        "url": "https://www.debian.org/doc/"
+      },
+      {
+        "label": "安装指南",
+        "url": "https://www.debian.org/releases/stable/installmanual"
+      },
+      {
+        "label": "发行说明",
+        "url": "https://www.debian.org/releases/stable/releasenotes"
+      }
+    ],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "distro",
+    "slug": "arch",
+    "title": "Arch Linux",
+    "summary": "适合愿意阅读安装与系统维护说明的用户。",
+    "body": "ArchWiki 按任务提供详细说明。安装前先完整阅读官方安装指南，并理解自己执行的分区和安装命令；系统维护应结合官方新闻与 Wiki 说明。",
+    "topic": "发行版文档",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [
+      {
+        "label": "官方安装指南",
+        "url": "https://wiki.archlinux.org/title/Installation_guide"
+      },
+      {
+        "label": "维护建议",
+        "url": "https://wiki.archlinux.org/title/System_maintenance"
+      },
+      {
+        "label": "官方新闻",
+        "url": "https://archlinux.org/news/"
+      }
+    ],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "distro",
+    "slug": "opensuse",
+    "title": "openSUSE",
+    "summary": "先区分 Leap 与 Tumbleweed，再选择对应文档。",
+    "body": "不同版本的发布和更新方式不同。安装、快照与回滚请从官方文档进入，并核对手册是否适用于当前系统版本。",
+    "topic": "发行版文档",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [
+      {
+        "label": "官方文档",
+        "url": "https://doc.opensuse.org/"
+      },
+      {
+        "label": "Tumbleweed 入口",
+        "url": "https://get.opensuse.org/tumbleweed/"
+      },
+      {
+        "label": "Leap 入口",
+        "url": "https://get.opensuse.org/leap/"
+      }
+    ],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "distro",
+    "slug": "pop-os",
+    "title": "Pop!_OS",
+    "summary": "通过 System76 的支持页面查安装与设备相关问题。",
+    "body": "先按设备和 Pop!_OS 版本选择帮助文章。驱动、桌面功能和系统恢复步骤可能随版本变化，以当前支持文档为准。",
+    "topic": "发行版文档",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [
+      {
+        "label": "System76 官方支持",
+        "url": "https://system76.com/support/"
+      },
+      {
+        "label": "Pop!_OS 项目入口",
+        "url": "https://system76.com/pop/"
+      }
+    ],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "distro",
+    "slug": "zorin",
+    "title": "Zorin OS",
+    "summary": "按安装、软件和硬件主题访问官方帮助。",
+    "body": "适合通过图形化帮助熟悉桌面。先确认所用版本，再查看对应的应用安装和硬件排查说明；具体系统需求请查看官网。",
+    "topic": "发行版文档",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [
+      {
+        "label": "官方帮助",
+        "url": "https://help.zorin.com/"
+      },
+      {
+        "label": "安装指南",
+        "url": "https://help.zorin.com/docs/getting-started/install-zorin-os/"
+      },
+      {
+        "label": "下载与版本",
+        "url": "https://zorin.com/os/"
+      }
+    ],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "guide",
+    "slug": "choose-distro",
+    "title": "01 · 先选择适合自己的发行版",
+    "summary": "按设备、维护方式和使用习惯缩小范围。",
+    "body": "先列出必须使用的软件和设备，再选择发行版。阅读其硬件要求，尽可能用 Live USB 或虚拟机体验。进入安装环节前，先确认备份与磁盘分区计划。",
+    "topic": "开始之前",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [
+      {
+        "label": "Ubuntu 桌面",
+        "url": "https://ubuntu.com/desktop"
+      },
+      {
+        "label": "Linux Mint 安装前选择",
+        "url": "https://linuxmint-installation-guide.readthedocs.io/en/latest/choose.html"
+      },
+      {
+        "label": "Fedora Workstation",
+        "url": "https://fedoraproject.org/workstation/"
+      }
+    ],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "guide",
+    "slug": "verify-iso",
+    "title": "02 · 下载并校验安装镜像",
+    "summary": "从官方入口下载，按指南校验镜像完整性。",
+    "body": "从发行版官网进入下载页，按对应指南验证校验值和签名。镜像名称、版本与硬件架构需要相互对应；下载完成不等于已经完成完整性验证。",
+    "topic": "开始之前",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [
+      {
+        "label": "Linux Mint 镜像校验",
+        "url": "https://linuxmint-installation-guide.readthedocs.io/en/latest/verify.html"
+      },
+      {
+        "label": "Debian 安装指南",
+        "url": "https://www.debian.org/releases/stable/installmanual"
+      }
+    ],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "guide",
+    "slug": "backup-first",
+    "title": "03 · 安装前备份，安装后验证恢复",
+    "summary": "个人文件备份与系统快照解决不同的问题。",
+    "body": "安装或调整分区前，将重要资料备份到独立位置并确认可读取。系统快照不应被当作所有个人文件的唯一备份；配置完成后，实际尝试恢复一个测试文件。",
+    "topic": "安装与维护",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [
+      {
+        "label": "Linux Mint 系统快照",
+        "url": "https://linuxmint-installation-guide.readthedocs.io/en/latest/timeshift.html"
+      },
+      {
+        "label": "Déjà Dup 项目帮助入口",
+        "url": "https://dejadup.org/"
+      }
+    ],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "guide",
+    "slug": "install-apps",
+    "title": "04 · 先用软件中心，再理解安装来源",
+    "summary": "识别发行版仓库、Flatpak 和上游下载的区别。",
+    "body": "先在系统软件中心搜索需要的应用。选择额外来源时查看维护者、更新时间和适用系统。不要仅因为版本号较大就替换安装来源；同一应用的不同包可能有不同权限和配置位置。",
+    "topic": "软件安装",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [
+      {
+        "label": "Ubuntu 软件安装",
+        "url": "https://help.ubuntu.com/stable/ubuntu-help/addremove.html.en"
+      },
+      {
+        "label": "Flatpak 使用说明",
+        "url": "https://docs.flatpak.org/en/latest/using-flatpak.html"
+      },
+      {
+        "label": "Flathub 各发行版设置",
+        "url": "https://flathub.org/setup"
+      }
+    ],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "guide",
+    "slug": "drivers-language",
+    "title": "05 · 驱动、输入法和语言设置",
+    "summary": "先确定发行版与设备，再进入对应帮助。",
+    "body": "遇到显卡、无线网络或输入法问题时，先记录系统版本和设备型号。优先按照发行版的驱动与语言说明操作；不同桌面环境的设置入口可能不同。",
+    "topic": "桌面使用",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [
+      {
+        "label": "Linux Mint 驱动指南",
+        "url": "https://linuxmint-installation-guide.readthedocs.io/en/latest/drivers.html"
+      },
+      {
+        "label": "Linux Mint 语言支持",
+        "url": "https://linuxmint-installation-guide.readthedocs.io/en/latest/locales.html"
+      },
+      {
+        "label": "Ubuntu 桌面帮助",
+        "url": "https://help.ubuntu.com/stable/ubuntu-help/"
+      }
+    ],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "guide",
+    "slug": "ask-for-help",
+    "title": "06 · 遇到问题，带上可复现的信息",
+    "summary": "准确描述问题能让求助更有效。",
+    "body": "记录发行版、桌面环境、软件版本、安装来源和复现步骤。报错日志先去掉令牌、密码、邮箱等私密内容。软件本身的问题优先进入上游支持渠道，系统安装问题优先使用发行版社区。",
+    "topic": "排查问题",
+    "sourceUrl": "",
+    "sourceName": "",
+    "sourcePublishedAt": null,
+    "links": [
+      {
+        "label": "Debian 支持入口",
+        "url": "https://www.debian.org/support"
+      },
+      {
+        "label": "ArchWiki",
+        "url": "https://wiki.archlinux.org/"
+      },
+      {
+        "label": "System76 支持",
+        "url": "https://system76.com/support/"
+      }
+    ],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "news",
+    "slug": "kde-gear-2608",
+    "title": "KDE Gear 26.08 发布：文档与创作工具迎来更新",
+    "summary": "官方公告介绍了 Okular、Dolphin 和 Kdenlive 等应用的改进。",
+    "body": "KDE 于 2026 年 8 月 20 日发布 Gear 26.08。公告涵盖文档阅读、文件管理和视频编辑等日常工作流。\n\n对普通用户而言，可先查看自己常用应用的变化，再通过现有软件来源确认更新是否可用。KDE 也提醒，各发行版的软件包到达时间可能不同。",
+    "topic": "应用更新",
+    "sourceUrl": "https://kde.org/announcements/gear/26.08.0/",
+    "sourceName": "KDE 官方公告",
+    "sourcePublishedAt": "2026-08-20T00:00:00Z",
+    "links": [],
+    "relatedApplicationId": null,
+    "status": "published",
+    "relatedSlug": "kdenlive"
+  },
+  {
+    "kind": "news",
+    "slug": "gimp-august-2026",
+    "title": "GIMP 发布 2026 年 8 月开发进展",
+    "summary": "团队介绍面向未来 GIMP 3.4 的开发工作。",
+    "body": "GIMP 团队在 8 月开发报告中分享了下一阶段的工作进展。\n\n这是一篇开发状态更新，不能将其中提及的计划直接当作当前稳定版功能。希望跟进功能细节的读者可阅读原文；日常使用者仍应核对自己的软件来源和稳定版说明。",
+    "topic": "开发动态",
+    "sourceUrl": "https://www.gimp.org/news/2026/08/16/dev-update-august-2026/",
+    "sourceName": "GIMP 官方新闻",
+    "sourcePublishedAt": "2026-08-15T22:00:00Z",
+    "links": [],
+    "relatedApplicationId": null,
+    "status": "published",
+    "relatedSlug": "gimp"
+  },
+  {
+    "kind": "news",
+    "slug": "mint-july-2026",
+    "title": "Linux Mint 月报：分享硬件支持与桌面改进进展",
+    "summary": "7 月月报于 8 月发布，涉及 HWE 镜像和正在开发的管理功能。",
+    "body": "Linux Mint 在这篇月报中介绍了新的 HWE 镜像，并展示系统管理、内核管理和输入法相关工作。\n\n月报明确包含进行中的开发和下一版本规划。用户应区分已经可下载的内容与预览中的功能，再查看所用版本的实际更新。",
+    "topic": "发行版",
+    "sourceUrl": "https://blog.linuxmint.com/?p=5050",
+    "sourceName": "Linux Mint 官方博客",
+    "sourcePublishedAt": "2026-08-10T00:00:00Z",
+    "links": [],
+    "relatedApplicationId": null,
+    "status": "published"
+  },
+  {
+    "kind": "news",
+    "slug": "plasma-674",
+    "title": "KDE Plasma 6.7.4 维护更新发布",
+    "summary": "这次维护版本汇集翻译更新与问题修复。",
+    "body": "KDE 于 8 月 4 日发布 Plasma 6.7.4 维护更新，官方页面提供完整变更记录。\n\n桌面用户可通过发行版的更新机制确认可用版本。上游发布公告与发行版推送不是同一时刻，升级前应查阅自己系统的更新说明。",
+    "topic": "桌面环境",
+    "sourceUrl": "https://kde.org/announcements/plasma/6/6.7.4/",
+    "sourceName": "KDE 官方公告",
+    "sourcePublishedAt": "2026-08-04T00:00:00Z",
+    "links": [],
+    "relatedApplicationId": null,
+    "status": "published"
+  }
+]

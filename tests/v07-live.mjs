@@ -1,0 +1,52 @@
+import assert from 'node:assert/strict';
+import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url);
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const base=process.env.TEST_BASE_URL||'http://127.0.0.1:5080';
+let checks=0;
+const check=(name,value)=>{assert.ok(value,name);checks++;console.log('PASS '+name)};
+const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_PATH});
+try{
+  const page=await browser.newPage({viewport:{width:1440,height:1000}}),errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  const apps=await(await page.request.get(base+'/api/v1/applications')).json();
+  const cats=await(await page.request.get(base+'/api/v1/categories')).json();
+  check('catalog contains 317 published applications',apps.total===317);
+  check('all categories expose live application counts',cats.length===15&&cats.every(x=>Number.isInteger(x.applicationCount)&&x.applicationCount>0));
+  check('category counts cover the one-category seed catalog',cats.reduce((n,x)=>n+x.applicationCount,0)===317);
+  const required=['bleachbit','sunlogin','nomachine','gnome-connections','czkawka-krokiet','tauon-music-box','bforartists','openscad','blender'];
+  for(const slug of required){
+    const response=await page.request.get(base+'/api/v1/applications/'+slug),app=await response.json();
+    const meta=await(await page.request.get(base+'/api/v1/applications/'+slug+'/metadata')).json();
+    check(slug+' has a native Linux profile',response.ok()&&app.channels.length>0&&meta.supportLevel==='native');
+  }
+  const tauonEn=await(await page.request.get(base+'/api/v1/applications/tauon-music-box?lang=en')).json();
+  check('Tauon has an English translation',tauonEn.summary.startsWith('Modern player'));
+  await page.goto(base+'/?app=tauon-music-box&lang=en');
+  await page.waitForSelector('.media-gallery .gallery-main');
+  await page.waitForTimeout(1500);
+  check('Tauon product screenshot loads',await page.locator('.gallery-main').evaluate(x=>x.complete&&x.naturalWidth>0));
+  const news=await(await page.request.get(base+'/api/v1/content/news/bleachbit-604-maintenance-release?lang=en')).json();
+  check('BleachBit news has source and English body',news.sourceName==='OMG! Ubuntu'&&news.body.includes('What changed'));
+  await page.goto(base+'/?lang=zh-CN');
+  await page.waitForSelector('.category-directory .category-link');
+  check('desktop directory has four groups',await page.locator('.category-directory .category-group').count()===4);
+  check('desktop directory contains all categories plus all-apps link',await page.locator('.category-directory .category-link').count()===16);
+  check('desktop shows live counts',await page.locator('.category-directory .category-link strong').evaluateAll(nodes=>nodes.every(x=>/^\d+$/.test(x.textContent.trim()))));
+  await page.screenshot({path:'outputs/LinuxAtlas/tests/v07-home-desktop.png',fullPage:false});
+  await page.goto(base+'/?category=multimedia&lang=zh-CN');
+  await page.waitForSelector('.category-directory .category-link.active');
+  check('selected category is exposed accessibly',await page.locator('.category-directory .category-link.active').getAttribute('aria-current')==='page');
+  check('Tauon appears in multimedia results',await page.locator('a.card[href*="tauon-music-box"]').count()===1);
+  await page.setViewportSize({width:390,height:844});
+  await page.goto(base+'/?lang=en');
+  await page.waitForSelector('.mobile-categories');
+  check('mobile replaces sidebar with category controls',await page.locator('.category-directory').isHidden()&&await page.locator('.mobile-categories').isVisible());
+  await page.locator('#open-categories').click();
+  check('mobile category dialog opens with full taxonomy',await page.locator('#category-dialog').evaluate(x=>x.open)&&await page.locator('#category-dialog .category-link').count()===16);
+  await page.locator('#close-categories').click();
+  check('mobile page has no horizontal overflow',await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1));
+  await page.screenshot({path:'outputs/LinuxAtlas/tests/v07-home-mobile.png',fullPage:true});
+  check('no browser page errors',errors.length===0);
+  console.log(`LIVE V0.7 PASS: ${checks} checks.`);
+}finally{await browser.close()}

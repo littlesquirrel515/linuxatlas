@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "photocraft",
+    "name": "PhotoCraft",
+    "summary": "Rust 编写的开源 Linux 图像编辑器，支持图层、蒙版与 PSD；目前为早期 Alpha",
+    "description": "PhotoCraft 是 ArtCraft 团队开发的原生图像编辑器，支持图层、蒙版、调色、文字、矢量形状及 PSD 文件读写，也提供 CLI/MCP 自动化接口。\n\n## Linux 安装\n\n官方提供 x86_64 和 ARM64 的 AppImage、DEB、RPM、tar.gz 与独立 Flatpak 安装包。Flatpak 包从 GitHub Releases 下载，不应当作已上架 Flathub 的应用；安装时可能需要 freedesktop runtime。\n\n## 当前适用范围\n\n项目仍是早期 Alpha，适合试用与反馈，暂不宜作为专业 Photoshop 工作流的完整替代。测试复杂 PSD 前保留原文件。Wayland 下窗口拖放暂有限制，可用“文件 → 打开”或复制粘贴；详细兼容情况请查看官方说明。",
+    "category": "graphics",
+    "websiteUrl": "https://getartcraft.com/apps/photocraft",
+    "iconUrl": "https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.photocraft.png",
+    "license": "MIT OR Apache-2.0",
+    "channels": [
+      {"name":"官方 AppImage","packageType":"AppImage","version":"0.5.0","sourceUrl":"https://github.com/storytold/photocraft/releases/tag/v0.5.0","installCommand":""},
+      {"name":"官方 Debian / Ubuntu 包","packageType":"deb","version":"0.5.0","sourceUrl":"https://github.com/storytold/photocraft/releases/tag/v0.5.0","installCommand":""},
+      {"name":"官方 Fedora / RHEL / openSUSE 包","packageType":"rpm","version":"0.5.0","sourceUrl":"https://github.com/storytold/photocraft/releases/tag/v0.5.0","installCommand":""},
+      {"name":"官方 Linux 压缩包","packageType":"tar.gz","version":"0.5.0","sourceUrl":"https://github.com/storytold/photocraft/releases/tag/v0.5.0","installCommand":""},
+      {"name":"官方独立 Flatpak 安装包（非 Flathub）","packageType":"Flatpak bundle","version":"0.5.0","sourceUrl":"https://github.com/storytold/photocraft/releases/tag/v0.5.0","installCommand":""}
+    ],
+    "metadata": {
+      "sourceUrl":"https://github.com/storytold/photocraft",
+      "checkedAt":"2026-10-09T00:00:00Z",
+      "developer":"ArtCraft / storytold and contributors",
+      "licenseDetail":"MIT OR Apache-2.0; see the upstream LICENSE-MIT, LICENSE-APACHE and attribution notices. Product screenshots are published by the upstream project using public-domain artworks.",
+      "supportLevel":"native",
+      "platformNotes":{
+        "zh-CN":"官方原生 Linux x86_64/ARM64 构建；早期 Alpha。Wayland 拖放有限制，复杂 PSD 请用副本测试。Flatpak 是官方独立安装包，不是 Flathub 安装命令。",
+        "en":"Native Linux x86_64/ARM64 builds; early alpha. Wayland drag-and-drop is limited. Test complex PSDs on copies. Flatpak is an upstream bundle, not a Flathub listing."
+      },
+      "screenshots":[
+        "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-demo.jpg",
+        "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-adjustments.jpg",
+        "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-layer-styles.jpg",
+        "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-masks.jpg",
+        "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-type.jpg",
+        "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-vector.jpg",
+        "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-filters.jpg",
+        "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-transform.jpg",
+        "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-export-light.jpg"
+      ]
+    }
+  }
+]

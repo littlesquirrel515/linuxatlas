@@ -1,0 +1,8 @@
+[
+  {
+    "slug":"photocraft",
+    "name":"PhotoCraft",
+    "summary":"Native Rust image editor for Linux with layers, masks and PSD support; currently early alpha",
+    "description":"PhotoCraft is an ArtCraft image editor with layers, masks, adjustments, text, vector shapes and PSD import/export, plus CLI/MCP automation.\n\n## Linux installation\n\nUpstream offers x86_64/ARM64 AppImage, DEB, RPM, tar.gz and standalone Flatpak bundles. Download the Flatpak bundle from Releases; it is not a Flathub listing and may need the freedesktop runtime.\n\n## Maturity\n\nIt is early alpha, not yet a complete professional Photoshop substitute. Test complex PSDs on copies. On Wayland, use File → Open or copy/paste instead of window drag-and-drop."
+  }
+]

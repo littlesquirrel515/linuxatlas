@@ -1,0 +1,41 @@
+services:
+  app:
+    build: .
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ConnectionStrings__Atlas: ${ATLAS_CONNECTION_STRING:?Set ATLAS_CONNECTION_STRING}
+      TrustedProxy: 172.30.12.10
+      AllowedHosts: ${SITE_DOMAIN:?Set SITE_DOMAIN}
+    volumes:
+      - keys:/app/keys
+    networks:
+      - default
+      - database
+    restart: unless-stopped
+  proxy:
+    image: caddy:2
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddydata:/data
+      - caddyconfig:/config
+    networks:
+      default:
+        ipv4_address: 172.30.12.10
+    restart: unless-stopped
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: 172.30.12.0/24
+  database:
+    external: true
+    name: ${ATLAS_DB_NETWORK:-linuxatlas-db}
+volumes:
+  keys:
+  caddydata:
+  caddyconfig:
