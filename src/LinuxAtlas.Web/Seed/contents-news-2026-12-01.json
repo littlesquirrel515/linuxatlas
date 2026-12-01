@@ -1,0 +1,103 @@
+[
+  {
+    "kind": "news",
+    "slug": "kde-plasma-6-8-4",
+    "title": "KDE Plasma 6.8.4 发布，修复 Wayland 与 HDR 问题",
+    "summary": "12 月维护版改进了 KWin 的 GPU 重置处理，并修复了关闭 HDR 后亮度恢复、Wayland 色彩管理及 Discover 崩溃等问题。",
+    "body": "KDE 于 12 月 1 日发布 Plasma 6.8.4，汇总了过去三周的修复和翻译更新。\n\n## 桌面用户会注意到哪些变化\n\n- KWin 调整了 GPU 重置后的处理逻辑，并修复了关闭 HDR 后未恢复硬件亮度的问题。\n- Wayland 色彩管理会忽略无效的母版显示器原色数据。XWayland 也修复了连接关闭和脚本初始化之间的时序问题。\n- Discover 修复了把 Flatpak 应用数据移至回收站时的崩溃。\n\n如果你正在使用 Plasma 6.8，更新会随各发行版的软件仓库陆续提供。",
+    "topic": "桌面环境",
+    "sourceUrl": "https://kde.org/announcements/plasma/6/6.8.4/",
+    "sourceName": "KDE Community",
+    "sourcePublishedAt": "2026-12-01T00:00:00Z",
+    "links": [
+      {
+        "label": "KDE 官方公告",
+        "url": "https://kde.org/announcements/plasma/6/6.8.4/"
+      },
+      {
+        "label": "完整变更日志",
+        "url": "https://kde.org/announcements/changelogs/plasma/6/6.8.3-6.8.4/"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "slug": "linux-5-10-5-15-lts-eol",
+    "title": "Linux 5.10 与 5.15 LTS 结束上游维护",
+    "summary": "kernel.org 将 5.10.276 和 5.15.227 标记为两条长期维护分支的最终版本。",
+    "body": "Linux 内核项目于 12 月 1 日发布 5.10.276 和 5.15.227，并在 kernel.org 将两条分支标记为 EOL。\n\n这对自行维护原版内核的设备和服务器影响最直接。发行版、云服务商或设备厂商可能继续为自家的内核包回移修复。判断你的系统还会不会收到更新，应查发行版或厂商的支持周期，并通过其更新渠道选择受支持的内核。",
+    "topic": "Linux 内核",
+    "sourceUrl": "https://www.kernel.org/",
+    "sourceName": "The Linux Kernel Archives",
+    "sourcePublishedAt": "2026-12-01T00:00:00Z",
+    "links": [
+      {
+        "label": "Linux 5.10.276 变更日志",
+        "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.10.276"
+      },
+      {
+        "label": "Linux 5.15.227 变更日志",
+        "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.15.227"
+      },
+      {
+        "label": "内核维护说明",
+        "url": "https://www.kernel.org/category/releases.html"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "slug": "ubuntu-concept-nvidia-rtx-spark",
+    "title": "Canonical 发布面向 NVIDIA RTX Spark 的 Ubuntu Concept 镜像",
+    "summary": "概念镜像预装面向 RTX Spark 的内核和驱动，支持部分 Arm 设备，仍有休眠等已知问题。",
+    "body": "Canonical 为 NVIDIA RTX Spark 设备提供了 Ubuntu Concept 镜像，集成专用内核、预装驱动和针对该平台调整的软件包。项目正开展持续测试，为后续 Ubuntu 硬件认证做准备。\n\n试用前先更新设备的 UEFI 和其他固件。官方公告列出的已知问题包括系统挂起暂不可用、部分联想机型的摄像头无法使用，以及某些 USB-C DisplayPort 转接器在重启后无法识别。安装前可先核对常用应用是否有 Arm64 版本。",
+    "topic": "发行版与硬件",
+    "sourceUrl": "https://discourse.ubuntu.com/t/ubuntu-concept-on-nvidia-rtx-spark/92648",
+    "sourceName": "Ubuntu Discourse",
+    "sourcePublishedAt": "2026-12-01T12:29:00Z",
+    "links": [
+      {
+        "label": "Canonical 公告和镜像入口",
+        "url": "https://discourse.ubuntu.com/t/ubuntu-concept-on-nvidia-rtx-spark/92648"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "slug": "raspberry-pi-os-daily-images",
+    "title": "Raspberry Pi OS 改为每日刷新镜像，浏览器按需安装",
+    "summary": "新安装镜像会更及时地纳入 Debian 补丁，首次启动时可安装 Chromium 或 Firefox。",
+    "body": "Raspberry Pi 于 11 月 30 日宣布每日刷新 Raspberry Pi OS 下载镜像，缩短新装系统与仓库补丁之间的时间差。镜像可从官方页面或 Raspberry Pi Imager 获取。\n\n新版桌面镜像把浏览器选择放到首次启动向导，用户可以选择安装 Chromium、Firefox，或跳过这一步。之后点击浏览器快捷方式，系统仍可提示安装。运行中的设备继续通过正常的系统更新获取补丁。",
+    "topic": "发行版",
+    "sourceUrl": "https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/",
+    "sourceName": "Raspberry Pi",
+    "sourcePublishedAt": "2026-11-30T00:00:00Z",
+    "links": [
+      {
+        "label": "Raspberry Pi 官方公告",
+        "url": "https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/"
+      },
+      {
+        "label": "系统镜像",
+        "url": "https://www.raspberrypi.com/software/operating-systems/"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "slug": "freerdp-3-34-gnome-wayland",
+    "title": "FreeRDP 3.34.0 支持共享 GNOME Wayland 会话",
+    "summary": "Shadow 服务端新增 Mutter 后端，并引入实验性的 AV2、HEVC 和服务端 UDP 支持。",
+    "body": "FreeRDP 于 11 月 30 日发布 3.34.0。Shadow 服务端新增 Mutter 后端，可通过 RDP 共享现有 GNOME Wayland 会话。\n\n上游默认关闭 `WITH_SHADOW_MUTTER` 构建选项，使用发行版软件包时应先确认打包方是否启用了该后端。AV2、HEVC 和服务端 UDP 仍处于实验阶段。",
+    "topic": "远程桌面",
+    "sourceUrl": "https://www.freerdp.com/2026/11/30/3_34_0-release",
+    "sourceName": "FreeRDP",
+    "sourcePublishedAt": "2026-11-30T00:00:00Z",
+    "links": [
+      {
+        "label": "FreeRDP 官方发布说明",
+        "url": "https://www.freerdp.com/2026/11/30/3_34_0-release"
+      }
+    ]
+  }
+]

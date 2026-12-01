@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Mister Download Manager",
+    "slug": "mister-download-manager",
+    "summary": "原生 Linux 下载管理器，支持可恢复的多连接下载、计划队列、浏览器集成和 BitTorrent。",
+    "description": "Mister Download Manager 是用 Rust 编写的开源桌面下载管理器，可在同一界面管理网页文件、磁力链接和种子。它支持下载暂停与续传、按类别组织任务，以及按计划启动队列。浏览器扩展可将下载转交给桌面程序。\n\nLinux 版提供 x86-64 的 AppImage、DEB、RPM 和 tar.gz，支持 X11 和 Wayland。官网的 GitHub 发布页提供 SHA-256 校验文件。",
+    "websiteUrl": "https://misterdownloadmanager.com/",
+    "iconUrl": "https://misterdownloadmanager.com/assets/favicon-32.png",
+    "license": "GPL-3.0",
+    "category": "network",
+    "channels": [
+      {
+        "name": "GitHub Releases",
+        "packageType": "AppImage (x86-64)",
+        "version": "0.5.2",
+        "sourceUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.5.2/MisterDownloadManager-0.5.2-linux-x86_64.AppImage",
+        "installCommand": ""
+      },
+      {
+        "name": "GitHub Releases",
+        "packageType": "DEB (x86-64)",
+        "version": "0.5.2",
+        "sourceUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.5.2/MisterDownloadManager-0.5.2-linux-x86_64.deb",
+        "installCommand": ""
+      },
+      {
+        "name": "GitHub Releases",
+        "packageType": "RPM (x86-64)",
+        "version": "0.5.2",
+        "sourceUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.5.2/MisterDownloadManager-0.5.2-linux-x86_64.rpm",
+        "installCommand": ""
+      },
+      {
+        "name": "GitHub Releases",
+        "packageType": "tar.gz (x86-64)",
+        "version": "0.5.2",
+        "sourceUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.5.2/MisterDownloadManager-0.5.2-linux-x86_64.tar.gz",
+        "installCommand": ""
+      }
+    ],
+    "metadata": {
+      "sourceUrl": "https://misterdownloadmanager.com/download.html",
+      "checkedAt": "2026-12-01T00:00:00Z",
+      "developer": "Ahmed Nefzaoui and contributors",
+      "screenshots": [
+        "https://misterdownloadmanager.com/assets/screens/main-linux-light.webp",
+        "https://misterdownloadmanager.com/assets/screens/main-linux-dark.webp"
+      ],
+      "licenseDetail": "GNU General Public License v3.0",
+      "supportLevel": "native",
+      "platformNotes": {
+        "zh-CN": "0.5.2 的官方 Linux 包为 x86-64。官网将 ARM64 包列为 0.6.0 计划。上游已验证 GNOME、KDE Plasma、Xfce 和 Cinnamon。官网 Linux 截图展示了 Ubuntu 上的浅色和深色界面。",
+        "en": "Official 0.5.2 Linux packages are x86-64. The download page lists ARM64 packages for 0.6.0. Upstream tested GNOME, KDE Plasma, Xfce and Cinnamon. The official screenshots show the light and dark interfaces on Ubuntu."
+      }
+    }
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "slug": "mister-download-manager",
+    "name": "Mister Download Manager",
+    "summary": "A native Linux download manager with resumable multi-connection downloads, scheduled queues, browser integration and BitTorrent.",
+    "description": "Mister Download Manager is an open-source Rust desktop application for web downloads, magnet links and torrent files. You can pause and resume transfers, organize jobs into categories and schedule queues. Its browser extension hands downloads off to the desktop application.\n\nLinux builds are available for x86-64 as AppImage, DEB, RPM and tar.gz and support both X11 and Wayland. The official GitHub release includes SHA-256 checksums."
+  }
+]
