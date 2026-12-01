@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "gnome-connections",
+    "source": "https://apps.gnome.org/Connections/",
+    "screenshots": ["https://static.gnome.org/catalog/app-screenshot/org.gnome.Connections/image-1_orig.png"]
+  },
+  {
+    "slug": "openscad",
+    "source": "https://openscad.org/",
+    "screenshots": ["https://openscad.org/assets/img/screenshot.png"]
+  },
+  {
+    "slug": "hyper-linux",
+    "source": "https://github.com/vitorioaugusto/hyper-linux/tree/v0.2.2",
+    "screenshots": [
+      "https://raw.githubusercontent.com/vitorioaugusto/hyper-linux/v0.2.2/docs/screenshot.png",
+      "https://raw.githubusercontent.com/vitorioaugusto/hyper-linux/v0.2.2/docs/equalizer.png"
+    ]
+  },
+  {
+    "slug": "czkawka-krokiet",
+    "source": "https://github.com/qarmin/czkawka",
+    "screenshots": ["https://github.com/user-attachments/assets/3cc7ec6a-3d6a-42cb-9d33-4b0f0c547af6"]
+  },
+  {
+    "slug": "bforartists",
+    "source": "https://www.bforartists.co/community/press-kit",
+    "screenshots": ["https://cdn.prod.website-files.com/681d2459933b947ad169c45e/6b08d3b4ca776430ef717c6d_6b0509e7549caddf057e27e9_Bforartists%25205.3.0%2520Screenshot_2.webp"]
+  },
+  {
+    "slug": "nomachine",
+    "source": "https://kb.nomachine.com/DT07X00338",
+    "screenshots": [
+      "https://kb.nomachine.com/images_articles/v9/DT04U00280/custom_session.jpg",
+      "https://kb.nomachine.com/images_articles/v9/DT04U00280/menu_panel.jpg"
+    ]
+  },
+  {
+    "slug": "flomo",
+    "source": "https://flomoapp.com/",
+    "screenshots": ["https://resource.flomoapp.com/home/202203/product.png!webp"]
+  },
+  {
+    "slug": "dolphin-anty",
+    "source": "https://dolphin-anty.com/",
+    "screenshots": ["https://dolphin-anty.com/_astro/features-account-switch-en.Dny31n6y_14qR5E.png"]
+  },
+  {
+    "slug": "qoder",
+    "source": "https://qoder.com/en/download",
+    "iconUrl": "https://img.alicdn.com/imgextra/i4/O1CN01QkSxiCocd3D0prc8_!!6000000008124-2-tps-412-412.png"
+  },
+  {
+    "slug": "workbuddy",
+    "source": "https://www.workbuddy.ai/",
+    "iconUrl": "https://download.codebuddy.ai/web/workbuddy-ai/8c113fb316e4d73ea6336d0e878483fa94e2fbf4/assets/logo.svg"
+  }
+]
