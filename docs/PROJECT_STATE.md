@@ -1,6 +1,13 @@
 # Project state
 
-## HTTPS rollout on sg-gcp
+## Production migration to sg-gcv
+
+- On December 1, 2026, production moved to `sg-gcv` (`172.93.209.123`). The five proxied Cloudflare A records point to the new origin. The five proxied `www` CNAME records still follow their respective root domains.
+- Restored the `linuxatlas` PostgreSQL 18 database and both application roles from `sg-gcp`. Compared the final snapshot with the restored database, including the administrator account and role credentials. Verified administrator sign-in, Data Protection keys, public HTTPS for all ten names, and the read-only preview on port 15432.
+- The shared Nginx on `sg-gcp` forwards residual domain traffic to `sg-gcv` over verified TLS. The old app is stopped. The old database and pre-cutover Nginx configuration are retained for recovery. New writes belong to `sg-gcv`; reconcile them before any database rollback.
+- The cutover database and key archives are in `/data/postgresql/backups/linuxatlas` on both hosts.
+
+## HTTPS configuration
 
 - The five Linux Atlas domains and their `www` names serve the app through Cloudflare and the shared Nginx. The app upstream remains on the private Docker network.
 - The Cloudflare Origin CA certificate covers all ten names and expires November 26, 2041 UTC. Public HTTPS, HTTP redirects, and the origin certificate were checked on all ten names.
