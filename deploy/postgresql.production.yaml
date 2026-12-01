@@ -1,0 +1,29 @@
+name: postgresql
+
+services:
+  postgres:
+    image: postgres:18-bookworm
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_ADMIN_PASSWORD:?Set POSTGRES_ADMIN_PASSWORD}
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+    volumes:
+      - ./datas:/var/lib/postgresql
+    networks:
+      atlas:
+        aliases:
+          - postgres
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    logging:
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+networks:
+  atlas:
+    external: true
+    name: linuxatlas-db

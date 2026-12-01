@@ -106,9 +106,9 @@ dotnet run --project src/LinuxAtlas.Web -- --urls http://127.0.0.1:5080
 
 ## Linux HTTPS 部署
 
-在本地提交代码并推送 GitHub，然后 SSH 登录 `sg-gcp`，在 `/data/linuxatlas` 拉取并发布。首次部署时把 GitHub 仓库克隆到该目录。`compose.sg-gcp.yaml` 只管理 Linux Atlas。Nginx 与 PostgreSQL 分别由 `/data/nginx` 和 `/data/postgresql` 独立管理。
+在本地提交代码并推送 GitHub，然后 SSH 登录 `sg-gcv`（`172.93.209.123`），在 `/data/linuxatlas` 拉取并发布。首次部署时把 GitHub 仓库克隆到该目录。`compose.sg-gcp.yaml` 只管理 Linux Atlas。Nginx 与 PostgreSQL 分别由 `/data/nginx` 和 `/data/postgresql` 独立管理。
 
-1. 复用服务器已有的 PostgreSQL。需要新建或启动独立实例时，在 `/data/postgresql` 管理。为 Linux Atlas 确认数据库、迁移角色和运行角色，把数据库接入应用可达的私有网络。
+1. 复用服务器已有的 PostgreSQL。新建 Linux Atlas 专用实例时，将 `deploy/postgresql.production.yaml` 安装为 `/data/postgresql/docker-compose.yml`，在同目录用权限为 `0600` 的 `.env` 配置 `POSTGRES_ADMIN_PASSWORD`，创建 `docker network create --internal linuxatlas-db` 后启动。为 Linux Atlas 确认数据库、迁移角色和运行角色。
 2. 在服务器的应用目录按 `.env.example` 创建权限为 `0600` 的生产 `.env`。设置 `SITE_DOMAIN`、运行账号的 `ATLAS_CONNECTION_STRING`，并将 `ATLAS_DB_NETWORK` 指向实际存在的外部 Docker 网络。证书与连接主机名匹配时使用 `SSL Mode=VerifyFull`。数据库端口留在私网。
 3. 确认域名和 TLS。将 `ATLAS_TRUSTED_PROXY` 指向 Nginx 容器的私网 IP，并让 Nginx 在共享网络上代理到 `linuxatlas-web:8080`。主机侧调试端口默认只绑定 `127.0.0.1:18081`。
 

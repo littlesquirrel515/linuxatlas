@@ -23,7 +23,7 @@ Verified snapshot: 2026-10-09. Current milestone: **v0.13 — user toolbox, shar
 - **New:** browser-local favourites for software/news/guides/distros/desktops, shareable lists and recipient import; public `/saved` and `/community` navigation.
 - **New:** anonymous topics/replies with pending/published/rejected review workflow, paginated localized lists, private pending content, admin review UI, audit/version checks and parent-topic visibility enforcement.
 - Migration 17 applied to the configured remote database. Temporary API-test accounts/posts were removed after verification.
-- The repository uses GitHub and deploys from `master` in `/data/linuxatlas` on `sg-gcp`. `.env`, keys and generated artifacts are ignored.
+- Production releases target `sg-gcv` from GitHub `master` in `/data/linuxatlas`. The independent PostgreSQL service uses `/data/postgresql` and the internal `linuxatlas-db` network. `.env`, keys and generated artifacts are ignored.
 
 ## Verified operational data
 

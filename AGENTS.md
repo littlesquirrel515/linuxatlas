@@ -76,9 +76,9 @@ dotnet run --project src/LinuxAtlas.Web -- --urls http://127.0.0.1:5080
 
 Operational inspection commands are `--inspect-db` and `--verify-operations`. Docker workflows use `Start-Docker.ps1` / `Stop-Docker.ps1`; read their parameters and `.env.example` before use.
 
-Production releases follow the owner's workflow: commit locally, push to GitHub, then SSH to `sg-gcp` and run `git pull --ff-only` from `/data/linuxatlas` before deploying. Inspect and reuse the server's PostgreSQL service. If a standalone PostgreSQL service is needed, manage it under `/data/postgresql` independently of the Linux Atlas Compose project. Keep production credentials on the server.
+Production releases follow the owner's workflow: commit locally, push to GitHub, then SSH to `sg-gcv` (`172.93.209.123`) and run `git pull --ff-only` from `/data/linuxatlas` before deploying. Inspect and reuse the server's PostgreSQL service. If a standalone PostgreSQL service is needed, manage it under `/data/postgresql` independently of the Linux Atlas Compose project. Keep production credentials on the server.
 
-On `sg-gcp`, use `compose.sg-gcp.yaml` and the shared Nginx under `/data/nginx`. Application updates should target the `app` service so that PostgreSQL and Nginx keep running.
+On `sg-gcv`, use `compose.sg-gcp.yaml` and the shared Nginx under `/data/nginx`. Application updates should target the `app` service so that PostgreSQL and Nginx keep running.
 
 `Start-Test.ps1` starts the dedicated local test host on port `5081` by default. In the current development setup it deliberately uses `ATLAS_CONNECTION_STRING` from `.env`, so migrations, seeds, admin actions, and the optional mutation suite affect the shared development database. Its scheduled workers are disabled. Use `-RunMutationSuite` only when those writes are intended.
 
