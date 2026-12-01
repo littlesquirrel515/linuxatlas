@@ -24,11 +24,12 @@ public static class MediaSeeder
     internal static async Task<int> Fill(NpgsqlConnection conn, NpgsqlTransaction tx, string folder, Guid actor)
     {
         var count = 0;
-        async Task<int> Apply(string sql, string slug, string screenshots, string action, string icon = "")
+        async Task<int> Apply(string sql, string slug, string screenshots, string action, string icon = "", string previousScreenshots = "[]")
         {
             await using var command = new NpgsqlCommand(sql, conn, tx);
             command.Parameters.AddWithValue("slug", slug);
             command.Parameters.AddWithValue("screenshots", screenshots);
+            command.Parameters.AddWithValue("previous", previousScreenshots);
             command.Parameters.AddWithValue("icon", icon);
             command.Parameters.AddWithValue("action", action);
             command.Parameters.AddWithValue("id", Guid.CreateVersion7());
@@ -60,8 +61,9 @@ public static class MediaSeeder
                     SELECT id FROM linuxatlas.applications WHERE slug=@slug AND status='published' FOR UPDATE
                 ), screenshots_added AS (
                     UPDATE linuxatlas.application_metadata m SET screenshots=CAST(@screenshots AS jsonb)
-                    FROM target t WHERE m.application_id=t.id AND m.screenshots='[]'::jsonb
-                        AND CAST(@screenshots AS jsonb)<>'[]'::jsonb RETURNING m.application_id
+                    FROM target t WHERE m.application_id=t.id AND (
+                        m.screenshots='[]'::jsonb OR m.screenshots=CAST(@previous AS jsonb)
+                    ) AND CAST(@screenshots AS jsonb)<>'[]'::jsonb RETURNING m.application_id
                 ), changed AS (
                     UPDATE linuxatlas.applications a
                     SET icon_url=COALESCE(NULLIF(a.icon_url,''),@icon),revision=revision+1,updated_at=now()
@@ -76,7 +78,8 @@ public static class MediaSeeder
             var slug = app.GetProperty("slug").GetString()!;
             var screenshots = app.TryGetProperty("screenshots", out var images) ? images.GetRawText() : "[]";
             var icon = app.TryGetProperty("iconUrl", out var asset) ? asset.GetString()! : "";
-            count += await Apply(sql, slug, screenshots, "seed.application.media", icon);
+            var previous = app.TryGetProperty("previousScreenshots", out var old) ? old.GetRawText() : "[]";
+            count += await Apply(sql, slug, screenshots, "seed.application.media", icon, previous);
         }
 
         return count;

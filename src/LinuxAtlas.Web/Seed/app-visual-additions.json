@@ -1,5 +1,11 @@
 [
   {
+    "slug": "bleachbit",
+    "source": "https://flathub.org/apps/org.bleachbit.BleachBit",
+    "previousScreenshots": ["https://www.bleachbit.org/sites/default/files/screenshots/bleachbit_linux.png"],
+    "screenshots": ["https://dl.flathub.org/media/org/bleachbit/BleachBit/d7c1afb3a4bc0128aa9f357ce5c5d94c/screenshots/image-1_orig.png"]
+  },
+  {
     "slug": "gnome-connections",
     "source": "https://apps.gnome.org/Connections/",
     "screenshots": ["https://static.gnome.org/catalog/app-screenshot/org.gnome.Connections/image-1_orig.png"]

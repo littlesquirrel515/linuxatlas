@@ -31,7 +31,7 @@ const news = {
     'gnome-week-276-gaphor-pdf-editor': reference('https://thisweek.gnome.org/_astro/ce20025ffbc75ff7bb90485b302b3506f4b50d072126382145399160832_Gaphorscreenshot.4cA6ydDy_Z1TAiM.webp', 'Gaphor 的时序图编辑界面', 'A sequence diagram in Gaphor', 'This Week in GNOME · Gaphor', 'https://thisweek.gnome.org/posts/2026/11/twig-276/'),
     'linux-mint-27-adrien-beta-2026-11': mint,
     'ubuntu-27-04-tenacious-snapshot-1': ubuntu,
-    'bleachbit-604-maintenance-release': reference('https://www.bleachbit.org/sites/default/files/screenshots/bleachbit_linux.png', 'BleachBit 的 Linux 界面参考图', 'BleachBit interface on Linux', en ? 'Interface reference · BleachBit' : '界面参考图 · BleachBit', 'https://www.bleachbit.org/screenshots'),
+    'bleachbit-604-maintenance-release': reference('https://dl.flathub.org/media/org/bleachbit/BleachBit/d7c1afb3a4bc0128aa9f357ce5c5d94c/screenshots/image-1_orig.png', 'BleachBit 的 Linux 界面参考图', 'BleachBit interface on Linux', en ? 'Interface reference · BleachBit on Flathub' : '界面参考图 · BleachBit / Flathub', 'https://flathub.org/apps/org.bleachbit.BleachBit'),
     'gimp-august-2026': reference('https://dl.flathub.org/media/org/gimp/GIMP/ab48223ba11e3bad9493fcda45e9ac04/screenshots/image-1_1248x702@1.png', 'GIMP 图像编辑器界面参考图', 'GIMP image editor interface reference', en ? 'Interface reference · GIMP on Flathub' : '界面参考图 · GIMP / Flathub', 'https://flathub.org/apps/org.gimp.GIMP'),
     'mint-july-2026': mint,
     'kde-gear-2608': plasma,

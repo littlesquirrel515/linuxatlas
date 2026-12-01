@@ -3,7 +3,7 @@ import{locale,t,localizedText}from'/i18n.js';
 import{markdown}from'/markdown.js';
 import{attachUpdateReport}from'/updates.js';
 import {attachActions} from '/engagement.js';
-import {editorialImage,mediaImage,mediaFigure,siteImages} from '/editorial-media.js';
+import {editorialImage,mediaImage,mediaFigure,siteImages} from '/editorial-media.js?v=media-2';
 const en=locale==='en';
 const sourceNames={'KDE 官方公告':'KDE Announcements','GIMP 官方新闻':'GIMP News','Linux Mint 官方博客':'Linux Mint Blog','Paint.NET 官方论坛 / 作者 Rick Brewster':'Paint.NET forum / Rick Brewster'};
 const sourceName=name=>en?(sourceNames[name]||localizedText(name,'Original publisher')):name;

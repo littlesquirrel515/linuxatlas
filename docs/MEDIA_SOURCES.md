@@ -23,4 +23,4 @@ The ten editorial photos were created with the built-in ImageGen tool and publis
 - `Seed/desktop-gallery-baseline.json` contains the reviewed upstream galleries for eight desktops. MATE uses [Linux Mint's MATE screenshots](https://www.linuxmint.com/screenshots.php), and the Budgie list omits retired URLs.
 - `Seed/app-visual-additions.json` records the publisher page for each added software screenshot or logo. The official files are linked for software identification.
 
-On an initialized database, `--seed-missing-media` fills empty image slots and records the updates in the audit log. The full seed applies the same baseline to new installations.
+On an initialized database, `--seed-missing-media` fills empty image slots and replaces the retired BleachBit screenshot when it is still the only image. Each change is recorded in the audit log. The full seed applies the same baseline to new installations.
