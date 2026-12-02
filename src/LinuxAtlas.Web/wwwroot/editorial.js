@@ -21,9 +21,58 @@ function card(c){
  const cover=image?`<div class="content-cover">${mediaImage(image,true)}${count>1?`<span>${count} ${en?'visuals':'张图片'}</span>`:''}</div>`:'';
  return `<a class="card content-card" href="/${route[c.kind]}/${encodeURIComponent(c.slug)}?lang=${locale}">${cover}<div class="eyebrow">${esc(localizedText(c.topic,label[c.kind]))}</div><h2>${esc(contentTitle(c))}</h2><p>${esc(localizedText(c.summary,translationPending))}</p><span class="link-label">${c.kind==='distro'?t('docs'):t('read')} →</span></a>`;
 }
+const newsDayFormat=new Intl.DateTimeFormat(locale,{
+ timeZone:'Asia/Shanghai',year:'numeric',month:'long',day:'numeric',weekday:'short'
+});
+const newsTimeFormat=new Intl.DateTimeFormat(locale,{
+ timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',hourCycle:'h23'
+});
+function newsRow(c){
+ const href=`/news/${encodeURIComponent(c.slug)}?lang=${locale}`;
+ const published=new Date(c.sourcePublishedAt||c.publishedAt);
+ // Curated date-only sources use midnight UTC. Show their day without implying an exact time.
+ const hasTime=!c.sourcePublishedAt||published.toISOString().slice(11,19)!=='00:00:00';
+ const time=hasTime?`<time datetime="${published.toISOString()}" title="${en?'Beijing time (UTC+8)':'北京时间（UTC+8）'}">${newsTimeFormat.format(published)}</time>`:'';
+ return `<li class="news-item"><a class="news-row" href="${href}"><span class="news-row-copy"><strong>${esc(contentTitle(c))}</strong><span class="news-row-source">${esc(sourceName(c.sourceName))}</span></span>${time}</a></li>`;
+}
+const newsViews=['list','articles'];
+const newsPreference='atlas.news.view';
+function getNewsView(params){
+ const requested=params.get('view');
+ try{
+  if(newsViews.includes(requested)){
+   localStorage.setItem(newsPreference,requested);
+   return requested;
+  }
+  const saved=localStorage.getItem(newsPreference);
+  return newsViews.includes(saved)?saved:'list';
+ }catch{return newsViews.includes(requested)?requested:'list';}
+}
+function newsViewOptions(params,view){
+ const labels=en?['List','Articles']:['列表','图文'];
+ const options=newsViews.map((choice,index)=>{
+  const query=new URLSearchParams(params);
+  query.set('lang',locale);
+  query.set('view',choice);
+  return `<a href="/news?${esc(query)}"${choice===view?' aria-current="true"':''}>${labels[index]}</a>`;
+ });
+ return `<nav class="news-views" aria-label="${en?'News view':'日报视图'}">${options.join('')}</nav>`;
+}
 function timelineArticle(c){
- const href=`/news/${encodeURIComponent(c.slug)}?lang=${locale}`, media=editorialImage(c);
- return `<article class="news-item${media?' has-media':''}">${media?`<a class="news-thumb" href="${href}" aria-hidden="true" tabindex="-1">${mediaImage(media,true)}</a>`:''}<div class="news-copy"><span class="tag">${esc(localizedText(c.topic,label[c.kind]))}</span><a href="${href}"><h3>${esc(contentTitle(c))}</h3></a><p>${esc(localizedText(c.summary,translationPending))}</p><span class="muted">${esc(sourceName(c.sourceName))} · ${en?'Catalogued':'本站收录'} ${date(c.publishedAt)}</span></div></article>`;
+ const href=`/news/${encodeURIComponent(c.slug)}?lang=${locale}`;
+ const media=editorialImage(c);
+ return `<article class="news-item news-article${media?' has-media':''}">${media?`<a class="news-thumb" href="${href}" aria-hidden="true" tabindex="-1">${mediaImage(media,true)}</a>`:''}<div class="news-article-copy"><span class="tag">${esc(localizedText(c.topic,label.news))}</span><h3><a href="${href}">${esc(contentTitle(c))}</a></h3><p>${esc(localizedText(c.summary,translationPending))}</p><span class="muted">${esc(sourceName(c.sourceName))} · ${en?'Catalogued':'本站收录'} ${date(c.publishedAt)}</span></div></article>`;
+}
+function newsIndex(items,params){
+ const view=getNewsView(params);
+ const days=new Map();
+ for(const article of items){
+  const day=newsDayFormat.format(new Date(article.sourcePublishedAt||article.publishedAt));
+  if(!days.has(day))days.set(day,[]);
+  days.get(day).push(article);
+ }
+ const sections=[...days].map(([day,rows])=>`<section class="news-day"><h2>${esc(day)}</h2>${view==='list'?`<ul class="news-headlines" role="list">${rows.map(newsRow).join('')}</ul>`:`<div class="news-articles">${rows.map(timelineArticle).join('')}</div>`}</section>`).join('');
+ return `<section class="news-index"><div class="news-index-header"><div><h1>${label.news}</h1><p>${en?'Latest stories by original publication date':'按原文发布日期浏览'}</p></div><div class="row">${newsViewOptions(params,view)}<a class="button" href="/feed.xml?lang=${locale}">${t('rss')}</a><a href="/pages/editorial?lang=${locale}">${t('editorial')} →</a></div></div>${sections||`<div class="empty">${en?'No news has been published yet.':'本栏目暂时没有已发布资讯。'}</div>`}</section>`;
 }
 function source(c){return c.sourceUrl?`<div class="source-box"><strong>${t('source')}：${esc(sourceName(c.sourceName))}</strong><p>${c.sourcePublishedAt?t('originalDate')+'：'+date(c.sourcePublishedAt)+' · ':''}${locale==='en'?'Catalogued':'本站收录'}：${date(c.publishedAt)}</p><a href="${esc(safeUrl(c.sourceUrl))}" target="_blank" rel="noopener noreferrer">${locale==='en'?'Read original source ↗':'阅读原始来源 ↗'}</a></div>`:''}
 export async function renderEditorial(root){
@@ -38,9 +87,9 @@ export async function renderEditorial(root){
  return;
  }
  const params=new URLSearchParams(location.search),p=Number(params.get('page')||1);const data=await api(`/api/v1/content?kind=${kind}&page=${p}&topic=${encodeURIComponent(params.get('topic')||'')}`);document.title=label[kind]+' · Linux Atlas';
- const intro=locale==='en'?(kind==='news'?'Browse concise Linux updates by original publication date, each linked to its source.':kind==='guide'?'Get a clear next step, then continue to official documentation.':kind==='desktop'?'Compare upstream desktop workflows, technology choices and official visuals before choosing a distribution edition.':'Identify your distribution and release, then use its official resources.'):(kind==='news'?'按原文日期浏览项目动态。每条都有来源，关注与你使用的软件和桌面有关的变化。':kind==='guide'?'先给你一个明确的下一步，再带你前往官方文档。':kind==='desktop'?'从工作流、技术栈、适用人群与官方截图理解桌面环境，再选择合适的发行版版本。':'确认发行版和版本，再查找适合自己系统的官方资料。');
- root.innerHTML=`<section class="hero${kind==='news'?' editorial-hero':''}">${kind==='news'?mediaFigure(siteImages.news,'editorial-hero-art'):''}<div class="eyebrow">${kind==='news'?'LINUX DAILY / EDITORIAL':kind==='guide'?'YOUR FIRST STEPS':kind==='desktop'?'DESKTOP ENVIRONMENT ATLAS':'DISTRO DOCUMENTATION'}</div><h1>${label[kind]}</h1><p class="article-lead">${intro}</p>${kind==='news'?`<div class="row"><a class="button" href="/feed.xml?lang=${locale}">${t('rss')}</a><a href="/pages/editorial?lang=${locale}">${t('editorial')} →</a></div>`:''}</section>${kind==='news'?`<div class="news-layout"><section id="timeline"></section><aside class="panel news-aside"><h2>${en?'What is worth following?':'每天值得看什么？'}</h2><p class="muted">${en?'Distribution releases, desktop changes, and updates to everyday apps, grouped by original publication date.':'发行版更新、桌面变化和常用应用的新进展，按原文发布日期归档。'}</p><a href="/guides?lang=${locale}">${en?'New to Linux? Start here':'刚接触 Linux？从这里开始'} →</a><h3>${en?'Official and community sources':'官方与社区入口'}</h3>${[{label:en?'KDE Announcements':'KDE 官方公告',url:'https://kde.org/announcements/'},{label:en?'Ubuntu Blog':'Ubuntu 官方博客',url:'https://ubuntu.com/blog'},{label:en?'OMG! Ubuntu (independent publication)':'OMG! Ubuntu（独立媒体）',url:'https://www.omgubuntu.co.uk/'}].map(link).join('')}</aside></div>`:'<div class="grid">'+data.items.slice().sort((a,b)=>contentTitle(a).localeCompare(contentTitle(b),locale)).map(card).join('')+'</div>'}<div class="pager"><button id="prev" class="secondary" ${p<=1?'disabled':''}>${t('previous')}</button><span>${p} / ${Math.max(1,Math.ceil(data.total/20))}</span><button id="next" class="secondary" ${p*20>=data.total?'disabled':''}>${t('next')}</button></div>`;
- if(kind==='news'){const groups=new Map();for(const c of data.items){const day=date(c.sourcePublishedAt||c.publishedAt);if(!groups.has(day))groups.set(day,[]);groups.get(day).push(c)}document.querySelector('#timeline').innerHTML=[...groups].map(([day,rows])=>`<section class="news-day"><h2>${day}<small>${t('originalDate')}</small></h2>${rows.map(timelineArticle).join('')}</section>`).join('')||`<div class="empty">${en?'No news has been published yet.':'本栏目暂时没有已发布资讯。'}</div>`;}
+ const intro=kind==='news'?'':en?(kind==='guide'?'Get a clear next step, then continue to official documentation.':kind==='desktop'?'Compare upstream desktop workflows, technology choices and official visuals before choosing a distribution edition.':'Identify your distribution and release, then use its official resources.'):(kind==='guide'?'先给你一个明确的下一步，再带你前往官方文档。':kind==='desktop'?'从工作流、技术栈、适用人群与官方截图理解桌面环境，再选择合适的发行版版本。':'确认发行版和版本，再查找适合自己系统的官方资料。');
+ const index=kind==='news'?newsIndex(data.items,params):`<section class="hero"><div class="eyebrow">${kind==='guide'?'YOUR FIRST STEPS':kind==='desktop'?'DESKTOP ENVIRONMENT ATLAS':'DISTRO DOCUMENTATION'}</div><h1>${label[kind]}</h1><p class="article-lead">${intro}</p></section><div class="grid">${data.items.slice().sort((a,b)=>contentTitle(a).localeCompare(contentTitle(b),locale)).map(card).join('')}</div>`;
+ root.innerHTML=index+`<div class="pager"><button id="prev" class="secondary" ${p<=1?'disabled':''}>${t('prev')}</button><span>${p} / ${Math.max(1,Math.ceil(data.total/data.pageSize))}</span><button id="next" class="secondary" ${p*data.pageSize>=data.total?'disabled':''}>${t('next')}</button></div>`;
  for(const[id,delta]of[['prev',-1],['next',1]])document.getElementById(id).onclick=()=>{params.set('page',p+delta);location.search=params};
 }
 export async function enrichCatalog(root,cats){

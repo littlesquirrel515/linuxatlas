@@ -2,7 +2,7 @@ import{api,esc,icon,safeUrl}from'/shared.js';
 import{locale,t,localizedText,containsHan}from'/i18n.js';
 import{markdown}from'/markdown.js';
 import '/navigation.js';
-import{renderEditorial,enrichCatalog,enrichApplication}from'/editorial.js?v=media-2';
+import{renderEditorial,enrichCatalog,enrichApplication}from'/editorial.js?v=news-4';
 import{renderUpdateCenter}from'/updates.js';
 import {attachActions,renderToolbox} from '/engagement.js';
 import {renderCommunity} from '/community.js?v=media-1';
