@@ -1,0 +1,98 @@
+[
+  {
+    "kind": "news",
+    "slug": "ubuntu-rtx-spark-laptops-concept",
+    "title": "Ubuntu 26.04 Concept on RTX Spark laptops: supported models and regional stores",
+    "summary": "Canonical's experimental image covers eight RTX Spark laptops. Check the firmware, known issues and local purchase options before buying.",
+    "topic": "Linux hardware",
+    "body": "Canonical announced its Ubuntu 26.04 Concept image and installation guide on December 1. It covers selected laptops sold with Windows. Formal Ubuntu certification is still in preparation.\n\n## What is RTX Spark?\n\nNVIDIA pairs a Grace ARM CPU and Blackwell RTX GPU with shared memory for workloads such as local AI and graphics. Top configurations reach 20 CPU cores and 128 GB of unified memory. DGX Spark is a separate product family with its own installation guide.\n\n## Models and setup\n\nASUS ProArt P14 and P16, Dell XPS 16 Creator Edition, HP OmniBook Ultra 16 and OmniBook X 14, Lenovo Yoga 9n 2-in-1 and Yoga Pro 9n, and MSI Prestige N16 Flip AI+ are listed in the installation guide. Update firmware in the factory OS first, back up files, retain disk encryption recovery keys, and then use the dedicated Concept image. Check current suspend, Lenovo webcam and USB-C display adapter issues and the availability of your ARM64 apps.\n\n## Regional purchase options\n\nAs checked December 2, ASUS has purchase or launch pages for the US, Germany, Japan, Australia, Indonesia and Taiwan, using the ProArt P14 as an example. Some Taiwan listings show unavailable configurations. Mainland China has a product page and a Beijing retail event, with SKU-level online orderability unverified. NVIDIA also documented launch events in South Korea and Türkiye. Check the exact RTX Spark SKU and local stock, delivery and warranty before ordering.\n\nPhoto: NVIDIA Blog, RTX Spark launch event in Berlin. The NVIDIA press release also links to product imagery.",
+    "links": [
+      {
+        "label": "Canonical installation guide",
+        "url": "https://ubuntu.com/docs/nvidia-workstation/how-to/rtx-spark/"
+      },
+      {
+        "label": "Ubuntu Concept announcement and known issues",
+        "url": "https://discourse.ubuntu.com/t/ubuntu-concept-on-nvidia-rtx-spark/92648"
+      },
+      {
+        "label": "NVIDIA press release and product images",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs"
+      },
+      {
+        "label": "United States",
+        "url": "https://www.asus.com/us/news/proart-rtxspark-buynow/"
+      },
+      {
+        "label": "Germany",
+        "url": "https://www.asus.com/de/laptops/for-creators/proart/proart-p14-h7407/where-to-buy/"
+      },
+      {
+        "label": "Japan",
+        "url": "https://store.asus.com/jp/90nb16h1-m00m10-proart-p14-h7407.html"
+      },
+      {
+        "label": "Australia",
+        "url": "https://www.asus.com/au/laptops/for-creators/proart/proart-p14-h7407/where-to-buy/"
+      },
+      {
+        "label": "Indonesia",
+        "url": "https://www.asus.com/id/laptops/for-creators/proart/proart-p14-h7407/where-to-buy/"
+      },
+      {
+        "label": "Taiwan",
+        "url": "https://shop.asus.com/tw/proart-p14-h7407.html"
+      },
+      {
+        "label": "ASUS mainland China product page",
+        "url": "https://www.asus.com.cn/laptops/for-creators/proart/proart-p14-h7407/"
+      },
+      {
+        "label": "NVIDIA regional launch events and photo credit",
+        "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-windows-laptops-celebration/"
+      }
+    ]
+  },
+  {
+    "kind": "guide",
+    "slug": "linux-laptop-desktop-buying-guide",
+    "title": "Buying a Linux laptop or desktop: preinstalled options, certification and official stores",
+    "summary": "Compare Lenovo, Dell, HP, System76, TUXEDO and Framework, then check your exact configuration and local purchase channel.",
+    "topic": "Hardware buying",
+    "body": "Checked December 2, 2026. Decide whether you need Linux preinstalled, a specific certified configuration, or vendor documentation for a self-install. Check your exact SKU and Linux version before buying.\n\n## Laptops\n\n- System76 and TUXEDO sell Linux laptops directly. Check delivery, warranty and keyboard layout before importing.\n- Check selected Lenovo ThinkPads, Dell laptops and HP ZBooks against the vendor support matrix or Ubuntu certification. Confirm the wireless and graphics options for the exact generation.\n- Framework supplies model-specific Linux compatibility and configuration pages. Verify supported Ubuntu or Fedora releases and the preinstalled options for your generation.\n\n## Desktops and workstations\n\n- For a Linux-preinstalled desktop, consider System76 Thelio.\n- For a commercial system, start with Lenovo ThinkCentre or ThinkStation, Dell commercial desktops or workstations, or HP Z2 Mini and other Z models. Consult local sales for a Linux SKU listed in the support matrix.\n- A certified commercial configuration can also be a useful local or used purchase. Check what OS the vendor will actually deliver.\n\n## Before checkout\n\nCheck Wi-Fi, webcam, suspend, external displays and fingerprint support. For CUDA and proprietary software, verify the graphics driver and application architecture. Confirm local shipping, returns and warranty. See the Linux Atlas RTX Spark news article for the Ubuntu Concept test models and regional links.",
+    "links": [
+      {
+        "label": "Lenovo Linux store (US)",
+        "url": "https://www.lenovo.com/us/en/d/linux-laptops-desktops/"
+      },
+      {
+        "label": "Lenovo Linux support matrix",
+        "url": "https://support.lenovo.com/us/en/solutions/pd031426-linux-for-personal-systems"
+      },
+      {
+        "label": "Dell Linux support and purchase options",
+        "url": "https://www.dell.com/support/kbdoc/en-us/000138246/linux-on-dell-desktops-and-laptops"
+      },
+      {
+        "label": "HP Z workstation Linux matrix",
+        "url": "https://www8.hp.com/h20195/v2/GetPDF.aspx/4AA7-6280ENW.pdf"
+      },
+      {
+        "label": "System76 laptops",
+        "url": "https://system76.com/laptops"
+      },
+      {
+        "label": "System76 desktops",
+        "url": "https://system76.com/desktops"
+      },
+      {
+        "label": "TUXEDO Linux laptops",
+        "url": "https://www.tuxedocomputers.com/en/Linux-Hardware/Linux-Notebooks.tuxedo"
+      },
+      {
+        "label": "Framework Linux compatibility and ordering",
+        "url": "https://frame.work/linux"
+      }
+    ]
+  }
+]

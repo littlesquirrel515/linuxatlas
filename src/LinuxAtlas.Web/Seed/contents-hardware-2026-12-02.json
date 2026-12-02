@@ -1,0 +1,107 @@
+[
+  {
+    "kind": "news",
+    "slug": "ubuntu-rtx-spark-laptops-concept",
+    "title": "Ubuntu 26.04 登上 RTX Spark 笔记本：机型、已知问题与地区购买入口",
+    "summary": "Canonical 发布 Ubuntu Concept 安装指南，列出 8 款 RTX Spark 笔记本。本文附地区购买入口与安装前检查项。",
+    "topic": "Linux 硬件",
+    "sourceUrl": "https://ubuntu.com/docs/nvidia-workstation/how-to/rtx-spark/",
+    "sourceName": "Canonical / Ubuntu",
+    "sourcePublishedAt": "2026-12-01T12:29:00Z",
+    "screenshots": [
+      "https://blogs.nvidia.com/wp-content/uploads/2026/10/nvidia-rtx-spark-berlin-oct26-event-tech-blog-1280x680-1.jpg"
+    ],
+    "body": "Canonical 于 12 月 1 日公布 Ubuntu 26.04 Concept 镜像和安装指南。它面向原厂搭载 Windows 的部分 RTX Spark 笔记本，正式认证仍在准备中。\n\n## RTX Spark 是什么？\n\n它是 NVIDIA 面向个人电脑的 ARM 平台，将 Grace CPU 和 Blackwell RTX GPU 连接到共享内存。不同配置规格不同，高配可达 20 个 CPU 核心和 128 GB 统一内存，面向本地 AI、图形与创作。DGX Spark 是另一个产品系列，有独立的安装指南。\n\n## 哪些笔记本可以试装？\n\nASUS ProArt P14 / P16；Dell XPS 16 Creator Edition；HP OmniBook Ultra 16 / OmniBook X 14；Lenovo Yoga 9n 2-in-1 / Yoga Pro 9n；MSI Prestige N16 Flip AI+。\n\n先按 Canonical 指南在原厂系统完成 UEFI 和固件更新，备份文件并保存磁盘加密恢复密钥，再使用专用 Concept 镜像。上游公告列出休眠、部分联想机型摄像头和 USB-C 显示适配器问题。常用工具也要逐一确认是否有 ARM64 版。计划买来当主力机的用户应先核对最新已知问题。\n\n## 哪里有购买入口？\n\n截至 2026 年 12 月 2 日，已找到美国、德国、日本、澳大利亚、印度尼西亚及中国台湾的华硕官方发布或零售入口，以各地 ProArt P14 为例。中国台湾页面有上架入口，部分配置显示缺货。中国大陆有华硕官方产品页，NVIDIA 也记录了北京京东 MALL 的活动，本次未核实具体 SKU 的在线可下单状态。韩国和土耳其亦有官方活动记录。实时库存、配送和保修以当地商家为准。购买时核对完整型号和 RTX Spark 配置，并参照 Canonical 机型清单。\n\n配图来源：NVIDIA Blog，RTX Spark 柏林发布活动。产品素材可在 NVIDIA 新闻稿页面查看。",
+    "links": [
+      {
+        "label": "Canonical 安装指南",
+        "url": "https://ubuntu.com/docs/nvidia-workstation/how-to/rtx-spark/"
+      },
+      {
+        "label": "Ubuntu Concept 公告与已知问题",
+        "url": "https://discourse.ubuntu.com/t/ubuntu-concept-on-nvidia-rtx-spark/92648"
+      },
+      {
+        "label": "NVIDIA 发布资料及产品图片",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs"
+      },
+      {
+        "label": "美国",
+        "url": "https://www.asus.com/us/news/proart-rtxspark-buynow/"
+      },
+      {
+        "label": "德国",
+        "url": "https://www.asus.com/de/laptops/for-creators/proart/proart-p14-h7407/where-to-buy/"
+      },
+      {
+        "label": "日本",
+        "url": "https://store.asus.com/jp/90nb16h1-m00m10-proart-p14-h7407.html"
+      },
+      {
+        "label": "澳大利亚",
+        "url": "https://www.asus.com/au/laptops/for-creators/proart/proart-p14-h7407/where-to-buy/"
+      },
+      {
+        "label": "印度尼西亚",
+        "url": "https://www.asus.com/id/laptops/for-creators/proart/proart-p14-h7407/where-to-buy/"
+      },
+      {
+        "label": "中国台湾",
+        "url": "https://shop.asus.com/tw/proart-p14-h7407.html"
+      },
+      {
+        "label": "华硕中国大陆产品资料",
+        "url": "https://www.asus.com.cn/laptops/for-creators/proart/proart-p14-h7407/"
+      },
+      {
+        "label": "NVIDIA 各地发布活动与图片来源",
+        "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-windows-laptops-celebration/"
+      }
+    ]
+  },
+  {
+    "kind": "guide",
+    "slug": "linux-laptop-desktop-buying-guide",
+    "title": "Linux 笔记本与台式机选购指南：预装、认证和官方购买渠道",
+    "summary": "覆盖联想、戴尔、惠普、System76、TUXEDO 和 Framework，按是否预装、具体型号支持和购买地区选择。",
+    "topic": "硬件选购",
+    "sourceUrl": "https://ubuntu.com/certified",
+    "sourceName": "Canonical / Ubuntu Certified",
+    "sourcePublishedAt": null,
+    "body": "2026 年 12 月 2 日核对。先确定你需要开箱即用的 Linux、由发行版认证的特定配置，还是有整机厂商安装文档的自装设备。三种支持的范围不同，购买时看完整 SKU 和发行版版本。\n\n## 日常办公与移动开发\n\n- System76 笔记本与 TUXEDO 笔记本可从厂商直购 Linux 配置。跨境下单前查配送、退换货及键盘布局。\n- 联想 ThinkPad 部分型号有 Linux 配置。戴尔购买页可按地区和操作系统查找，惠普从 ZBook 系列筛选。用 Ubuntu 认证目录及厂商支持页核对具体代际、网卡和显卡选件。\n- Framework 提供机型级 Linux 兼容说明和选配入口。按代际确认 Ubuntu、Fedora 等支持状态及可选的预装配置。\n\n## 台式机、迷你机和工作站\n\n- 需要预装 Linux 的台式机，可看 System76 Thelio 系列。\n- 商用台式机或工作站可从联想 ThinkCentre / ThinkStation、戴尔商用台式机或工作站、HP Z2 Mini / Z 系列筛起，再选当地实际提供 Linux 的配置。惠普 Z 系列可通过当地官方销售渠道按支持矩阵向销售索取对应 SKU。\n- 已有 Linux 认证的商用机，也适合作为本地采购或二手采购候选。订单上要确认机器配置和系统交付方式。\n\n## 下单前检查\n\n核对无线网卡、摄像头、休眠、外接显示器和指纹需求。要跑 CUDA 或专有软件时，再核对 GPU 驱动和软件是否支持机器架构。先向商家确认退换货、当地保修和配送资格。有 RTX Spark 试装需求可查 Linux Atlas 日报的 Ubuntu Concept 机型与地区购买入口。",
+    "links": [
+      {
+        "label": "联想官方 Linux 商店（美国）",
+        "url": "https://www.lenovo.com/us/en/d/linux-laptops-desktops/"
+      },
+      {
+        "label": "联想 Linux 型号支持表",
+        "url": "https://support.lenovo.com/us/en/solutions/pd031426-linux-for-personal-systems"
+      },
+      {
+        "label": "戴尔 Linux 支持与购买入口",
+        "url": "https://www.dell.com/support/kbdoc/en-us/000138246/linux-on-dell-desktops-and-laptops"
+      },
+      {
+        "label": "惠普 Z 工作站 Linux 支持表",
+        "url": "https://www8.hp.com/h20195/v2/GetPDF.aspx/4AA7-6280ENW.pdf"
+      },
+      {
+        "label": "System76 笔记本",
+        "url": "https://system76.com/laptops"
+      },
+      {
+        "label": "System76 台式机",
+        "url": "https://system76.com/desktops"
+      },
+      {
+        "label": "TUXEDO Linux 笔记本",
+        "url": "https://www.tuxedocomputers.com/en/Linux-Hardware/Linux-Notebooks.tuxedo"
+      },
+      {
+        "label": "Framework 官方 Linux 兼容表及选配入口",
+        "url": "https://frame.work/linux"
+      }
+    ]
+  }
+]
