@@ -6,7 +6,7 @@ namespace LinuxAtlas.Modules.Editorial;
 public sealed record ResourceLink(string Label,string Url);
 public sealed record ContentInput(string Kind,string Slug,string Title,string Summary,string Body,string Topic,string? SourceUrl,string? SourceName,DateTimeOffset? SourcePublishedAt,ResourceLink[] Links,Guid? RelatedApplicationId,string Status,string[]? Screenshots=null);
 public sealed record ContentTranslationInput(string Title,string Summary,string Body,string Topic,ResourceLink[] Links);
-public sealed record SiteInput(string OperatorName,string ContactEmail,string FeedbackUrl,string? WechatId,string? TelegramUrl,string? KnowledgePlanetUrl,string? KnowledgePlanetQrUrl,string? JoinSummaryZh,string? JoinSummaryEn);
+public sealed record SiteInput(string OperatorName,string ContactEmail,string FeedbackUrl,string? WechatId,string? TelegramUrl,string? KnowledgePlanetUrl,string? KnowledgePlanetQrUrl,string? JoinSummaryZh,string? JoinSummaryEn,string? WechatFriendQrUrl=null,string? QqId=null,string? QqGroupId=null);
 public sealed record FeedbackInput(string Name,string? Email,string Subject,string Message,string? Website);
 public sealed record FeedbackStatus(string Status);
 public sealed class EditorialStore(Database db)

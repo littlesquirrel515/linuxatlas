@@ -138,6 +138,8 @@ compose=(docker compose -f compose.sg-gcp.yaml)
 
 正式 HTTPS 使用 `deploy/nginx-sg-gcp.conf`，安装在服务器的 `/data/nginx/conf.d/linuxatlas.conf`。为配置内的五个根域名和五个 `www` 域名启用 Cloudflare DNS 代理及 **Full (strict)**。源站 Origin CA 证书和私钥放在 `/data/certificates/cloudflare/linuxatlas-origin.crt` 和 `linuxatlas-origin.key`。在服务器 `.env` 中将 `SITE_DOMAIN` 设为 `linuxatlas.io`，将 `ATLAS_ALLOWED_HOSTS` 设为由分号分隔的十个主机名。用 `docker exec nginx nginx -t` 验证配置后热重载 Nginx。公网 HTTPS 验证通过后可停止 `preview`。
 
+在管理后台「社群与加入我们」编辑公开联系方式。源站将 `/data/linuxatlas-community` 只读挂载到 `/media/community/`，用于公开的二维码图片。发布新图片时使用新的文件名，再更新后台图片地址。备份此目录可保留图片。
+
 ## 备份与升级
 
 上线前先建立可恢复备份。对独立数据库使用 `pg_dump -Fc`，将备份保存在服务器之外并定期验证 `pg_restore`。现有共享数据库可只导出 `--schema=linuxatlas`。keys卷也需要备份。

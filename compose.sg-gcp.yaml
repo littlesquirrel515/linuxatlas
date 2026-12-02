@@ -10,6 +10,8 @@ services:
       AllowedHosts: ${ATLAS_ALLOWED_HOSTS:-${SITE_DOMAIN:?Set SITE_DOMAIN}}
     ports:
       - "127.0.0.1:${ATLAS_HTTP_PORT:-18081}:8080"
+    volumes:
+      - /data/linuxatlas-community:/app/wwwroot/media/community:ro
     networks:
       default:
         aliases:
