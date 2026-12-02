@@ -4,6 +4,8 @@
 
 启动本地 Docker：`./Start-Test.ps1`（5081）或 `./Start-Docker.ps1`（5080）。当前开发阶段仍使用 `.env` 配置的远程数据库；手动后台修改会保存到那里。新目录已有忽略的本地 `.env`，公开仓库不应包含它。
 
+让其他 AI Agent 准备日报、收录软件或提交草稿时，使用 [Linux Atlas 内容协作规范](docs/AGENT_PUBLISHING.md)。
+
 ## 历史内容扩展：0.11
 
 0.11 将双语目录扩展至 350 款：在已有 ImHex、GHex 基础上新增 Beyond Compare、Meld、KDiff3、P4Merge、Kompare、Diffuse、010 Editor、Okteta、Bless、wxHexEditor 与 REHex，覆盖文件/目录比较、二向/三向合并、补丁审阅、图片差异与十六进制 GUI。开源项目接入每周低频更新监控；商业软件保留官方来源和人工核对。Docker 本机启动、桌面图库、资讯候选箱、加入我们与经济更新监控继续保留；详见 [内容运营说明](CONTENT-OPERATIONS.md) 与 [用户增长方案](PRODUCT-GROWTH-PLAN.md)。

@@ -29,6 +29,31 @@ public static class ContributionEndpoints
   admin.MapGet("/applications",async(Database db)=>Results.Ok(await db.Json("SELECT COALESCE(jsonb_agg(x),'[]'::jsonb)::text FROM (SELECT id,name,email,desired_role AS \"desiredRole\",portfolio_url AS \"portfolioUrl\",motivation,status,review_note AS \"reviewNote\",created_at AS \"createdAt\" FROM linuxatlas.contributor_applications ORDER BY created_at DESC LIMIT 200)x")));
   admin.MapPut("/applications/{id:guid}",async(Guid id,ReviewInput x,Database db,HttpContext h,HttpRequest request)=>{if(x.Status is not("approved" or "rejected"))return Results.BadRequest();if(x.Status=="rejected"){var n=await db.Mutate("UPDATE linuxatlas.contributor_applications SET status='rejected',review_note=@note,reviewed_by=@actor,reviewed_at=now() WHERE id=@id AND status='pending'",Auth.Actor(h),"contributor.reject",id,("id",id),("note",x.Note??""),("actor",Auth.Actor(h)));return n==0?Results.Conflict():Results.NoContent();}var token=Microsoft.AspNetCore.WebUtilities.WebEncoders.Base64UrlEncode(RandomNumberGenerator.GetBytes(32));var invite=Guid.CreateVersion7();var changed=await db.Mutate("WITH accepted AS (UPDATE linuxatlas.contributor_applications SET status='approved',review_note=@note,reviewed_by=@actor,reviewed_at=now() WHERE id=@id AND status='pending' RETURNING id) INSERT INTO linuxatlas.contributor_invites(id,application_id,token_hash,expires_at) SELECT @invite,id,@hash,now()+interval '7 days' FROM accepted",Auth.Actor(h),"contributor.approve",id,("id",id),("note",x.Note??""),("actor",Auth.Actor(h)),("invite",invite),("hash",Hash(token)));if(changed==0)return Results.Conflict();return Results.Ok(new{inviteUrl=$"{request.Scheme}://{request.Host}/contribute?invite={Uri.EscapeDataString(token)}",expiresInDays=7});});
   admin.MapGet("/submissions",async(Database db)=>Results.Ok(await db.Json("SELECT COALESCE(jsonb_agg(x),'[]'::jsonb)::text FROM (SELECT s.id,s.kind,s.entity_id AS \"entityId\",s.status,s.review_note AS \"reviewNote\",s.created_at AS \"createdAt\",a.username,a.display_name AS \"displayName\",COALESCE(c.title,p.name) title FROM linuxatlas.submissions s JOIN linuxatlas.admins a ON a.id=s.author_id LEFT JOIN linuxatlas.contents c ON s.kind='content' AND c.id=s.entity_id LEFT JOIN linuxatlas.applications p ON s.kind='application' AND p.id=s.entity_id ORDER BY s.created_at DESC LIMIT 200)x")));
-  admin.MapPut("/submissions/{id:guid}",async(Guid id,ReviewInput x,Database db,HttpContext h)=>{if(x.Status is not("approved" or "rejected"))return Results.BadRequest();var row=await db.Json("SELECT json_build_object('kind',kind,'entity',entity_id)::text FROM linuxatlas.submissions WHERE id=@id AND status='pending'",("id",id));if(row.ValueKind==System.Text.Json.JsonValueKind.Null)return Results.Conflict();var kind=row.GetProperty("kind").GetString()!;var entity=row.GetProperty("entity").GetGuid();var target=kind=="content"?"linuxatlas.contents":"linuxatlas.applications";var sql=$"UPDATE linuxatlas.submissions SET status=@status,review_note=@note,reviewed_by=@actor,reviewed_at=now() WHERE id=@id AND status='pending';UPDATE {target} SET status=@entityStatus,updated_at=now(),revision=revision+1 WHERE id=@entity";await db.Mutate(sql,Auth.Actor(h),"submission."+x.Status,id,("status",x.Status),("note",x.Note??""),("actor",Auth.Actor(h)),("id",id),("entityStatus",x.Status=="approved"?"published":"draft"),("entity",entity));return Results.NoContent();});
+  admin.MapPut("/submissions/{id:guid}",async(Guid id,ReviewInput input,Database db,HttpContext context)=>{
+    if(input.Status is not("approved" or "rejected"))return Results.BadRequest();
+    var submission=await db.Json("SELECT json_build_object('kind',kind)::text FROM linuxatlas.submissions WHERE id=@id AND status='pending'",("id",id));
+    if(submission.ValueKind==System.Text.Json.JsonValueKind.Null)return Results.Conflict();
+
+    var isContent=submission.GetProperty("kind").GetString()=="content";
+    var target=isContent?"linuxatlas.contents":"linuxatlas.applications";
+    var publication=isContent?",published_at=CASE WHEN @entityStatus='published' THEN COALESCE(entity.published_at,now()) ELSE entity.published_at END":"";
+    var sql=$"""
+        WITH reviewed AS (
+            UPDATE linuxatlas.submissions s
+            SET status=@status,review_note=@note,reviewed_by=@actor,reviewed_at=now()
+            WHERE s.id=@id AND s.status='pending'
+              AND EXISTS (SELECT 1 FROM {target} entity WHERE entity.id=s.entity_id)
+            RETURNING entity_id
+        )
+        UPDATE {target} entity
+        SET status=@entityStatus,updated_at=now(),revision=entity.revision+1{publication}
+        FROM reviewed
+        WHERE entity.id=reviewed.entity_id
+        """;
+    var n=await db.Mutate(sql,Auth.Actor(context),"submission."+input.Status,id,
+      ("status",input.Status),("note",input.Note??""),("actor",Auth.Actor(context)),
+      ("id",id),("entityStatus",input.Status=="approved"?"published":"draft"));
+    return n==0?Results.Conflict():Results.NoContent();
+  });
  }
 }
